@@ -1523,63 +1523,63 @@
     "pages": [
       {
         "page": "about.html",
-        "chars": 538,
-        "hash": "11c7c0bfa05f21fbda263fe0428df12bfaf9b3ced3c23b50f570ac65fc852a1a"
+        "chars": 535,
+        "hash": "3513b921f13e71c70217f07c63cf99718bbf95a360ba89134585c96fd3b90d93"
       },
       {
         "page": "blog-detail.html",
-        "chars": 629,
-        "hash": "7188b0ca2a87a7132ab8b129c67a5192cd184926b93f71a66d0cd7122cb7c036"
+        "chars": 615,
+        "hash": "fb10965942f490afb89e27467c58a3fa987a285a51c13c37c33ec6dfe2e77013"
       },
       {
         "page": "blog.html",
-        "chars": 383,
-        "hash": "7a141bfad6c679112186a31d3fb1861fe4a9be5987b9153a887dc015e5fdd218"
+        "chars": 372,
+        "hash": "588e146c6de7a14065fbddaac24e46e84d194af02bfb8393d027c1f96de812c9"
       },
       {
         "page": "booking.html",
-        "chars": 419,
-        "hash": "bb5e73e48442cfed8bc792ab1dd38149ddad9cd441f449d02f6e6a00a0609f6d"
+        "chars": 403,
+        "hash": "2a9a32b650d81624166e4565f8cc0782ff4a97701141a72ab8e882c259131418"
       },
       {
         "page": "contact.html",
-        "chars": 556,
-        "hash": "ad6580765b0395b179e6e5ba7879846fbe7b443dbf55a36361c8e690d31450de"
+        "chars": 548,
+        "hash": "df0c0e3f7c6710ead12426f071cecd93f39366a279a068dc53a50d2ff0a7a7a8"
       },
       {
         "page": "faq.html",
-        "chars": 617,
-        "hash": "a9ee5143d13e6da0f391374271c6c36ccc7d70ba319aecc0ef0b8ed443397067"
+        "chars": 600,
+        "hash": "23b1b46f7109d8968578b57823d215f4e66fae2587d19c2793a877cb8ab3a1f0"
       },
       {
         "page": "index.html",
-        "chars": 724,
-        "hash": "d0422061ddd588551086c4ac6094e7f0920612909a34173457101dd9e1765703"
+        "chars": 705,
+        "hash": "0e0115703a679453be86c17481d3205f2d4519f4832453852a84f1d8a3849877"
       },
       {
         "page": "portfolio.html",
-        "chars": 475,
-        "hash": "7d63f6681f53b5c01f17725daa9652c479f39e69d32126dbf4774e42b533849e"
+        "chars": 459,
+        "hash": "2e66926bc452f34a6abbc20040602114ca958616dbdff931513aa9c71206113a"
       },
       {
         "page": "process.html",
-        "chars": 425,
-        "hash": "76bc97482013a4acd3fccde66d7fb42bdee89a834f38eb786b347629704140da"
+        "chars": 418,
+        "hash": "4c7edaec2e084ae6de5a1927a377eac38a88139cfbc019deb51d11a5ee5d932f"
       },
       {
         "page": "reviews.html",
-        "chars": 393,
-        "hash": "fcb53393f29308ea5c69a853e393d55979291127e4e54a3d88f476b1587808a6"
+        "chars": 390,
+        "hash": "cd8b2639db7fa12f97c3769ca48f26f988a27054001e0a768871f17b402dc349"
       },
       {
         "page": "service-detail.html",
-        "chars": 429,
-        "hash": "a2d98b7c124a0c7d2f1c21ecf66de82c2c242a4f2ee8dee70cf92e2127721ff4"
+        "chars": 408,
+        "hash": "e8ff0985a9287b9e5eee4a25ccde9b07c9fa31a6672d6b38a21fb6ad879d58f6"
       },
       {
         "page": "services.html",
-        "chars": 447,
-        "hash": "76584b2dcfae7fcf71c012557b3daeaf9accc7621bb41a3db78058264d9e8643"
+        "chars": 442,
+        "hash": "a9172a96dab3bd9eb65e43bc7232258b35db7cf1e3557bf9971799cbe7653633"
       }
     ]
   }
