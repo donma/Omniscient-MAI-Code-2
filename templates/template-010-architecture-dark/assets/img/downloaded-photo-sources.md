@@ -1,0 +1,4 @@
+- `architecture-01.jpg` — https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1800&q=86 (290306 bytes)
+- `architecture-02.jpg` — https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1800&q=86 (544181 bytes)
+- `architecture-03.jpg` — https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=86 (334077 bytes)
+- `architecture-04.jpg` — https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1800&q=86 (334690 bytes)

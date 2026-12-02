@@ -1,0 +1,4 @@
+- `interior-01.jpg` — https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1800&q=86 (387415 bytes)
+- `interior-02.jpg` — https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=86 (451675 bytes)
+- `interior-03.jpg` — https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1800&q=86 (296323 bytes)
+- `interior-04.jpg` — https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=86 (411850 bytes)

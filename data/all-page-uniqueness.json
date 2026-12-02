@@ -1,0 +1,1586 @@
+[
+  {
+    "folder": "template-001-luxury-bar",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 885,
+        "hash": "4e114f670662363de8da7da3f4fb7393b73d0e2388e4dfc42f05903ca3de840e"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 1284,
+        "hash": "a61196fbaf02860bbee8f08b22d9cedf2dba1e537317840a544d2a413a88ed56"
+      },
+      {
+        "page": "blog.html",
+        "chars": 675,
+        "hash": "4685c6b17bb55c1ac92c256c13287bcccac5bd6a179989cdca55676bf9cfccd9"
+      },
+      {
+        "page": "booking.html",
+        "chars": 652,
+        "hash": "a85697195e25b5890b016ee38f29db4af7a970910d3ba5b82de02f235655e195"
+      },
+      {
+        "page": "contact.html",
+        "chars": 558,
+        "hash": "ac4deed87e12be0bccb9d097420b0750e2b94cf1d60b8f2863bee6f0bfcbcc44"
+      },
+      {
+        "page": "faq.html",
+        "chars": 1120,
+        "hash": "c5887820c6b46dd74bb3706a0f72100fe5538051b34b2872973f8d4b3784f636"
+      },
+      {
+        "page": "index.html",
+        "chars": 1436,
+        "hash": "1e15de3bbb726ae0cc6ea8e7744bc4bd24f7b1e44fc6580c73326dfa78843683"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 495,
+        "hash": "d327f79c07c9808980d9076d9ea7b780dfcfe487ab4b40ddc1719ffa78edad0d"
+      },
+      {
+        "page": "process.html",
+        "chars": 1124,
+        "hash": "888fa180c597424140b66e24c00576890b00f6a165ba1db6fe53c9a9bcd8cae1"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 736,
+        "hash": "d49813cdc97d7bb8a28518ff055da0f92b58df796b7569719ed9295b8d02dd2e"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 693,
+        "hash": "36f3e216805a5f3b39ca76c873210d2126f4967e5df8ecdcdcaeeef809a4bd5f"
+      },
+      {
+        "page": "services.html",
+        "chars": 1196,
+        "hash": "31af25ea831ece2bc4a89f35092403bfd36a9def90f2943f4f0bf0003a528bc7"
+      }
+    ]
+  },
+  {
+    "folder": "template-002-cyber-security",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 1743,
+        "hash": "7ba1c17d6d0915b9af55b5cf35bbd10f5f04a7a183cd6d29d1544f7136b6482b"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 932,
+        "hash": "c96cd0d6cad2e3e8f9083cf82724cefebfb6abae05822394d32f86bab6961372"
+      },
+      {
+        "page": "blog.html",
+        "chars": 706,
+        "hash": "35e13a356e918c9f3f18623ddcfb777e1890c0e246a754004cff952ecd3dc772"
+      },
+      {
+        "page": "booking.html",
+        "chars": 1224,
+        "hash": "351e5853659c1967f33a4746150399c4eff0cabf50545258f16d93f3b13193ba"
+      },
+      {
+        "page": "contact.html",
+        "chars": 545,
+        "hash": "aa18aee07034a19081d56591379d8fd6dd16497f4d52ce92b662d946db357b11"
+      },
+      {
+        "page": "faq.html",
+        "chars": 1791,
+        "hash": "8694fc606ab80222ccc8956fe89c11d0f280952293c0fde50ec39f8ffbdaca52"
+      },
+      {
+        "page": "index.html",
+        "chars": 1543,
+        "hash": "95729cdff3e4d4dae490085a94d96928bfe4748bd0b3645ba00af7f6c841850e"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 553,
+        "hash": "1abad8aeff86e691595f4a3a1dd56deb33c392513927a16ae2c2be9013050e86"
+      },
+      {
+        "page": "process.html",
+        "chars": 2467,
+        "hash": "88a2a626abe16d8ffdbd9de828953ce83d8011352d601aa715fbc6ddcd5f612e"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 1142,
+        "hash": "50baf8699423e45eee8131d6a04d995ce966f9697940f8fd95e89e4c99dcd47a"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 616,
+        "hash": "f13ceeed816b56ca817f5844042741dd4f0172943d6af31a92a211b08780693c"
+      },
+      {
+        "page": "services.html",
+        "chars": 1676,
+        "hash": "ef0e754ba5cd44231699c8f0404b4d847f1d527a442c5ea97c3b8f9b9bfcaea3"
+      }
+    ]
+  },
+  {
+    "folder": "template-003-fashion-boutique",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 1155,
+        "hash": "081217789a9299b7dd70cc07e42891c42d1c3c1ddd64dbe5943fe001612e5028"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 2469,
+        "hash": "93f34fdabc482e2e8fe3f95717e1decac286f120fb1251c4236cf7b8e33d5901"
+      },
+      {
+        "page": "blog.html",
+        "chars": 1192,
+        "hash": "2dd19f551fa5d3e298462ede76836c4eea99570380852ec2c94fce452c2b4c97"
+      },
+      {
+        "page": "booking.html",
+        "chars": 449,
+        "hash": "22b2b72fa06ebe3708e35e5056bcff51d3cfdbc32acfecadf7444e60d8ff8dad"
+      },
+      {
+        "page": "contact.html",
+        "chars": 1061,
+        "hash": "05071083984e659e3689305bb15e62539344dd52da946b85e7f51cacc016f1c8"
+      },
+      {
+        "page": "faq.html",
+        "chars": 688,
+        "hash": "9cd1661283755a2c4f9d6511195c42433672527b61dfb13e07d3442b1c7bef58"
+      },
+      {
+        "page": "index.html",
+        "chars": 857,
+        "hash": "54842b865f203db326b4486241308a206445a643233c0643dad5760be4da1d0f"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 1156,
+        "hash": "1b592c72b84299e92b5176985d2e11e94225b54a0db740365f6ffe56b752e935"
+      },
+      {
+        "page": "process.html",
+        "chars": 1376,
+        "hash": "17a48ee6295d1fa35bd0d466d6207391c6b990ce773ea76314ffec7f139fdb50"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 1347,
+        "hash": "64ce4b9f190d15ed7f9184fd6e4c9752140884c6265fcff381f20c0f86004529"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 1369,
+        "hash": "b960245c185337f000ce8b8f162dc34c7a06ce500125e92736de129ac10e1c09"
+      },
+      {
+        "page": "services.html",
+        "chars": 1309,
+        "hash": "ddb37f82cd32f42901ff34fa28a148ca8f1dc89b3172691a17eeff9ffee20ef2"
+      }
+    ]
+  },
+  {
+    "folder": "template-004-fitness-coach",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 555,
+        "hash": "1e76ef262e0fd29769808787cd5fcc65ec22d915a73fe44f850741334e7fed99"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 1875,
+        "hash": "93e82ce4e96b4dfb10fdfa98930d0071ce2bed49a512a74d5865510a94305083"
+      },
+      {
+        "page": "blog.html",
+        "chars": 1440,
+        "hash": "5307b40f0d5d4c41926c97f58dc05ad1f9ed9915f6cafbfb3ea5a807e01337e6"
+      },
+      {
+        "page": "booking.html",
+        "chars": 306,
+        "hash": "76ae2f64fdf3f3bc69f37938502f132d23265c0154e18c66831eccc8b9f4ca1c"
+      },
+      {
+        "page": "contact.html",
+        "chars": 1094,
+        "hash": "2a7e54e5ce4b87f202d0e777fccf07b939f444bb0031d029f623f0b6aa02d498"
+      },
+      {
+        "page": "faq.html",
+        "chars": 475,
+        "hash": "b5e9254927a19df3805b6b15e4c3106e0d652cba10302aa3fa61ffdd9308ab99"
+      },
+      {
+        "page": "index.html",
+        "chars": 783,
+        "hash": "d709b3d95160b1729d85423c0e9dc9325278b30eacf0c234528f58e9a5778c53"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 425,
+        "hash": "8e4ed827c126b1019d8223e5ba136966b160e80007a12ac46e2e98ae0ca8e737"
+      },
+      {
+        "page": "process.html",
+        "chars": 1865,
+        "hash": "3a54190af2c6fbdc151555c366cec4e8b12b7eb3176cfb5ab6818373e380dd5a"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 394,
+        "hash": "1e94bd9acc98e3d106517788cc0601558cc892346de8c75d5fa9dbfa6622dd53"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 1361,
+        "hash": "46ae035bf7610381967a66abc84080396f43deb873227630a9d763bc33e8b2a6"
+      },
+      {
+        "page": "services.html",
+        "chars": 993,
+        "hash": "3312118edde0c7705ba4a541a18a2f56a8896071b9f3b232d1f4946fc4b02ea6"
+      }
+    ]
+  },
+  {
+    "folder": "template-005-film-studio",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 1120,
+        "hash": "8c2c6f30d7fe8722a656f95c02028806b3e6b057023d8de834aca8fab7d2a138"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 538,
+        "hash": "8ba2d91c8ca617932879dbef5e9d3dcf8f0411658819a7b64143f8d559605281"
+      },
+      {
+        "page": "blog.html",
+        "chars": 240,
+        "hash": "8142414df561fa3a35c0f59c056081d48000a571b80e3a827045a0cf8571f26d"
+      },
+      {
+        "page": "booking.html",
+        "chars": 417,
+        "hash": "86ee15aa0e15df9b447eabef44ea6d744881b7580daa10f92a9973a3e3f2892b"
+      },
+      {
+        "page": "contact.html",
+        "chars": 384,
+        "hash": "a481d53ab0ddcca4c6e697435a2cdd0d5c8cad06b9a4541efecaa89d1204c8df"
+      },
+      {
+        "page": "faq.html",
+        "chars": 475,
+        "hash": "fa2a0aebb6a440ef55e3d5a3015ea43a2cd3e318d89b2e6ed29fac88758c3b0b"
+      },
+      {
+        "page": "index.html",
+        "chars": 1251,
+        "hash": "534f77d2a43f1229f739de5d72f659b906bdfeb541223968b5bb2550ace65642"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 317,
+        "hash": "38f3bbe7b8ea54962aacf754bdc5c2d566408b2bc5b6c8dbd368e788e84298c6"
+      },
+      {
+        "page": "process.html",
+        "chars": 473,
+        "hash": "4a866e9cf721fad7d3de3ea0702f501ec281b2345d9ed0b762f811ea44230ec8"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 411,
+        "hash": "1ada2fff0641f351931250a006412e70eb714fc935af38b8f3d6412c471be03a"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 459,
+        "hash": "b50823f87325bf1edc5e50569bda1a720ce7990493984447d45a939ddbe11a88"
+      },
+      {
+        "page": "services.html",
+        "chars": 1441,
+        "hash": "b7b00e0fa4aac6b6728cccf170ab2ed7a5444cd6d3c9f6d25957599608d37b74"
+      }
+    ]
+  },
+  {
+    "folder": "template-006-ai-saas",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 1148,
+        "hash": "835325c334cb98cec530039574f451cd2946b024d2164138c7ff47747fec6a6c"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 1474,
+        "hash": "4ae8d44152a8aae3ec7d335d3f7d0d6e9f379558de6576b7ce16d26f10bef795"
+      },
+      {
+        "page": "blog.html",
+        "chars": 718,
+        "hash": "7ddcf45d63561efa67b638b7f96bbc6b950842a225840fb9ba6bebec8356f43b"
+      },
+      {
+        "page": "booking.html",
+        "chars": 662,
+        "hash": "61c82fa6e8a5c85c35f78f1ae1532e28e4506382a7a46e4e079a4fe4aa67a44f"
+      },
+      {
+        "page": "contact.html",
+        "chars": 693,
+        "hash": "5e38a04f377d9fbc3432c7b496c396de29775255ec3daeafc0ddd103c8eae89c"
+      },
+      {
+        "page": "faq.html",
+        "chars": 1070,
+        "hash": "0b59342bcabdbffbe2a986830c7350306637c286d66cab176480f496110257b7"
+      },
+      {
+        "page": "index.html",
+        "chars": 1921,
+        "hash": "99bc09d4c6cbf4794efeb068b49ae23386e6703aa3e15a5394c56abd11b25d13"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 2262,
+        "hash": "8e009bc1f1a1b20f0299be6b4ad8f5c6ed84c9bbeb1b55cc5a1f450b75a4fcda"
+      },
+      {
+        "page": "process.html",
+        "chars": 746,
+        "hash": "a19d49ff1b5d43fc18bcbc762f3df315338ad1089d0c1d3bc1df5e021b74c43f"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 844,
+        "hash": "ad0b46bd874c14c00ceff1ce8ccad65ede016667d0a102f32855efbf376a2154"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 1198,
+        "hash": "417c1c46d77bf5e3d12da5c3962f8da30d707d20da38e41b3e8daad3baf549ce"
+      },
+      {
+        "page": "services.html",
+        "chars": 1249,
+        "hash": "feae880b6cc107ea0c3bfd58340a7259ba199a52670263db2611c198c85ce890"
+      }
+    ]
+  },
+  {
+    "folder": "template-007-jazz-club",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 1140,
+        "hash": "a814c5fd260490c004169086aded6ba114f5a59d1b6a53fae4c41a1ceffc8b99"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 452,
+        "hash": "3c28a8ad9e980be286c3d860a9db310bec1c02f2d8e842ef6bb52911aa3aa22f"
+      },
+      {
+        "page": "blog.html",
+        "chars": 295,
+        "hash": "0eefd84b4b5ae1e680ad526754ff4f57a0c41878e3da1163faba504dfbaf8319"
+      },
+      {
+        "page": "booking.html",
+        "chars": 349,
+        "hash": "29175d176ed1b6e62c634b85b90ccdfa028318a51c40d6457984bca059b6b411"
+      },
+      {
+        "page": "contact.html",
+        "chars": 478,
+        "hash": "335d071758f784fd629eb13b3dc4dad308f9b19843cc47380988ccd4685235f2"
+      },
+      {
+        "page": "faq.html",
+        "chars": 487,
+        "hash": "ec6d138345003966430348e51ca01fddc22a768849293d0431edc35ad8e20c2f"
+      },
+      {
+        "page": "index.html",
+        "chars": 1396,
+        "hash": "b000b10a1b87e5b31efb07527f298c086b3d0bd791f4383a89f4d2e33db27641"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 992,
+        "hash": "9b54064ecf60c944f2a0ffb6cb60fbf9c403bc3767f322f314897c35511d2d1a"
+      },
+      {
+        "page": "process.html",
+        "chars": 395,
+        "hash": "7c07410361b8e7eff4a88ac34a4e4fa54bd08c0b94492c1b768a090c767f6a11"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 410,
+        "hash": "d49235fcf3d008f98fd35c81e11908ffc5aa246c00b4ff944ac34407c5ead770"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 1432,
+        "hash": "eb82036fb9dfd3d726fa3b9eb8f8135ae70e53491eca185d07d0a716c4032b5c"
+      },
+      {
+        "page": "services.html",
+        "chars": 1691,
+        "hash": "0a2317c5dea7ef4c496d7357b6ba7acec62b8d3f2f7ef0f8f9881fc7ab01c8a4"
+      }
+    ]
+  },
+  {
+    "folder": "template-008-premium-car",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 383,
+        "hash": "7de7fded5d407405b16229df8ab401d938e6ae16cf907176ebbc914aa7d6c35e"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 557,
+        "hash": "30611629ede6d24a9a5030f8257180f30c8c7d547260052d8c5f1c52f95c26ea"
+      },
+      {
+        "page": "blog.html",
+        "chars": 315,
+        "hash": "37aecd243f6f0a225e3d45f69cddfb8210ef5b59b89df84803d4e47dace04e19"
+      },
+      {
+        "page": "booking.html",
+        "chars": 357,
+        "hash": "1f51932a95b22d36e6015b39fba2498287044a663a7b2c8eb48489a2c7c5cc41"
+      },
+      {
+        "page": "contact.html",
+        "chars": 391,
+        "hash": "0c26c0c20ccb6ad7410351402f1a28c5fbfc98b2e4a9e0b2806f062874275533"
+      },
+      {
+        "page": "faq.html",
+        "chars": 458,
+        "hash": "ba05116ccfbfb2b2fecdd43e7f2d1c896670daeef95fbf045415a85f481b719e"
+      },
+      {
+        "page": "index.html",
+        "chars": 614,
+        "hash": "617ddd201ac2325e008c8555925b915aa9d6db5941cabcd4b65455686b305eae"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 470,
+        "hash": "b6eb870374eae8bfabf509c8e2536d25f2248ce3a9e6262b97bff68f3ee26bb7"
+      },
+      {
+        "page": "process.html",
+        "chars": 447,
+        "hash": "a400d9549e42b8a3bd776fb3d8673399a2b44573e031bf8e286534ec186e61ba"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 388,
+        "hash": "040f71f4d93453df07648c80e076084c6405ca4fa3989a9d61ca328071f03a5e"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 477,
+        "hash": "1a41b08000af77b3896743df95e8e4a2d25c22ac8b0e1dbc0b3f41764c81a44c"
+      },
+      {
+        "page": "services.html",
+        "chars": 386,
+        "hash": "c65a11bb72ac1ef58460e6577e1e24b8013319c01e4b86f49552a2609f659023"
+      }
+    ]
+  },
+  {
+    "folder": "template-009-night-spa",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 369,
+        "hash": "7059c52b5bbb2630a64ae7f0952e7a8ff25bd58c695ba37c827575faa9d411d9"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 1676,
+        "hash": "65d18d31da4437b8838141fad868f6f2317d929a101ddc712066754e4ed142d7"
+      },
+      {
+        "page": "blog.html",
+        "chars": 1002,
+        "hash": "3967adc8ead04289e29c45cc818536d10ff46c31f7b4f27b510020567ed43645"
+      },
+      {
+        "page": "booking.html",
+        "chars": 730,
+        "hash": "5aa7a76ec40860f13020f96a20c7e7be2f4664b01d1e20e428fb8074123036d7"
+      },
+      {
+        "page": "contact.html",
+        "chars": 1114,
+        "hash": "a893b0a57506cf7181d0e4cf20e8135173d31797a07525a4e7dab2fd67a8d253"
+      },
+      {
+        "page": "faq.html",
+        "chars": 1327,
+        "hash": "4f43c151d1944bb85da15479d84f21b968357ed21fa9c751ff3bf1deea81a9be"
+      },
+      {
+        "page": "index.html",
+        "chars": 980,
+        "hash": "588ce5ac69cd74c5a38871e50d0a7ee54f90dd9ff0f7ef085c9d4e30319a6779"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 758,
+        "hash": "e6d35c3325d4e6f18314c73f5cdf11ee53b9d3c5493118f3d19cf7d66ea49f97"
+      },
+      {
+        "page": "process.html",
+        "chars": 303,
+        "hash": "737d3b7ea259c2aa94db2372beeb2f052c94c8ad6dc66a51ea3098914a37758d"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 769,
+        "hash": "e5222d2cad4dd82de3534fedf120457796d261250dea0d22e91fa345bfc34640"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 367,
+        "hash": "f0e4f162f45a8c98baa7819d6223b2618ff1c447d7e3b1e81d2d80c33273f453"
+      },
+      {
+        "page": "services.html",
+        "chars": 871,
+        "hash": "4e31675d90ef589d368859664cf51582e99ad93e71084e30e5f7b746e7a98792"
+      }
+    ]
+  },
+  {
+    "folder": "template-010-architecture-dark",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 438,
+        "hash": "a983879bac5c2120c3b7d24d1c9a59abe02e46261af70913b47494f98e29594b"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 503,
+        "hash": "4056dd194ceb96bed20ad44cfdc9656bd10c81936282d5b2236879ee34f8037b"
+      },
+      {
+        "page": "blog.html",
+        "chars": 298,
+        "hash": "5c5b07654aa49fa7a14db13dd1f2d388d2dfb1486b6711cab62f9db3804f67fe"
+      },
+      {
+        "page": "booking.html",
+        "chars": 343,
+        "hash": "d7106f65a257b194c776de7f837abfd8686ff8c53b2b283abf49f9f9db9bdcc7"
+      },
+      {
+        "page": "contact.html",
+        "chars": 376,
+        "hash": "bd66eb572fc7247e05bf1425fa4c0226f219a47940d2771737a6d6a04e2caa05"
+      },
+      {
+        "page": "faq.html",
+        "chars": 1419,
+        "hash": "d89fd0ca8d762cdcfa718a906209c245a4a0c84ebf04d9daaf2048ca16d427ba"
+      },
+      {
+        "page": "index.html",
+        "chars": 1732,
+        "hash": "14cff8f7a64b175da535c793c1598e558e593ccf894d57505a5329029a9c0c03"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 1697,
+        "hash": "83ad48a7d52388fc0c814ecca59bbeefbe1a33bffdcc7ac427817a2707db0a49"
+      },
+      {
+        "page": "process.html",
+        "chars": 1738,
+        "hash": "1c29950d505c50dc1b227e65bed689084f854239b627edb417f9f70f75aa4e1b"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 1202,
+        "hash": "4c2224e73fc59be854d0287619080bcd058c57a75d1c6c974cff6a4ebbc7c920"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 1204,
+        "hash": "39ef2f15e35c71ea71562c010ce103f8738ea5d88b2f76b53e96f688415c0297"
+      },
+      {
+        "page": "services.html",
+        "chars": 404,
+        "hash": "3bb3eba5ebab4023b26ddec3427210bf62d44853ef17ca31eaff4898d8500d3b"
+      }
+    ]
+  },
+  {
+    "folder": "template-011-music-festival",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 331,
+        "hash": "41469f35f0b697aabb66a07160263c2a5c5768ee118302d1b590e3be47a15d26"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 382,
+        "hash": "60ae793c9b52a7a23674eb111d49dbf3270144a7927d70d5d0110e8d468a812b"
+      },
+      {
+        "page": "blog.html",
+        "chars": 318,
+        "hash": "60b50fc7bf5ae6f1a42b14b57b56bf054e4e8b92f092de8dec0656a5ee8bc495"
+      },
+      {
+        "page": "booking.html",
+        "chars": 365,
+        "hash": "622e458604e212722a34c55b8715e43a92512ce666780eb58d4fa489e99e3df7"
+      },
+      {
+        "page": "contact.html",
+        "chars": 368,
+        "hash": "d4d83f7af876872c723e1415a8ebc43e7e783fecd5748722513a18d911e0f793"
+      },
+      {
+        "page": "faq.html",
+        "chars": 418,
+        "hash": "c97bca1925f8037e02ba327b809b396a60d17aa9ec94b694e6f87ee358a1ea58"
+      },
+      {
+        "page": "index.html",
+        "chars": 1768,
+        "hash": "263f087583b9d9277ad570a14ca24d3fb62c0982a6af199d1f4e3548e14c3c8a"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 208,
+        "hash": "096a063d182881995b7449c00e728b2ecb3394efd7c0c4690cdaa7f1df9081a0"
+      },
+      {
+        "page": "process.html",
+        "chars": 399,
+        "hash": "1040beb13612f79f1321c7597e2cc563375ab8e3695146f77d9bd22870be3afc"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 360,
+        "hash": "e5669315b4458d2d5c14e5e47596016e7c03cc410e01bf1f37b3292b9d75656f"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 390,
+        "hash": "fcbdcf32967409fbca6ac33846530e24d1daef774cc2359e80674c0c453e0ec3"
+      },
+      {
+        "page": "services.html",
+        "chars": 679,
+        "hash": "64677053be0f75b590c25278cfe74ec5db4ff8863a59aee4f47deff0bb18e86f"
+      }
+    ]
+  },
+  {
+    "folder": "template-012-art-gallery",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 430,
+        "hash": "836356aed839d7916d43c99d267471b367d6b8e25bc8fd6217db0ea50e5beb99"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 386,
+        "hash": "c501b951b52e007294f47b8bc72b040ea01e8812c1cf69cdb44dc3dc13b96f92"
+      },
+      {
+        "page": "blog.html",
+        "chars": 310,
+        "hash": "048249bf13e9676f92c1d61e4a2f1de1a6ddb55edeab74755bbf68b8499a252d"
+      },
+      {
+        "page": "booking.html",
+        "chars": 423,
+        "hash": "29f7d26bf638c0f7c79b5e3d4b2dce17b6fcbeac913fdc2be156a23ff0a1a7a8"
+      },
+      {
+        "page": "contact.html",
+        "chars": 386,
+        "hash": "2bcfeeb4d80ad89fd01b0535be44e957a385b5c61e3bce14e2661fb041acbdba"
+      },
+      {
+        "page": "faq.html",
+        "chars": 427,
+        "hash": "2321ede8063fac093c3e182df8327eecf006a2e9831b27dee5003bcc6fcc4ac2"
+      },
+      {
+        "page": "index.html",
+        "chars": 504,
+        "hash": "b182c0e231bd0e3dd1c72d25b7688b4ad7fe2fbc624f23f1e94ef40aae0120e9"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 303,
+        "hash": "0fe965e682af8f112dc190c65c8c132079f1244ff2aa4dfec67fe67e3b7d1254"
+      },
+      {
+        "page": "process.html",
+        "chars": 296,
+        "hash": "d1955c227b89166cd267656111fd1932eb27aa8e0c165291d15b56b8cbcc841a"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 383,
+        "hash": "a7cede174829cb83b3d469bffbd07ed3027ab30b349bcaf4bd9f045d34bfe36a"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 373,
+        "hash": "d4f2ddec2ca1009f705c7fc567ac5933ef7829ceebbab8aa36d6664c38fb5ac8"
+      },
+      {
+        "page": "services.html",
+        "chars": 340,
+        "hash": "3fe9654d7077116456808ac02b6f8126391eb53cce865381bbf91b8c5ae09766"
+      }
+    ]
+  },
+  {
+    "folder": "template-013-beauty-studio",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 578,
+        "hash": "447bded6f0ca06259db5a897009128378bc7543ef71a25c4607d42d3d0c8657d"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 736,
+        "hash": "2b8a3430024b1de612f4ee2c7be453f87aa6dcf530c3c9ccd38c19120370af04"
+      },
+      {
+        "page": "blog.html",
+        "chars": 483,
+        "hash": "d8d5def7bb958e283de95b5d6b1b57281ec92d010d1c92230c83d857b64a825c"
+      },
+      {
+        "page": "booking.html",
+        "chars": 587,
+        "hash": "c6f930ea353cdccf6b64f38ee186c53c2795fed0099bbed0f88f96fb691ab39c"
+      },
+      {
+        "page": "contact.html",
+        "chars": 534,
+        "hash": "5899086e35dfcf1130af2be681a2f5411f71b57060e1794e569c57ed4e4ad7f0"
+      },
+      {
+        "page": "faq.html",
+        "chars": 854,
+        "hash": "eecd53263917bbeceb1e5b242f359b3ed9f8553a0d59702f74e39449251648ec"
+      },
+      {
+        "page": "index.html",
+        "chars": 1159,
+        "hash": "ea4dc6b4812163203908dce7e58688abb06bdc96124d8292306ba90f9a2a626f"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 480,
+        "hash": "0a32731b1c0886968e7f7807ff7d8764512b77dd89eadc811c9615ff404b1832"
+      },
+      {
+        "page": "process.html",
+        "chars": 455,
+        "hash": "db3bc00af88acf49aceb8e5cc7eb5bf70a8d437849439c512399d95b0afc65b9"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 703,
+        "hash": "76a945f14613a1dd76be5d594486cd65025211d815016b595b8cbcb29efb1a3f"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 736,
+        "hash": "a145f5a51afd2f2a34cfa09f9d11bd6463ccb272686ec72f878faf1f73ba42d2"
+      },
+      {
+        "page": "services.html",
+        "chars": 578,
+        "hash": "b53b660eb4d92ecb875a2b8713a2b96da19dd333447c1e2aec768ac632f6e3dd"
+      }
+    ]
+  },
+  {
+    "folder": "template-014-family-clinic",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 389,
+        "hash": "2b0bb12373cc8e78eb31289fd2831064abd2581778fe5f25537ef4eca47ab4f5"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 379,
+        "hash": "14b3f30965933e8e4c0af277a7e4b8e99b9ebc12c6ec22d9044828f58930dcfd"
+      },
+      {
+        "page": "blog.html",
+        "chars": 325,
+        "hash": "dd7d836c276ff7c8b31423b71d016883af795e8fe010307681257115632ad45c"
+      },
+      {
+        "page": "booking.html",
+        "chars": 310,
+        "hash": "9d4d0cd42958d958ccd65d4cc67d16e0dd607d1d6c297314609f5afaa67245a4"
+      },
+      {
+        "page": "contact.html",
+        "chars": 354,
+        "hash": "25a73f2c2517bbede3f8c3036c4f90f81b42bedf19b8d269f884f5645d5a3a4d"
+      },
+      {
+        "page": "faq.html",
+        "chars": 446,
+        "hash": "15894b3da6480a6dcb040755e0d3a329ed28de0d150c2a8d44c2e15992796e3f"
+      },
+      {
+        "page": "index.html",
+        "chars": 1561,
+        "hash": "0164a54ae18a8ab1693cbe9b2acb8031d87f41b40e12e936301c5daf6882f445"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 241,
+        "hash": "eebe4457c2491b5dc00f9895bbd3cf6ca6322037bc737b2bdb69005de52563a7"
+      },
+      {
+        "page": "process.html",
+        "chars": 332,
+        "hash": "6be730ca6e80eaa2f1120f9925a0600a5a5867785c687fc33e0ef0f57f58bb6a"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 349,
+        "hash": "17a5e2cc43d85abfff36731cbcc97c84e96a6911ef6063f642146a1cd0ebb175"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 375,
+        "hash": "8bae05293c23ff82f3190e7fe057c6b9c701ac8fc2cdf35063493c1c8b18af4c"
+      },
+      {
+        "page": "services.html",
+        "chars": 426,
+        "hash": "4cdafd20a101c46af2523c06e741cbdcf7397551a9124dd8f1639d7b026b0742"
+      }
+    ]
+  },
+  {
+    "folder": "template-015-brunch-cafe",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 1456,
+        "hash": "770ca97c8826c3c7dee4b69eeb7875b295e8a613104f4f7b4683d990c13742a3"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 1586,
+        "hash": "161382398973615a5b2ab077cc78b5bfc8c5b37b0a004a2e7767a4d6645228d4"
+      },
+      {
+        "page": "blog.html",
+        "chars": 290,
+        "hash": "4db79565bc397b65972ccec32a07184b21be635d3d7b5f381ff6049610245661"
+      },
+      {
+        "page": "booking.html",
+        "chars": 291,
+        "hash": "618dc2c6c174c314a7b68a28da2b9ca9c0db65dd9ba2b6f58a406d26f9fa39e5"
+      },
+      {
+        "page": "contact.html",
+        "chars": 962,
+        "hash": "2e5e607aa9c0b4cfc74154d263ba0bffe71fa0c0f694818a3fd78a6b39896020"
+      },
+      {
+        "page": "faq.html",
+        "chars": 284,
+        "hash": "5beb9525a5df39c362ab8333d35b8ccf91ffe56bf9efe45e8de78a1489beda19"
+      },
+      {
+        "page": "index.html",
+        "chars": 1233,
+        "hash": "3c5518eb2a014c09210c39963b10a679bc2a3664dacf77cfe67412ddd5ae0f64"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 842,
+        "hash": "c8efeddc163cddb14511324f4027ca1a407a3c918d3d2010d36b860058e17c5c"
+      },
+      {
+        "page": "process.html",
+        "chars": 337,
+        "hash": "3fa8ab3d7bf70b908f81fb40d31e4e4e2f3752adc1b0083ce50c66956e29354f"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 287,
+        "hash": "f9036c856e12c4c4ee549bec8efb2a6efd4f5243189720cfa1c57b241c398030"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 1111,
+        "hash": "c2504a3f627ea13eeb1890c1b9a207583d3fbaf6cd8f33f7330f498a35503d8b"
+      },
+      {
+        "page": "services.html",
+        "chars": 1106,
+        "hash": "1f523693b6d06a425169bf798b0ad9aebc645438d28d2329eab2b0f81d24579e"
+      }
+    ]
+  },
+  {
+    "folder": "template-016-flower-wedding",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 1540,
+        "hash": "c4e770ab32840c0574d2893d0e0d78ea1d3e612240d982b099d1c89454403d7e"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 368,
+        "hash": "443f7b4398cddabca9b00888d73ea5e9cfa7a907de9c5eb1cd6a53a3c3dfbf0f"
+      },
+      {
+        "page": "blog.html",
+        "chars": 279,
+        "hash": "da6427f26851f44e24e7f39a6c6d769608dfb199d0f221f2ed6fe2ce79c241c3"
+      },
+      {
+        "page": "booking.html",
+        "chars": 780,
+        "hash": "630d2054d69101d778ecce9d56116d167390f5033dcbfbf00ab20de96a659559"
+      },
+      {
+        "page": "contact.html",
+        "chars": 243,
+        "hash": "208034e6b13d96ce87f5f40b7f002e7e3eb899bb7f137b2c0667500c1cfbdb16"
+      },
+      {
+        "page": "faq.html",
+        "chars": 1204,
+        "hash": "82f1dba3f3b616dadb369bc95a739d7e080fe582770437ee28c0aa110961dba2"
+      },
+      {
+        "page": "index.html",
+        "chars": 485,
+        "hash": "3a1e062f7beca2c30cd2aea659b4f3f51eb8adef8f0b7255a1999e2977c75745"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 194,
+        "hash": "4d3bce8b10fcc59ada4e14d84b7824d58a05194b1f6422b634388da625cf88f7"
+      },
+      {
+        "page": "process.html",
+        "chars": 378,
+        "hash": "8f0427c61e8c350414318ed8aa5fea3b33b69d2eecbe610782f057cdca451620"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 386,
+        "hash": "44e9fd9011e47c8aea9654ced3be0a0526cf8ced87b0c179adf1d59688cf4b75"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 387,
+        "hash": "d5fe8038939d81c4cfd11f5c37fd4c0d2a846ce36571ceab0a8022b56f795db0"
+      },
+      {
+        "page": "services.html",
+        "chars": 955,
+        "hash": "0f9c50c0b04c6947a6c71466bd6e395b80000e5ce949cc5a2971e8118b0a768c"
+      }
+    ]
+  },
+  {
+    "folder": "template-017-organic-grocery",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 378,
+        "hash": "ecc220b25a0a2ccdcf165693376a2b5516ce4c0275fc805a81ae45de38be31ec"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 276,
+        "hash": "80516109570e2ec03d65fc32942406fbe4ce97af90f6a771ada92a656d108364"
+      },
+      {
+        "page": "blog.html",
+        "chars": 252,
+        "hash": "f27e5f27a0084eaf36efa365049d3300d2e1094e2fa106b42583ba13048321ab"
+      },
+      {
+        "page": "booking.html",
+        "chars": 139,
+        "hash": "e14d2ceb6bdbf01e79fdf6ebceb781cf8391586df7e02075296be73435ffcabd"
+      },
+      {
+        "page": "contact.html",
+        "chars": 124,
+        "hash": "cc454e893f7d710961efa66c4fce5a72141cf6a5c2cc1d0b3e7cad598b639175"
+      },
+      {
+        "page": "faq.html",
+        "chars": 1424,
+        "hash": "48a8a7acafcce5de45924444e1afaabf49493206804b44fd618bada6a25fdae0"
+      },
+      {
+        "page": "index.html",
+        "chars": 674,
+        "hash": "4b010e5b9faa7982e95e310901172b7bbfef1a4f9cddf0becbfe8168d37420fd"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 249,
+        "hash": "016974ca29470c54f2896f201293782a1808e9f1fde5413269c115f2f7b1cf1a"
+      },
+      {
+        "page": "process.html",
+        "chars": 222,
+        "hash": "7d6626d35669209035b90d51e997947642513eb6634d1dfb0c218e5327992c28"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 207,
+        "hash": "72b1039e2badf2d451aceee2bbcbac78d89e3086ed5a4ddf6c3ad6784f50e9d0"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 356,
+        "hash": "c9e4063db8a1fe27f653554fe23915227ed22ed8439927fdb121a0c56487d5e6"
+      },
+      {
+        "page": "services.html",
+        "chars": 268,
+        "hash": "69897b20967c26281209ee6b54cf0bfe5d1830dbe95178b0a5e37294ba02eec2"
+      }
+    ]
+  },
+  {
+    "folder": "template-018-language-school",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 1227,
+        "hash": "a089bc3ee373577d4cc2bc6750c01994f4a3093d3c6907a12dc1afc4513b3561"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 1466,
+        "hash": "1e08f394751ef388a65f744b4f9cd88e586d718b0558c80253a6d380ec3438c3"
+      },
+      {
+        "page": "blog.html",
+        "chars": 1354,
+        "hash": "4ed14cc90141b32a83097ed3ffd738d99ea16f585d555d67f330740c56cabd22"
+      },
+      {
+        "page": "booking.html",
+        "chars": 161,
+        "hash": "2ea3ea75771a721a8b28da727c4d6793e23978e6a2adedd8983d128edfe9dfe4"
+      },
+      {
+        "page": "contact.html",
+        "chars": 846,
+        "hash": "4204a3e649e7eebc9d58a25cce96b08fa1fb884235443cde427bc4fc8301d00d"
+      },
+      {
+        "page": "faq.html",
+        "chars": 199,
+        "hash": "6b7eb9c63a491ea02c3f7830fb8994878d8073dc187dbc842f87be073426645c"
+      },
+      {
+        "page": "index.html",
+        "chars": 622,
+        "hash": "52ce0e74038a7aae05c1e33180a0f82458cfb5a547fa509915873264d9802f3a"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 1732,
+        "hash": "cd2c3c7d8dfa15a13853070bb456ea15f6c0e05e7a31d2a2d7924fc405a00041"
+      },
+      {
+        "page": "process.html",
+        "chars": 211,
+        "hash": "d9a1962e2b2bcb42f5be0f99267405bcb04bee03993f44b3dca25c6910685485"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 1399,
+        "hash": "1e3d13c55e2ff2826b6c64a86dc4694cc6584a29959d7feb6026da19d6245651"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 2304,
+        "hash": "f22a4644afeba2eb847497a83b19af1aea5d662761b7448f5983af5d804be156"
+      },
+      {
+        "page": "services.html",
+        "chars": 1392,
+        "hash": "99f2a2e1890c8ab797e3ff2a8dcb68daa8a5324ccda95094faa8444eb798cc96"
+      }
+    ]
+  },
+  {
+    "folder": "template-019-home-decor",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 772,
+        "hash": "adee8f6ad0237110a43ae76682b4a0efc926dfc7be414e8ab2567cd3e5583b5a"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 506,
+        "hash": "f477e65d6867d13e86aabf8cebbe761661826521c68632a6155720bbc7531697"
+      },
+      {
+        "page": "blog.html",
+        "chars": 351,
+        "hash": "44b6465b22638d89067b64112306f81c8d57a0f0e635d95404a72d4d2f90f83e"
+      },
+      {
+        "page": "booking.html",
+        "chars": 380,
+        "hash": "a9687d7a305268fedbff7b28db9607c254e311227e30b3be77050781268579bd"
+      },
+      {
+        "page": "contact.html",
+        "chars": 331,
+        "hash": "354b3db30248303059afd43cc9a421a66b8c6f65424da2827615ec05e0688ecc"
+      },
+      {
+        "page": "faq.html",
+        "chars": 408,
+        "hash": "79eed6640b3c8082609b005fe26bd1254240321f16e79db75ebe00383efacf71"
+      },
+      {
+        "page": "index.html",
+        "chars": 994,
+        "hash": "d5350bc9f9ee7cca602390b4e8cb75067573eda1006d35d1c7298d0f2bfb63bb"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 301,
+        "hash": "65b5b177a98a45114dee5bd45f7e5adb61e5129618ee9a4c0310f05545abd095"
+      },
+      {
+        "page": "process.html",
+        "chars": 294,
+        "hash": "a062397f45ee68efe998c95f9016490abfdd44bf7fb59900e6b617adf2fcb4a7"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 265,
+        "hash": "9687d7bc80379b6bc2a2ffa30b7c94e89704e2bcbc210b56664c51d6887eb873"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 405,
+        "hash": "e004f46ae268c4322fcdee9a505c5593cbc0e131fb87e5b31c68765c9dfce738"
+      },
+      {
+        "page": "services.html",
+        "chars": 267,
+        "hash": "4c741bb16716f777f8861e0721df4153dca7ad7b459c330e66cae6147853b286"
+      }
+    ]
+  },
+  {
+    "folder": "template-020-pet-clinic",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 315,
+        "hash": "698c32b67ed7b0c7f97362828651680e761a6aabde226d1a56c159a060954c86"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 331,
+        "hash": "3f007971f96927e792953fe997fa5f519d88ad66ac6b7649fd3bdb8c02fd385f"
+      },
+      {
+        "page": "blog.html",
+        "chars": 274,
+        "hash": "79adfab6fd8cee3aad9de645cad12c963988364d6e4e8ce67fe44e1b86cb0cc9"
+      },
+      {
+        "page": "booking.html",
+        "chars": 332,
+        "hash": "991d643e613e132a7e566ce10bc84e7ef4d7cb40943ae2e255d86bb66e61ecb4"
+      },
+      {
+        "page": "contact.html",
+        "chars": 312,
+        "hash": "4cd62c0c4e38ae48972d14094d2ca363e5effbdff520b15e087ac285d6c38c58"
+      },
+      {
+        "page": "faq.html",
+        "chars": 387,
+        "hash": "446bd100b6be7da508497b34baaa1bb6c746ec366711da91d04766741db7377a"
+      },
+      {
+        "page": "index.html",
+        "chars": 550,
+        "hash": "1907a0f87e24a1213d64cb9d52f2ff2b604439533f9a47e3dfa9e306a00e29c6"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 239,
+        "hash": "1383c66a7c6e501354924254b3f6ba4e1b1a7d1ed30c29366d48fc2e5030644e"
+      },
+      {
+        "page": "process.html",
+        "chars": 329,
+        "hash": "911596f8b8a8c755a94395e6633112b8666b5932e996799e4ff92272da4a96d7"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 284,
+        "hash": "09590d4defad04289f7577adb4ba9efe018a44ffa4030411ccfcaf873b25211a"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 376,
+        "hash": "21776f2ea898ad330a5a147932d83c02ff55445de01c9bc9cdf684df2820db5c"
+      },
+      {
+        "page": "services.html",
+        "chars": 382,
+        "hash": "33339ad0b50a287f45dd0c9261009b290d43b677c63944e4e74a2119b2408203"
+      }
+    ]
+  },
+  {
+    "folder": "template-021-local-farm",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 664,
+        "hash": "66ff56e0b4227bc05e4e443d524b4b8ec29549022eec705679512951dc95e07f"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 282,
+        "hash": "581666c222ae5ba2c316be3ed312329011840e081b713c229c0e8ea8ee3d078f"
+      },
+      {
+        "page": "blog.html",
+        "chars": 213,
+        "hash": "349d6da87a24b4784a2b08182270751b56706300107f779b275c9de1fa994f4e"
+      },
+      {
+        "page": "booking.html",
+        "chars": 261,
+        "hash": "d5874c6896eb65eff16b40db80b158d521db0ca9470dbdfb60d92a596606329c"
+      },
+      {
+        "page": "contact.html",
+        "chars": 222,
+        "hash": "86ab923d7f9af72ad8c1484aeb77e1a6cacf203e721a09ba843752e138de3a2c"
+      },
+      {
+        "page": "faq.html",
+        "chars": 353,
+        "hash": "40a73ab62edc24eedf80935a422568b656131541ae22e79c7bf4f63ce1ea0659"
+      },
+      {
+        "page": "index.html",
+        "chars": 367,
+        "hash": "16db4deb6daf359d0be64067b10a1ae8c791aa9914b42cc462dbdfa01500f2a7"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 561,
+        "hash": "17a4a6448760b8c3fa3ede25793d4f63ae3412d0e8a62add7c4a4bd885de4241"
+      },
+      {
+        "page": "process.html",
+        "chars": 251,
+        "hash": "c75b36310ac925603c8cd7f4817bc01ea0d1526777dfde4b8457cda9283a2629"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 552,
+        "hash": "f687ec66a6b3f798574761fe13124f8ab88e6bc851dae5f7e78738c1f2d0fa2c"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 612,
+        "hash": "951b0a3aa32453bf02fbead1772f27d7ef2eec0e39e7c5260f6435915dda730f"
+      },
+      {
+        "page": "services.html",
+        "chars": 632,
+        "hash": "bee3ef6fe7b6ae70127303dd902f03b0b7b3ed333c4132dec690eb5412b31107"
+      }
+    ]
+  },
+  {
+    "folder": "template-022-bookstore",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 329,
+        "hash": "872e15807a87a91ec3e5148745ed82edf5a4ff8c6c88a9cb1f5b873f59ed759f"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 1641,
+        "hash": "516613d42ceedda98027888dfe765a94e1fc831b2e711794bccf16d9fd7df524"
+      },
+      {
+        "page": "blog.html",
+        "chars": 899,
+        "hash": "102c7a3f69827d0d324ca51d671d7e11524ab65a45818399a76f337ee81dbf19"
+      },
+      {
+        "page": "booking.html",
+        "chars": 686,
+        "hash": "b9318b7dd7a5ebfd39d6b173a868f7c6535786d38b1c9d40af26f29e9deda72e"
+      },
+      {
+        "page": "contact.html",
+        "chars": 902,
+        "hash": "09b0de1d4d08b92d0ee16a9b34e6c3e424f3f4501a09cf82bec78dd45b97e8ec"
+      },
+      {
+        "page": "faq.html",
+        "chars": 1206,
+        "hash": "adb94513100c40e3d0efeff407eeca14ff3ee946c22db3b785a13853f5366038"
+      },
+      {
+        "page": "index.html",
+        "chars": 526,
+        "hash": "067ad26ac30aa78f0ccbedb101d580fe0edd80c74f80944d1ac4d29bf3d703bc"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 252,
+        "hash": "b055c95360b7199b188fb1b4606ca0912e7a76b8f8c42740f65421e936943ec7"
+      },
+      {
+        "page": "process.html",
+        "chars": 678,
+        "hash": "901a0633bc4205f438f1fcc5b07f72e407f4f96f0009f645251f0b6b0ec74dc1"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 1034,
+        "hash": "1ec26a359a95190e7691cdd48eecb16ed76251542ef7613f8602497248526306"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 359,
+        "hash": "278739ddf5c340798c4ed2f2b5feb3480a00c2f522690fbadc46463c6d69ed45"
+      },
+      {
+        "page": "services.html",
+        "chars": 344,
+        "hash": "df9fbb79589e3adeed644f45fda4e9d25a7e1547ac6e1633280af6b1a54939d8"
+      }
+    ]
+  },
+  {
+    "folder": "template-023-coworking-space",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 477,
+        "hash": "a0f55be3396300817e950d5acca0d7430b687106d84b88e295870429cfb47709"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 537,
+        "hash": "4a40d68d005518390f6371da0fe66a5385be9ec8e622de1e5d955ab6b448ba54"
+      },
+      {
+        "page": "blog.html",
+        "chars": 394,
+        "hash": "22e879fee0baeb8f6955db670b8539483fdaae11c71c49ae62c33149fd1886cc"
+      },
+      {
+        "page": "booking.html",
+        "chars": 380,
+        "hash": "5336981fa6ed8caa49218b15c97cf63159ec5da118c40aa0f32fd055900645b1"
+      },
+      {
+        "page": "contact.html",
+        "chars": 430,
+        "hash": "60f4ef90db64e5a8c3ab81c540f16402355fd873dc54891c17a47b1947543e85"
+      },
+      {
+        "page": "faq.html",
+        "chars": 514,
+        "hash": "5f30e7c894be7259cca8ac1a68a21238242bd43c086e4a10cc99faa530454e8e"
+      },
+      {
+        "page": "index.html",
+        "chars": 679,
+        "hash": "18b1d994d9bf6c1aab80b43f89c74e05d2d2fe25d51e54ba3af02b08c5fc5c20"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 373,
+        "hash": "c5da806f66537878c2c415525c19217788554f9ae2fb48bb933cb7d5af994912"
+      },
+      {
+        "page": "process.html",
+        "chars": 383,
+        "hash": "bb2f5f8b07873003306ae23f16b0afd0ba87d2851d01d2d32a7176f0c1014d98"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 418,
+        "hash": "ace41559a40ee9c4dab99ee75c4f8ec413d713227c0ff718b0dca970fb139e51"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 400,
+        "hash": "3f1456020dee0526454288560e9543352a702940e29986904cbc2936e37f5e14"
+      },
+      {
+        "page": "services.html",
+        "chars": 486,
+        "hash": "4eabfdeebefe6df17c8267020d1e40741323eefa4a6190c7cd991e0963f988e7"
+      }
+    ]
+  },
+  {
+    "folder": "template-024-community-festival",
+    "unique": 12,
+    "pages": [
+      {
+        "page": "about.html",
+        "chars": 538,
+        "hash": "11c7c0bfa05f21fbda263fe0428df12bfaf9b3ced3c23b50f570ac65fc852a1a"
+      },
+      {
+        "page": "blog-detail.html",
+        "chars": 629,
+        "hash": "7188b0ca2a87a7132ab8b129c67a5192cd184926b93f71a66d0cd7122cb7c036"
+      },
+      {
+        "page": "blog.html",
+        "chars": 383,
+        "hash": "7a141bfad6c679112186a31d3fb1861fe4a9be5987b9153a887dc015e5fdd218"
+      },
+      {
+        "page": "booking.html",
+        "chars": 419,
+        "hash": "bb5e73e48442cfed8bc792ab1dd38149ddad9cd441f449d02f6e6a00a0609f6d"
+      },
+      {
+        "page": "contact.html",
+        "chars": 556,
+        "hash": "ad6580765b0395b179e6e5ba7879846fbe7b443dbf55a36361c8e690d31450de"
+      },
+      {
+        "page": "faq.html",
+        "chars": 617,
+        "hash": "a9ee5143d13e6da0f391374271c6c36ccc7d70ba319aecc0ef0b8ed443397067"
+      },
+      {
+        "page": "index.html",
+        "chars": 724,
+        "hash": "d0422061ddd588551086c4ac6094e7f0920612909a34173457101dd9e1765703"
+      },
+      {
+        "page": "portfolio.html",
+        "chars": 475,
+        "hash": "7d63f6681f53b5c01f17725daa9652c479f39e69d32126dbf4774e42b533849e"
+      },
+      {
+        "page": "process.html",
+        "chars": 425,
+        "hash": "76bc97482013a4acd3fccde66d7fb42bdee89a834f38eb786b347629704140da"
+      },
+      {
+        "page": "reviews.html",
+        "chars": 393,
+        "hash": "fcb53393f29308ea5c69a853e393d55979291127e4e54a3d88f476b1587808a6"
+      },
+      {
+        "page": "service-detail.html",
+        "chars": 429,
+        "hash": "a2d98b7c124a0c7d2f1c21ecf66de82c2c242a4f2ee8dee70cf92e2127721ff4"
+      },
+      {
+        "page": "services.html",
+        "chars": 447,
+        "hash": "76584b2dcfae7fcf71c012557b3daeaf9accc7621bb41a3db78058264d9e8643"
+      }
+    ]
+  }
+]

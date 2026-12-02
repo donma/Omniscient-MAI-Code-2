@@ -1,0 +1,311 @@
+[
+  {
+    "folder": "template-008-premium-car",
+    "pages": [
+      {
+        "page": "index.html",
+        "main_chars": 614,
+        "main_hash": "a940505a0737e135b42ad86b23e9271c",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "about.html",
+        "main_chars": 383,
+        "main_hash": "951e3093126e16d884d48030cbe9588a",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "services.html",
+        "main_chars": 386,
+        "main_hash": "53afb8fcd621b9aa5b3351e0fbfc4ffa",
+        "h1": 1,
+        "images": 5,
+        "external_images": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_chars": 477,
+        "main_hash": "ec9a60d91d8ec3e8ea898a79075c9550",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_chars": 470,
+        "main_hash": "f6f7d3ce98dd209f28dded51e4a07edd",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_chars": 388,
+        "main_hash": "00268e556b230b4e5e2acdc4f251dc0d",
+        "h1": 1,
+        "images": 4,
+        "external_images": 0
+      },
+      {
+        "page": "faq.html",
+        "main_chars": 458,
+        "main_hash": "aa6e5951dcb3bee16d4b99b2ebb3585d",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "booking.html",
+        "main_chars": 357,
+        "main_hash": "235b303faff6f70362ab6b577ebc01de",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "process.html",
+        "main_chars": 447,
+        "main_hash": "8d63bfe67bff31cbfe9a1765449db05d",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "blog.html",
+        "main_chars": 315,
+        "main_hash": "6b46a14c003dee943753ad7b2aebf942",
+        "h1": 1,
+        "images": 4,
+        "external_images": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_chars": 557,
+        "main_hash": "5cdc1e37f76fb457f32d7dea55e274e0",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "contact.html",
+        "main_chars": 391,
+        "main_hash": "ab1a37fbb2177ed51fc20544e12233c7",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      }
+    ],
+    "unique_main_content": 12,
+    "duplicate_main_groups": {}
+  },
+  {
+    "folder": "template-009-night-spa",
+    "pages": [
+      {
+        "page": "index.html",
+        "main_chars": 980,
+        "main_hash": "5538eef5f6f69f9dece66df6a2cd5821",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "about.html",
+        "main_chars": 369,
+        "main_hash": "8c1caf3528c4b75d00139c078b16d0e6",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "services.html",
+        "main_chars": 871,
+        "main_hash": "7e5b095ab25c5f37340451d74981242d",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_chars": 367,
+        "main_hash": "1202779a664c139c8764a0a6d98be2e3",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_chars": 758,
+        "main_hash": "d4cb8ad93e454d68d492fa3876e1f46a",
+        "h1": 1,
+        "images": 7,
+        "external_images": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_chars": 769,
+        "main_hash": "d18f8e4f36bd1f46a033c38baf11f524",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "faq.html",
+        "main_chars": 1327,
+        "main_hash": "611733d1fd2b63bdfe0b67d57a1dc07d",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "booking.html",
+        "main_chars": 730,
+        "main_hash": "b708c799dd85ccb8546ff8f2a8c90385",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "process.html",
+        "main_chars": 303,
+        "main_hash": "007e16912b992e873515a6d8efa86ec2",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "blog.html",
+        "main_chars": 1002,
+        "main_hash": "b733d922298c13001c3418c838c8ec90",
+        "h1": 1,
+        "images": 2,
+        "external_images": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_chars": 1676,
+        "main_hash": "bd15a4b9acd71b8f1f586005e7d77159",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "contact.html",
+        "main_chars": 1114,
+        "main_hash": "74f260329a4c64ddb7c2bd2f9d4f8ea5",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      }
+    ],
+    "unique_main_content": 12,
+    "duplicate_main_groups": {}
+  },
+  {
+    "folder": "template-011-music-festival",
+    "pages": [
+      {
+        "page": "index.html",
+        "main_chars": 1768,
+        "main_hash": "724bf9e3a99c93621f1e01c3ac06fc45",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "about.html",
+        "main_chars": 331,
+        "main_hash": "1c891ccbfebc879fab90d07f71ff435c",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "services.html",
+        "main_chars": 679,
+        "main_hash": "ec6a521280a5539733f5b5d736076d1b",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_chars": 390,
+        "main_hash": "62b04dae564ad98ffd79a1d95687748d",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_chars": 208,
+        "main_hash": "40ebd0517deeca4d0d55968599f18743",
+        "h1": 1,
+        "images": 6,
+        "external_images": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_chars": 360,
+        "main_hash": "ebdfbf16d554103c8c61fc15f3bb46ed",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "faq.html",
+        "main_chars": 418,
+        "main_hash": "357bde2a8cfc0f27bd8270dd29a13990",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "booking.html",
+        "main_chars": 365,
+        "main_hash": "5ac255fc844eba9aa86d3e4597ea0d49",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "process.html",
+        "main_chars": 399,
+        "main_hash": "b18c77506d256096985a631ace0ffe8e",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "blog.html",
+        "main_chars": 318,
+        "main_hash": "9fb2ea8fcf3080359e9282f5ec63debc",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_chars": 382,
+        "main_hash": "635a88275158b732e9059c552771bc6f",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      },
+      {
+        "page": "contact.html",
+        "main_chars": 368,
+        "main_hash": "b9114f95817f8de67d84610a3ce109b5",
+        "h1": 1,
+        "images": 1,
+        "external_images": 0
+      }
+    ],
+    "unique_main_content": 12,
+    "duplicate_main_groups": {}
+  }
+]

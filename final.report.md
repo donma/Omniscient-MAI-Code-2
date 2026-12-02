@@ -116,7 +116,16 @@ T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T02
 
 本專案沒有建立 React/Vue/npm/build 流程，也沒有用一個共用 generator 產生 24 套網站；各套均依產業、版型與內容節奏獨立施工。
 
-## 17. 資產路徑驗收
+## 17. 圖像與頁面獨立性重稽核
+
+- 全案真實圖片：486 張，全部使用本地 JPEG；外部圖片依賴：0
+- 禁用 SVG 拼圖作為圖片資產；SVG 圖片引用：0
+- 攝影型模板的零圖頁已補齊；僅 T002 資安與 T006 AI SaaS 依產品介面設計保留純 UI 型頁面
+- T008、T009、T011 的 36 頁均完成破圖與 1440px／390px 驗證，broken=0、overflow=0
+- 全 24 套均以各 12 頁 `<main>` 內容 hash 驗證：`12/12 unique`，`UNIQUENESS_FAILED_TEMPLATES=0`
+- T003、T015、T017 等已知 lazy-load 問題已改為可預期載入並重驗
+
+## 18. 資產路徑驗收
 
 - 24 套均具備 assets/css/style.css、assets/css/responsive.css、assets/js/main.js。
 - 既有 RWD 已內嵌於 style.css 的套件，responsive.css 作為相容檔留存；不改動已通過的版面。

@@ -68,3 +68,22 @@
 - 已使用外部素材：0
 - 已建立預覽圖：否
 - 現況：僅規劃素材類型、權利欄位、版本一致性與驗收規則
+
+
+## Stable local copies (2026-12-02)
+- `assets/img/t008-bef764d4e5.jpg` ← `https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=900&q=84`
+- `assets/img/t008-d0328ef3d7.jpg` ← `https://images.unsplash.com/photo-1473445361085-b9a07f55608b?auto=format&fit=crop&w=900&q=84`
+- `assets/img/t008-6d9094627e.jpg` ← `https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=84`
+- `assets/img/t008-a246f21cc8.jpg` ← `https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=88`
+- `assets/img/t008-a246f21cc8.jpg` ← `https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=82`
+- `assets/img/t008-76843eb024.jpg` ← `https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=600&q=82`
+- `assets/img/t008-76843eb024.jpg` ← `https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=900&q=84`
+- `assets/img/t008-d785017c38.jpg` ← `https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=1300&q=84`
+- `assets/img/t008-3c84f05dc7.jpg` ← `https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&w=1400&q=84`
+- `assets/img/t008-3c84f05dc7.jpg` ← `https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&w=1400&q=86`
+- `assets/img/t008-9af70acecc.jpg` ← `https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=600&q=82`
+- `assets/img/t008-9af70acecc.jpg` ← `https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=84`
+- `assets/img/t008-9451dd24c0.jpg` ← `https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=600&q=82`
+- `assets/img/t008-9451dd24c0.jpg` ← `https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=900&q=84`
+- `assets/img/t008-3c84f05dc7.jpg` ← `https://images.unsplash.com/photo-1562141961-b5d18053c5d6?auto=format&fit=crop&w=1400&q=86`
+- `assets/img/t008-90f1797209.jpg` ← `https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=86`

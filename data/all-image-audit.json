@@ -1,0 +1,2260 @@
+[
+  {
+    "folder": "template-001-luxury-bar",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 3,
+        "external": [],
+        "svg": [],
+        "main_chars": 885
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 1284
+      },
+      {
+        "page": "blog.html",
+        "images": 7,
+        "external": [],
+        "svg": [],
+        "main_chars": 675
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 652
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 558
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1120
+      },
+      {
+        "page": "index.html",
+        "images": 9,
+        "external": [],
+        "svg": [],
+        "main_chars": 1436
+      },
+      {
+        "page": "portfolio.html",
+        "images": 10,
+        "external": [],
+        "svg": [],
+        "main_chars": 495
+      },
+      {
+        "page": "process.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 1124
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 736
+      },
+      {
+        "page": "service-detail.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 693
+      },
+      {
+        "page": "services.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 1196
+      }
+    ],
+    "total_images": 53,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-002-cyber-security",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1743
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 932
+      },
+      {
+        "page": "blog.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 706
+      },
+      {
+        "page": "booking.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1224
+      },
+      {
+        "page": "contact.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 545
+      },
+      {
+        "page": "faq.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1791
+      },
+      {
+        "page": "index.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1543
+      },
+      {
+        "page": "portfolio.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 553
+      },
+      {
+        "page": "process.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 2467
+      },
+      {
+        "page": "reviews.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1142
+      },
+      {
+        "page": "service-detail.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 616
+      },
+      {
+        "page": "services.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1676
+      }
+    ],
+    "total_images": 0,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": [
+      "about.html",
+      "blog-detail.html",
+      "blog.html",
+      "booking.html",
+      "contact.html",
+      "faq.html",
+      "index.html",
+      "portfolio.html",
+      "process.html",
+      "reviews.html",
+      "service-detail.html",
+      "services.html"
+    ]
+  },
+  {
+    "folder": "template-003-fashion-boutique",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 2,
+        "external": [],
+        "svg": [],
+        "main_chars": 1155
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 2469
+      },
+      {
+        "page": "blog.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 1192
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 449
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1061
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 688
+      },
+      {
+        "page": "index.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 857
+      },
+      {
+        "page": "portfolio.html",
+        "images": 10,
+        "external": [],
+        "svg": [],
+        "main_chars": 1156
+      },
+      {
+        "page": "process.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 1376
+      },
+      {
+        "page": "reviews.html",
+        "images": 2,
+        "external": [],
+        "svg": [],
+        "main_chars": 1347
+      },
+      {
+        "page": "service-detail.html",
+        "images": 10,
+        "external": [],
+        "svg": [],
+        "main_chars": 1369
+      },
+      {
+        "page": "services.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 1309
+      }
+    ],
+    "total_images": 53,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-004-fitness-coach",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 555
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1875
+      },
+      {
+        "page": "blog.html",
+        "images": 2,
+        "external": [],
+        "svg": [],
+        "main_chars": 1440
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 306
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1094
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 475
+      },
+      {
+        "page": "index.html",
+        "images": 3,
+        "external": [],
+        "svg": [],
+        "main_chars": 783
+      },
+      {
+        "page": "portfolio.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 425
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1865
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 394
+      },
+      {
+        "page": "service-detail.html",
+        "images": 2,
+        "external": [],
+        "svg": [],
+        "main_chars": 1361
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 993
+      }
+    ],
+    "total_images": 16,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-005-film-studio",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1120
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 538
+      },
+      {
+        "page": "blog.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 240
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 417
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 384
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 475
+      },
+      {
+        "page": "index.html",
+        "images": 8,
+        "external": [],
+        "svg": [],
+        "main_chars": 1251
+      },
+      {
+        "page": "portfolio.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 317
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 473
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 411
+      },
+      {
+        "page": "service-detail.html",
+        "images": 2,
+        "external": [],
+        "svg": [],
+        "main_chars": 459
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1441
+      }
+    ],
+    "total_images": 28,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-006-ai-saas",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1148
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1474
+      },
+      {
+        "page": "blog.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 718
+      },
+      {
+        "page": "booking.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 662
+      },
+      {
+        "page": "contact.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 693
+      },
+      {
+        "page": "faq.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1070
+      },
+      {
+        "page": "index.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1921
+      },
+      {
+        "page": "portfolio.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 2262
+      },
+      {
+        "page": "process.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 746
+      },
+      {
+        "page": "reviews.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 844
+      },
+      {
+        "page": "service-detail.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1198
+      },
+      {
+        "page": "services.html",
+        "images": 0,
+        "external": [],
+        "svg": [],
+        "main_chars": 1249
+      }
+    ],
+    "total_images": 0,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": [
+      "about.html",
+      "blog-detail.html",
+      "blog.html",
+      "booking.html",
+      "contact.html",
+      "faq.html",
+      "index.html",
+      "portfolio.html",
+      "process.html",
+      "reviews.html",
+      "service-detail.html",
+      "services.html"
+    ]
+  },
+  {
+    "folder": "template-007-jazz-club",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1140
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 452
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 295
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 349
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 478
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 487
+      },
+      {
+        "page": "index.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1396
+      },
+      {
+        "page": "portfolio.html",
+        "images": 5,
+        "external": [],
+        "svg": [],
+        "main_chars": 992
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 395
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 410
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1432
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1691
+      }
+    ],
+    "total_images": 16,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-008-premium-car",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 383
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 557
+      },
+      {
+        "page": "blog.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 315
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 357
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 391
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 458
+      },
+      {
+        "page": "index.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 614
+      },
+      {
+        "page": "portfolio.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 470
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 447
+      },
+      {
+        "page": "reviews.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 388
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 477
+      },
+      {
+        "page": "services.html",
+        "images": 5,
+        "external": [],
+        "svg": [],
+        "main_chars": 386
+      }
+    ],
+    "total_images": 22,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-009-night-spa",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 369
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1676
+      },
+      {
+        "page": "blog.html",
+        "images": 2,
+        "external": [],
+        "svg": [],
+        "main_chars": 1002
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 730
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1114
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1327
+      },
+      {
+        "page": "index.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 980
+      },
+      {
+        "page": "portfolio.html",
+        "images": 7,
+        "external": [],
+        "svg": [],
+        "main_chars": 758
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 303
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 769
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 367
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 871
+      }
+    ],
+    "total_images": 19,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-010-architecture-dark",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 438
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 503
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 298
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 343
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 376
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1419
+      },
+      {
+        "page": "index.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1732
+      },
+      {
+        "page": "portfolio.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1697
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1738
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1202
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1204
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 404
+      }
+    ],
+    "total_images": 12,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-011-music-festival",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 331
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 382
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 318
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 365
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 368
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 418
+      },
+      {
+        "page": "index.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1768
+      },
+      {
+        "page": "portfolio.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 208
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 399
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 360
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 390
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 679
+      }
+    ],
+    "total_images": 17,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-012-art-gallery",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 430
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 386
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 310
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 423
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 386
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 427
+      },
+      {
+        "page": "index.html",
+        "images": 3,
+        "external": [],
+        "svg": [],
+        "main_chars": 504
+      },
+      {
+        "page": "portfolio.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 303
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 296
+      },
+      {
+        "page": "reviews.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 383
+      },
+      {
+        "page": "service-detail.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 373
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 340
+      }
+    ],
+    "total_images": 20,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-013-beauty-studio",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 578
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 736
+      },
+      {
+        "page": "blog.html",
+        "images": 5,
+        "external": [],
+        "svg": [],
+        "main_chars": 483
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 587
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 534
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 854
+      },
+      {
+        "page": "index.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 1159
+      },
+      {
+        "page": "portfolio.html",
+        "images": 7,
+        "external": [],
+        "svg": [],
+        "main_chars": 480
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 455
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 703
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 736
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 578
+      }
+    ],
+    "total_images": 27,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-014-family-clinic",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 389
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 379
+      },
+      {
+        "page": "blog.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 325
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 310
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 354
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 446
+      },
+      {
+        "page": "index.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1561
+      },
+      {
+        "page": "portfolio.html",
+        "images": 2,
+        "external": [],
+        "svg": [],
+        "main_chars": 241
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 332
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 349
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 375
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 426
+      }
+    ],
+    "total_images": 16,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-015-brunch-cafe",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 1456
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 3,
+        "external": [],
+        "svg": [],
+        "main_chars": 1586
+      },
+      {
+        "page": "blog.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 290
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 291
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 962
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 284
+      },
+      {
+        "page": "index.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 1233
+      },
+      {
+        "page": "portfolio.html",
+        "images": 5,
+        "external": [],
+        "svg": [],
+        "main_chars": 842
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 337
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 287
+      },
+      {
+        "page": "service-detail.html",
+        "images": 3,
+        "external": [],
+        "svg": [],
+        "main_chars": 1111
+      },
+      {
+        "page": "services.html",
+        "images": 2,
+        "external": [],
+        "svg": [],
+        "main_chars": 1106
+      }
+    ],
+    "total_images": 32,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-016-flower-wedding",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1540
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 368
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 279
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 780
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 243
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1204
+      },
+      {
+        "page": "index.html",
+        "images": 8,
+        "external": [],
+        "svg": [],
+        "main_chars": 485
+      },
+      {
+        "page": "portfolio.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 194
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 378
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 386
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 387
+      },
+      {
+        "page": "services.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 955
+      }
+    ],
+    "total_images": 27,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-017-organic-grocery",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 378
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 276
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 252
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 139
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 124
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1424
+      },
+      {
+        "page": "index.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 674
+      },
+      {
+        "page": "portfolio.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 249
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 222
+      },
+      {
+        "page": "reviews.html",
+        "images": 3,
+        "external": [],
+        "svg": [],
+        "main_chars": 207
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 356
+      },
+      {
+        "page": "services.html",
+        "images": 6,
+        "external": [],
+        "svg": [],
+        "main_chars": 268
+      }
+    ],
+    "total_images": 30,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-018-language-school",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 3,
+        "external": [],
+        "svg": [],
+        "main_chars": 1227
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1466
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1354
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 161
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 846
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 199
+      },
+      {
+        "page": "index.html",
+        "images": 3,
+        "external": [],
+        "svg": [],
+        "main_chars": 622
+      },
+      {
+        "page": "portfolio.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1732
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 211
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1399
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 2304
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1392
+      }
+    ],
+    "total_images": 16,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-019-home-decor",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 772
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 506
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 351
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 380
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 331
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 408
+      },
+      {
+        "page": "index.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 994
+      },
+      {
+        "page": "portfolio.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 301
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 294
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 265
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 405
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 267
+      }
+    ],
+    "total_images": 12,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-020-pet-clinic",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 315
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 331
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 274
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 332
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 312
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 387
+      },
+      {
+        "page": "index.html",
+        "images": 2,
+        "external": [],
+        "svg": [],
+        "main_chars": 550
+      },
+      {
+        "page": "portfolio.html",
+        "images": 2,
+        "external": [],
+        "svg": [],
+        "main_chars": 239
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 329
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 284
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 376
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 382
+      }
+    ],
+    "total_images": 14,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-021-local-farm",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 664
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 282
+      },
+      {
+        "page": "blog.html",
+        "images": 3,
+        "external": [],
+        "svg": [],
+        "main_chars": 213
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 261
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 222
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 353
+      },
+      {
+        "page": "index.html",
+        "images": 4,
+        "external": [],
+        "svg": [],
+        "main_chars": 367
+      },
+      {
+        "page": "portfolio.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 561
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 251
+      },
+      {
+        "page": "reviews.html",
+        "images": 2,
+        "external": [],
+        "svg": [],
+        "main_chars": 552
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 612
+      },
+      {
+        "page": "services.html",
+        "images": 3,
+        "external": [],
+        "svg": [],
+        "main_chars": 632
+      }
+    ],
+    "total_images": 20,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-022-bookstore",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 329
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1641
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 899
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 686
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 902
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1206
+      },
+      {
+        "page": "index.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 526
+      },
+      {
+        "page": "portfolio.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 252
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 678
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 1034
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 359
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 344
+      }
+    ],
+    "total_images": 12,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-023-coworking-space",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 477
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 537
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 394
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 380
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 430
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 514
+      },
+      {
+        "page": "index.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 679
+      },
+      {
+        "page": "portfolio.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 373
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 383
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 418
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 400
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 486
+      }
+    ],
+    "total_images": 12,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  },
+  {
+    "folder": "template-024-community-festival",
+    "pages": [
+      {
+        "page": "about.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 538
+      },
+      {
+        "page": "blog-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 629
+      },
+      {
+        "page": "blog.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 383
+      },
+      {
+        "page": "booking.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 419
+      },
+      {
+        "page": "contact.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 556
+      },
+      {
+        "page": "faq.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 617
+      },
+      {
+        "page": "index.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 724
+      },
+      {
+        "page": "portfolio.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 475
+      },
+      {
+        "page": "process.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 425
+      },
+      {
+        "page": "reviews.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 393
+      },
+      {
+        "page": "service-detail.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 429
+      },
+      {
+        "page": "services.html",
+        "images": 1,
+        "external": [],
+        "svg": [],
+        "main_chars": 447
+      }
+    ],
+    "total_images": 12,
+    "external_count": 0,
+    "svg_count": 0,
+    "zero_image_pages": []
+  }
+]
