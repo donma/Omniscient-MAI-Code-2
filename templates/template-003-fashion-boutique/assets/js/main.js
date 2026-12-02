@@ -48,6 +48,7 @@
       const image = button.querySelector('img');
       if (!dialog || !dialogImage || !dialogCaption || !image) return;
       dialogImage.src = image.currentSrc || image.src;
+      dialogImage.hidden = false;
       dialogImage.alt = image.alt;
       dialogCaption.textContent = button.dataset.caption || '';
       dialog.showModal();

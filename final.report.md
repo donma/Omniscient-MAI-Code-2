@@ -100,6 +100,8 @@ T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T02
 - 部分深色／活動作品使用自製 CSS/SVG 視覺，若交付真實客戶需以自有媒體替換
 - 以上 288×2 Edge 驗證完成；唯一發現的 T014 手機圖片固定寬度已修復並重跑為 12/12、0 failures
 - T014 最新重驗：1440px 與 390px 均無水平溢出、無 JS page error，12/12 通過
+- Fresh 24 套 audit 中 Edge driver 在 T011 與 T017 長批次出現兩次 `TargetClosedError`（工具資源中止，非頁面驗證 failure）；T011 與 T017 隨後各自單獨重驗皆為 12/12、0 failures
+- 24 套首頁 visual spot check 已產生 contact sheet；1440px／390px 均無水平溢出、單一 H1 與 header 顯示問題
 
 ## 16. 下一步建議
 
