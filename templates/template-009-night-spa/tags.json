@@ -1,0 +1,38 @@
+{
+  "id": "template-009",
+  "name": "息所 STILL SPA",
+  "industryCategory": "美容健康",
+  "industry": [
+    "SPA",
+    "水療",
+    "身心療癒"
+  ],
+  "colors": [
+    "深色底",
+    "深綠黑",
+    "苔金",
+    "霧綠"
+  ],
+  "backgroundMode": "dark",
+  "features": [
+    "沉浸視覺",
+    "療程儀式",
+    "空間導覽",
+    "呼吸節奏",
+    "預約 CTA",
+    "FAQ",
+    "假送出",
+    "圖片豐富"
+  ],
+  "layout": [
+    "Fullscreen Visual",
+    "療癒儀式",
+    "長場景過渡"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

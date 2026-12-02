@@ -1,0 +1,45 @@
+{
+  "id": "template-014",
+  "name": "晴序家庭診所",
+  "industryCategory": "醫療保健",
+  "industry": [
+    "家庭醫學",
+    "基層診所",
+    "全齡照護",
+    "預防保健",
+    "慢性病照護諮詢"
+  ],
+  "colors": [
+    "清澈白",
+    "信任藍",
+    "淡霧藍",
+    "深灰藍"
+  ],
+  "backgroundMode": "light",
+  "features": [
+    "白藍 Split Trust 信任版型",
+    "家庭成員就診分流",
+    "醫師資格與服務範圍",
+    "非緊急預約看診入口",
+    "就診前準備與現場流程",
+    "轉介與急症提醒",
+    "照護領域索引",
+    "分類問答 Accordion",
+    "家庭健康文章",
+    "表單前端示意送出",
+    "繁體中文全齡可讀導覽",
+    "固定 12 頁"
+  ],
+  "layout": [
+    "Split Trust 專業信任型",
+    "家庭照護分流",
+    "醫師資料雙軌",
+    "就診流程導向"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

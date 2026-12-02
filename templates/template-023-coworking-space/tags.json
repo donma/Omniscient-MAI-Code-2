@@ -1,0 +1,49 @@
+{
+  "id": "template-023",
+  "name": "共白工坊 COMMON WHITE",
+  "industryCategory": "空間服務",
+  "industry": [
+    "共享辦公",
+    "共同工作空間",
+    "彈性辦公",
+    "社群活動"
+  ],
+  "colors": [
+    "霧白",
+    "暖灰",
+    "石墨",
+    "苔綠點綴"
+  ],
+  "backgroundMode": "light",
+  "features": [
+    "白灰 Bento Grid",
+    "空間／社群／方案／看屋四主軸",
+    "實體場域導覽盤",
+    "樓層與工作型態索引",
+    "空間規格比較",
+    "方案條件比較",
+    "社群活動紀錄",
+    "預約看屋表單",
+    "FAQ Accordion",
+    "LocalBusiness Schema",
+    "12 頁固定"
+  ],
+  "layout": [
+    "實體場域 Bento Grid",
+    "空間圖鑑",
+    "輕建築編輯感"
+  ],
+  "separation": [
+    "非深色 SaaS",
+    "非產品畫布",
+    "非 AI 工作流",
+    "非科技儀表板",
+    "非公版 Hero 三卡"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "complete"
+}

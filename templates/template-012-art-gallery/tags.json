@@ -1,0 +1,44 @@
+{
+  "id": "template-012",
+  "name": "灰牆 GALLERY METER",
+  "industryCategory": "藝術文化",
+  "industry": [
+    "當代藝廊",
+    "藝術展覽",
+    "藝術家經紀",
+    "展覽空間",
+    "公共活動"
+  ],
+  "colors": [
+    "深色底",
+    "炭灰",
+    "展牆灰",
+    "紙白",
+    "氧化紅"
+  ],
+  "backgroundMode": "dark",
+  "features": [
+    "深灰藝廊感",
+    "Left Rail Navigation",
+    "當期展覽",
+    "藝術家檔案",
+    "作品圖錄",
+    "展期與參觀資訊",
+    "固定 12 頁繁中",
+    "逐頁獨立節奏",
+    "ExhibitionEvent Schema",
+    "無障礙動線",
+    "前端示意表單"
+  ],
+  "layout": [
+    "Left Rail Exhibition 型",
+    "藝廊展牆編排",
+    "分欄圖錄"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

@@ -1,0 +1,10 @@
+@media(max-width:900px){
+  header.site{position:relative;z-index:120;background:#0a0b0d!important;backdrop-filter:none!important}
+  header.site .menu{position:relative;z-index:132;color:#f5f3ed!important;border-color:#f5f3ed!important;background:#0a0b0d!important}
+  header.site .nav.open{position:fixed!important;z-index:130!important;inset:79px 0 0!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:0!important;padding:24px 6vw 90px!important;overflow-y:auto!important;background:#08090b!important;border-top:1px solid #34373d;box-shadow:none!important;backdrop-filter:none!important;opacity:1!important;visibility:visible!important}
+  header.site .nav.open a{display:block!important;padding:17px 0!important;color:#f5f3ed!important;border-bottom:1px solid #34373d!important;font-size:23px!important;line-height:1.4;background:#08090b!important;opacity:1!important}
+  header.site .nav.open a:hover,header.site .nav.open a[aria-current]{color:#c8f05a!important;background:#111318!important;border-color:#c8f05a!important}
+  body.menu-open{overflow:hidden!important}
+  body.menu-open .nav.open:before{content:'FORCEFORM / 選單';display:block;margin-bottom:14px;color:#ff4d2e;font:700 10px var(--sans);letter-spacing:.16em}
+}
+@media(max-width:580px){header.site .nav.open{inset:79px 0 0!important;padding-left:22px!important;padding-right:22px!important}header.site .nav.open a{font-size:21px!important}}

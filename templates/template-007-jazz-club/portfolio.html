@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="夜弦 BLUE NOTE NO.7 爵士現場演出檔案，以海報日期、樂風音色、樂手組合與場景記錄每一晚，回看近距離爵士演出的聲音與房間。">
+  <meta name="theme-color" content="#070A12">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="爵士現場演出檔案｜夜弦 BLUE NOTE NO.7">
+  <meta property="og:description" content="按海報日期、音色、編制與房間，翻閱夜弦的爵士現場演出檔案。">
+  <meta property="og:url" content="https://example.com/templates/template-007-jazz-club/portfolio.html">
+  <link rel="canonical" href="https://example.com/templates/template-007-jazz-club/portfolio.html">
+  <title>爵士現場演出檔案｜夜弦 BLUE NOTE NO.7</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/inner.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"夜弦爵士現場演出檔案","description":"以海報日期、音色、樂手組合與場景整理的爵士現場演出檔案。","url":"https://example.com/templates/template-007-jazz-club/portfolio.html","inLanguage":"zh-Hant"}</script>
+  <style>
+    .archive-hero{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:8vw;align-items:end;padding:94px 6% 72px;border-bottom:1px solid var(--line);min-height:430px}
+    .archive-hero h1{font:500 clamp(3.4rem,6vw,6rem)/1.18 var(--serif);letter-spacing:.02em;margin:20px 0 0}
+    .archive-hero h1 em{display:block;color:var(--gold);font-style:normal}
+    .archive-intro{border-left:1px solid var(--gold);padding-left:24px;color:var(--gray);font-size:.75rem}
+    .archive-intro strong{display:block;color:var(--paper);font:400 1.1rem var(--serif);margin-bottom:10px}
+    .archive-controls{display:flex;gap:0;border-bottom:1px solid var(--line);padding:0 6%;overflow-x:auto;background:#0b101b}
+    .archive-controls a{flex:0 0 auto;min-height:64px;padding:22px 28px 18px;font-size:.66rem;letter-spacing:.12em;color:var(--gray);border-right:1px solid var(--line)}
+    .archive-controls a:first-child{border-left:1px solid var(--line)}
+    .archive-controls a:hover,.archive-controls a:focus-visible{color:var(--gold);background:rgba(201,164,94,.045)}
+    .archive{padding:100px 6% 110px;counter-reset:show}
+    .archive-year{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:55px}
+    .archive-year h2{margin:0;font-size:3.2rem;color:var(--gold)}
+    .archive-year span{font-size:.6rem;letter-spacing:.16em;color:var(--gray)}
+    .poster-index{display:grid;grid-template-columns:repeat(12,1fr);gap:45px 24px;align-items:start}
+    .show-poster{position:relative;grid-column:span 4;margin:0;counter-increment:show}
+    .show-poster.featured{grid-column:span 7}
+    .show-poster.featured+.show-poster{grid-column:span 5;margin-top:105px}
+    .show-poster:nth-child(4){grid-column:2/span 4}
+    .show-poster:nth-child(5){grid-column:7/span 6;margin-top:70px}
+    .poster-art{position:relative;min-height:470px;overflow:hidden;border:1px solid rgba(201,164,94,.28);background:#151526}
+    .featured .poster-art{min-height:590px}
+    .poster-art img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;filter:saturate(.5) brightness(.58) contrast(1.08)}
+    .poster-art:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,18,.15),rgba(7,10,18,.1) 45%,rgba(7,10,18,.9));pointer-events:none}
+    .poster-no{position:absolute;z-index:2;top:22px;left:24px;font-size:.53rem;letter-spacing:.18em;color:var(--paper)}
+    .poster-date{position:absolute;z-index:2;top:54px;left:24px;display:grid;color:var(--paper);font-family:var(--serif)}
+    .poster-date b{font-size:clamp(3rem,5vw,5.7rem);font-weight:400;line-height:1}
+    .poster-date span{font-size:.64rem;letter-spacing:.2em;color:var(--gold);margin-top:5px}
+    .poster-copy{position:absolute;z-index:2;left:24px;right:24px;bottom:24px}
+    .poster-copy .tone{font-size:.55rem;letter-spacing:.17em;color:#ddc17d;margin-bottom:10px}
+    .poster-copy h3{font:400 clamp(1.5rem,2.6vw,2.5rem)/1.35 var(--serif);margin:0 0 12px}
+    .poster-copy p{font-size:.65rem;color:#cbc8bf;margin:0;letter-spacing:.06em}
+    .poster-meta{display:grid;grid-template-columns:1fr auto;gap:16px;padding:17px 0 0;border-top:0;color:var(--gray);font-size:.59rem;line-height:1.7}
+    .poster-meta span:last-child{color:var(--gold);text-align:right}
+    .archive-note{max-width:780px;margin:80px auto 0;padding:32px 0 0;border-top:1px solid var(--line);color:var(--gray);font-size:.67rem;text-align:center}
+    .archive-cta{display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px;padding:55px 6%;border-top:1px solid var(--line);background:linear-gradient(120deg,#101728,#171526)}
+    .archive-cta h2{font-size:2rem;margin:0 0 8px}
+    .archive-cta p{font-size:.72rem;color:var(--gray);margin:0}
+    @media(max-width:850px){.archive-hero{grid-template-columns:1fr;gap:35px;padding:65px 5%}.archive-hero h1{font-size:4rem}.archive{padding:70px 5%}.show-poster,.show-poster.featured,.show-poster.featured+.show-poster,.show-poster:nth-child(4),.show-poster:nth-child(5){grid-column:span 6;margin-top:0}.poster-art,.featured .poster-art{min-height:470px}}
+    @media(max-width:560px){.archive-hero{padding:58px 20px 48px;min-height:0}.archive-hero h1{font-size:2.9rem}.archive-intro{font-size:.68rem}.archive-controls{padding:0 20px}.archive-controls a{padding-inline:20px}.archive{padding:55px 20px 70px}.archive-year{margin-bottom:30px}.archive-year h2{font-size:2.4rem}.poster-index{display:block}.show-poster,.show-poster.featured,.show-poster.featured+.show-poster,.show-poster:nth-child(4),.show-poster:nth-child(5){margin:0 0 42px}.poster-art,.featured .poster-art{min-height:0;aspect-ratio:4/5}.poster-date b{font-size:4rem}.poster-copy h3{font-size:1.8rem}.poster-meta{grid-template-columns:1fr}.poster-meta span:last-child{text-align:left}.archive-cta{grid-template-columns:1fr;padding:42px 20px}.archive-note{margin-top:40px;text-align:left}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="夜弦首頁"><span class="brand-mark" aria-hidden="true">N<span>o</span>7</span><span class="brand-name">夜弦<small>BLUE NOTE NO.7</small></span></a>
+    <nav class="desktop-nav" aria-label="主要導覽"><a href="index.html">首頁</a><a href="services.html">今晚演出</a><a href="blog-detail.html">樂手名錄</a><a href="service-detail.html">曲目選集</a><a href="about.html">場地故事</a><a class="is-current" href="portfolio.html" aria-current="page">現場記錄</a><a href="blog.html">演出筆記</a><a href="contact.html">聯絡預約</a></nav>
+    <a class="header-cta" href="booking.html">預約座位 <span>↗</span></a>
+    <button class="menu-toggle" type="button" aria-label="開啟選單" aria-controls="mobile-menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <aside class="mobile-menu" id="mobile-menu" aria-label="手機導覽" aria-hidden="true">
+    <div class="menu-top"><span class="eyebrow">LIVE ARCHIVE</span><button class="menu-close" type="button" aria-label="關閉選單">×</button></div>
+    <nav><a href="index.html">01 <span>首頁</span></a><a href="services.html">02 <span>今晚演出</span></a><a href="blog-detail.html">03 <span>樂手名錄</span></a><a href="service-detail.html">04 <span>曲目選集</span></a><a href="about.html">05 <span>場地故事</span></a><a href="portfolio.html">06 <span>現場記錄</span></a><a href="blog.html">07 <span>演出筆記</span></a><a href="contact.html">08 <span>聯絡預約</span></a><a href="booking.html">09 <span>預約座位</span></a></nav>
+    <a class="mobile-quick" href="services.html">查看今晚場次 <span>↓</span></a>
+  </aside>
+  <div class="menu-shade" hidden></div>
+
+  <main id="main">
+    <section class="archive-hero" aria-labelledby="page-title">
+      <div><p class="eyebrow">SHOWBILL ARCHIVE / 2026</p><h1 id="page-title">一晚一張海報，<em>一種房間聲響。</em></h1></div>
+      <aside class="archive-intro"><strong>不是演出清單，是現場檔案。</strong>從海報上的日期回到那個房間：聽見誰在場、用什麼音色回應，也記下燈光、距離與散場前最後一聲。</aside>
+    </section>
+
+    <nav class="archive-controls" aria-label="檔案索引"><a href="#2026">全部年份 · 2026</a><a href="#trio">三重奏音色</a><a href="#quartet">四重奏音色</a><a href="#duo">二重奏音色</a><a href="#room">房間與舞台</a></nav>
+
+    <section class="archive" id="2026" aria-labelledby="archive-title">
+      <div class="archive-year"><h2 id="archive-title">2026</h2><span>06 SHOWBILLS / 示意檔案</span></div>
+      <div class="poster-index">
+        <figure class="show-poster featured" id="trio">
+          <div class="poster-art"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1400&q=85" alt="低燈爵士舞台上的三人樂團，暖色聚光燈集中於演奏區" width="1400" height="1000" loading="lazy"><span class="poster-no">ARCHIVE NO. 026</span><time class="poster-date" datetime="2026-11-20"><b>11.20</b><span>FRIDAY / 2026</span></time><figcaption class="poster-copy"><p class="tone">PIANO TRIO · WARM / WIDE / AFTER RAIN</p><h3>林暮聲三重奏</h3><p>鋼琴、低音提琴與爵士鼓，在第一個雨後夜晚。</p></figcaption></div>
+          <div class="poster-meta"><span>林暉宇／周弦／陳敬遠<br>場景：主舞台，座席半開，木地板餘響</span><span>19:30—21:10<br>鍵盤記錄 A</span></div>
+        </figure>
+
+        <figure class="show-poster" id="quartet">
+          <div class="poster-art"><img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=1000&q=85" alt="爵士樂手在近距離演出中持握樂器的手部與舞台光影" width="1000" height="1200" loading="lazy"><span class="poster-no">ARCHIVE NO. 025</span><time class="poster-date" datetime="2026-10-23"><b>10.23</b><span>FRIDAY / 2026</span></time><figcaption class="poster-copy"><p class="tone">QUARTET · TENOR / MODAL / BLUE</p><h3>深藍之後</h3><p>一支薩克斯風，改變整個四人組合的呼吸。</p></figcaption></div>
+          <div class="poster-meta"><span>薩克斯風／鋼琴／低音提琴／鼓<br>場景：窄舞台，觀眾席深處的低音</span><span>20:00—21:35<br>管樂記錄 B</span></div>
+        </figure>
+
+        <figure class="show-poster" id="duo">
+          <div class="poster-art"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=1000&q=85" alt="木質排練空間裡的鋼琴，展現安靜近距離音色" width="1000" height="1200" loading="lazy"><span class="poster-no">ARCHIVE NO. 024</span><time class="poster-date" datetime="2026-09-18"><b>09.18</b><span>FRIDAY / 2026</span></time><figcaption class="poster-copy"><p class="tone">PIANO + BASS · DRY / CLOSE / QUIET</p><h3>弦與鍵之間</h3><p>沒有鼓點的夜晚，只聽兩種發聲方式相互靠近。</p></figcaption></div>
+          <div class="poster-meta"><span>鋼琴／低音提琴<br>場景：少桌席，前排距離 2 公尺</span><span>19:30—20:50<br>二重奏記錄 C</span></div>
+        </figure>
+
+        <figure class="show-poster">
+          <div class="poster-art"><img src="https://images.unsplash.com/photo-1470019693664-1d202d2c0907?auto=format&fit=crop&w=1000&q=85" alt="從觀眾席望向低光音樂舞台的近距離視角" width="1000" height="1200" loading="lazy"><span class="poster-no">ARCHIVE NO. 023</span><time class="poster-date" datetime="2026-08-07"><b>08.07</b><span>FRIDAY / 2026</span></time><figcaption class="poster-copy"><p class="tone">TRIO · BRUSHES / SHADOW / SLOW</p><h3>鼓刷停留的地方</h3><p>鼓手以最輕的觸點，替整個房間畫出邊界。</p></figcaption></div>
+          <div class="poster-meta"><span>鋼琴／吉他／鼓刷<br>場景：觀眾席環繞，無高台</span><span>20:00—21:20<br>節奏記錄 D</span></div>
+        </figure>
+
+        <figure class="show-poster" id="room">
+          <div class="poster-art"><img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=1200&q=85" alt="低角度拍攝的鋼琴鍵盤與暖金色舞台燈光" width="1200" height="1000" loading="lazy"><span class="poster-no">ARCHIVE NO. 022</span><time class="poster-date" datetime="2026-07-17"><b>07.17</b><span>FRIDAY / 2026</span></time><figcaption class="poster-copy"><p class="tone">PIANO SOLO · AMBER / AIR / MEMORY</p><h3>沒有標準答案的琴鍵</h3><p>一台琴、一組燈，把即興留在午場與晚場之間。</p></figcaption></div>
+          <div class="poster-meta"><span>獨奏鋼琴<br>場景：平台前移，保留後方自然光</span><span>17:30—18:35<br>獨奏記錄 E</span></div>
+        </figure>
+      </div>
+      <p class="archive-note">以上日期、編制、名稱、時段與場景描述皆為版面示意。圖片來自公開圖庫示意用途；正式上線前須完成演出者、攝影者、場域與肖像授權確認。</p>
+    </section>
+
+    <section class="archive-cta" aria-labelledby="archive-cta-title"><div><h2 id="archive-cta-title">下一張海報，等你入席。</h2><p>從本週場次確認日期、編制與入席時間，選擇適合當晚的聆聽座位。</p></div><a class="header-cta" href="services.html">查看本週演出 <span>↗</span></a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">N<span>o</span>7</span><span class="brand-name">夜弦<small>BLUE NOTE NO.7</small></span></a><p>台北 · 爵士現場聆聽空間<br><small>地址、營業時間與聯絡方式待場方確認</small></p><p>© 2026 夜弦 BLUE NOTE NO.7<br><small>網頁示意 · 媒材需授權</small></p><a href="#main" class="back-top" aria-label="返回頁首">↑</a></footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

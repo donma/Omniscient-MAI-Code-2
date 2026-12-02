@@ -1,0 +1,44 @@
+{
+  "id": "template-016",
+  "name": "棲花 FLEUR ÉLAN",
+  "industryCategory": "婚禮花藝",
+  "industry": [
+    "婚禮花藝",
+    "證婚佈置",
+    "婚宴花藝",
+    "捧花設計",
+    "私人家宴"
+  ],
+  "colors": [
+    "宣紙白",
+    "暖霧白",
+    "亞麻灰",
+    "乾草金",
+    "暮粉",
+    "橄欖葉"
+  ],
+  "backgroundMode": "light",
+  "features": [
+    "米白花藝",
+    "Masonry Portfolio 作品牆",
+    "情緒板／儀式／細節",
+    "色票與花材編目",
+    "季節案例索引",
+    "繁中選單",
+    "12 頁固定",
+    "每頁不同篇章",
+    "前端假送出",
+    "圖片權利登錄"
+  ],
+  "layout": [
+    "Masonry Portfolio 型",
+    "情緒板拼貼",
+    "儀式案例檔案"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

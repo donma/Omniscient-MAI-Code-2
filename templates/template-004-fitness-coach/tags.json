@@ -1,0 +1,48 @@
+{
+  "id": "template-004",
+  "name": "動勢 FORCEFORM",
+  "industryCategory": "健康運動",
+  "industry": [
+    "健身教練",
+    "一對一體能訓練",
+    "線上教練",
+    "肌力增強",
+    "運動表現評估"
+  ],
+  "colors": [
+    "深色底",
+    "炭黑",
+    "競速紅橙",
+    "力量白",
+    "電光灰"
+  ],
+  "backgroundMode": "dark",
+  "features": [
+    "Split Trust 雙軌信任版型",
+    "深色高對比繁中導覽",
+    "動態力量訓練攝影",
+    "初始體能評估",
+    "訓練前後成果與限制說明",
+    "課表與訓練方法",
+    "授權學員回饋",
+    "FAQ Accordion",
+    "預約體驗課",
+    "線上／實體訓練流程",
+    "運動知識文章",
+    "表單前端假送出",
+    "ProfessionalService Schema",
+    "固定 12 頁"
+  ],
+  "layout": [
+    "Split Trust 專業信任型",
+    "雙分割資訊",
+    "力量動態",
+    "成果評估導向"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

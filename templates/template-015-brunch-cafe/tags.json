@@ -1,0 +1,47 @@
+{
+  "id": "template-015",
+  "name": "星期慢・早午餐週末刊",
+  "industryCategory": "咖啡早午餐",
+  "industry": [
+    "早午餐咖啡館",
+    "街區餐飲",
+    "咖啡烘焙",
+    "生活風格刊物"
+  ],
+  "colors": [
+    "明亮淺底",
+    "奶油白",
+    "蛋殼黃",
+    "咖啡棕",
+    "鼠尾草綠",
+    "番茄紅"
+  ],
+  "backgroundMode": "light",
+  "features": [
+    "Magazine 週末刊首頁",
+    "固定 12 頁",
+    "繁體中文",
+    "封面企劃",
+    "季節菜單",
+    "菜色詳情",
+    "街區故事",
+    "咖啡館刊頭",
+    "報刊式欄位",
+    "自然光食物攝影",
+    "前端假訂位",
+    "LocalBusiness Schema",
+    "Article Schema"
+  ],
+  "layout": [
+    "Magazine 雜誌式編輯版",
+    "週末刊封面",
+    "菜單編輯欄",
+    "街區記事"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

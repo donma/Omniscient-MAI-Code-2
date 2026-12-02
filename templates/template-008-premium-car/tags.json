@@ -1,0 +1,45 @@
+{
+  "id": "template-008",
+  "name": "曜馳 MOTOR ATLAS",
+  "industryCategory": "汽車零售",
+  "industry": [
+    "精品車商",
+    "車款銷售",
+    "汽車展示中心",
+    "試駕預約"
+  ],
+  "colors": [
+    "曜石黑",
+    "冷銀灰",
+    "金屬白",
+    "炭灰",
+    "局部煞車紅"
+  ],
+  "backgroundMode": "dark",
+  "features": [
+    "Product Catalog 商品目錄型",
+    "黑銀速度感",
+    "車款分類索引",
+    "規格資料表",
+    "車款比較",
+    "預約試駕",
+    "繁中選單",
+    "逐頁異構節奏",
+    "車款詳情",
+    "購車流程",
+    "汽車專欄",
+    "Product Schema 規劃",
+    "12 頁固定"
+  ],
+  "layout": [
+    "Product Catalog 商品目錄型",
+    "非對稱技術圖版",
+    "車款規格網格"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

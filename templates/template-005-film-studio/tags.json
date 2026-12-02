@@ -1,0 +1,44 @@
+{
+  "id": "template-005",
+  "name": "黑幕 FRAME NOIR",
+  "industryCategory": "影像媒體",
+  "industry": [
+    "電影工作室",
+    "廣告影片",
+    "品牌形象影片",
+    "紀錄片",
+    "影像後期"
+  ],
+  "colors": [
+    "深色底",
+    "投影黑",
+    "銀幕灰",
+    "底片銅",
+    "訊號紅"
+  ],
+  "backgroundMode": "dark",
+  "features": [
+    "深色電影感",
+    "Masonry Portfolio 作品牆",
+    "片名與片長",
+    "影格與時間碼",
+    "製作細節檔案",
+    "繁中選單",
+    "12 頁固定",
+    "每頁不同篇章",
+    "電影作品索引",
+    "VideoObject Schema",
+    "前端假送出"
+  ],
+  "layout": [
+    "Masonry Portfolio 型",
+    "影片作品檔案",
+    "銀幕敘事"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

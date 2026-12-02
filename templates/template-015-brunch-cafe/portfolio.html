@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f0df">
+  <title>餐桌、街區與空間紀錄｜星期慢早午餐咖啡館</title>
+  <meta name="description" content="翻開星期慢的空間紀錄，以餐桌、街區與日光追蹤早午餐咖啡館的一天；從窗邊座席、吧台工作到巷弄散步。">
+  <link rel="canonical" href="https://weekday-slow.example/portfolio.html">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="餐桌、街區與空間紀錄｜星期慢">
+  <meta property="og:description" content="一份不靠卡片排列的咖啡館現場筆記：餐桌、街區、空間，都跟著上午慢慢打開。">
+  <meta property="og:url" content="https://weekday-slow.example/portfolio.html">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=1600&amp;q=85">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .record-page{--paper:#f6f0df;--ink:#281f19;--muted:#766c60;--red:#a53d2d;--rule:#bdb2a0;background:var(--paper);color:var(--ink)}
+    .record-page .record-nav{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2rem;padding-block:1rem;border-bottom:1px solid var(--ink)}
+    .record-page .record-nav .wordmark{font-family:serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:700;letter-spacing:.08em;text-decoration:none;color:inherit}
+    .record-page .record-nav nav{display:flex;gap:clamp(.8rem,2vw,2rem);font-size:.76rem;letter-spacing:.12em}
+    .record-page a{text-underline-offset:.25em}
+    .record-page main{overflow:hidden}
+    .record-page .folio{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule);font-size:.68rem;letter-spacing:.15em;text-transform:uppercase}
+    .record-page .record-hero{min-height:74svh;display:grid;grid-template-columns:4fr 8fr;gap:clamp(1rem,3vw,4rem);padding:2rem 0 4rem}
+    .record-page .hero-copy{display:flex;flex-direction:column;align-items:flex-start;padding-top:clamp(1rem,6vh,4rem)}
+    .record-page .eyebrow{margin:0 0 1.2rem;color:var(--red);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+    .record-page h1{margin:0;font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.4rem,8vw,8.5rem);font-weight:400;line-height:.87;letter-spacing:-.07em}
+    .record-page h1 em{display:block;margin-left:clamp(1rem,5vw,5rem);color:var(--red);font-weight:400}
+    .record-page .dek{max-width:25rem;margin:2rem 0 0;font-size:1.02rem;line-height:1.9}
+    .record-page .hero-figure{position:relative;margin:0}
+    .record-page img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.76) contrast(.94)}
+    .record-page .hero-figure img{aspect-ratio:5/6}
+    .record-page figcaption{display:flex;justify-content:space-between;gap:1rem;padding-top:.65rem;color:var(--muted);font-size:.66rem;letter-spacing:.08em;line-height:1.5}
+    .record-page .vertical-note{position:absolute;right:-.25rem;bottom:2rem;z-index:1;padding:.5rem .65rem;background:var(--red);color:#fff8e8;font-size:.68rem;letter-spacing:.16em;writing-mode:vertical-rl}
+    .record-page .chapter{display:grid;grid-template-columns:2fr 5fr 5fr;gap:clamp(1.5rem,4vw,5rem);padding:clamp(4rem,9vw,8rem) 0;border-top:1px solid var(--ink)}
+    .record-page .chapter-number{font:italic 4rem/1 Georgia,serif;color:var(--red)}
+    .record-page h2{margin:.2rem 0 1.5rem;font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.5rem,5vw,5rem);font-weight:400;line-height:.98;letter-spacing:-.04em}
+    .record-page .chapter p{line-height:1.9}
+    .record-page .pull{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.3rem,2.5vw,2.2rem);line-height:1.55}
+    .record-page .fact-list{margin:2.2rem 0 0;border-top:1px solid var(--rule)}
+    .record-page .fact-list div{display:grid;grid-template-columns:5rem 1fr;gap:1rem;padding:.85rem 0;border-bottom:1px solid var(--rule);font-size:.76rem}
+    .record-page dt{color:var(--muted)}.record-page dd{margin:0}
+    .record-page .table-spread{padding:0 0 clamp(5rem,10vw,10rem);border-top:1px solid var(--ink)}
+    .record-page .table-spread .spread-head{display:grid;grid-template-columns:1fr 1fr;align-items:end;padding:2rem 0 1rem}
+    .record-page .table-spread h2{max-width:9ch;margin:0}
+    .record-page .table-spread .spread-head p{max-width:28rem;justify-self:end;margin:0;line-height:1.9}
+    .record-page .wide-figure{margin:0}
+    .record-page .wide-figure img{aspect-ratio:16/8}
+    .record-page .space-spread{display:grid;grid-template-columns:7fr 5fr;gap:clamp(1.5rem,4vw,5rem);padding:clamp(5rem,10vw,10rem) 0;border-top:1px solid var(--ink);align-items:center}
+    .record-page .space-spread figure{margin:0}.record-page .space-spread img{aspect-ratio:4/5}
+    .record-page .margin-note{margin:2rem 0 0;padding:1rem 0 0;border-top:1px solid var(--red);font-size:.82rem;line-height:1.8;color:var(--muted)}
+    .record-page .closing{display:grid;grid-template-columns:3fr 5fr 4fr;gap:2rem;padding:3rem 0 5rem;border-top:1px solid var(--ink)}
+    .record-page .closing h2{grid-column:2;font-size:clamp(2rem,4vw,4rem)}
+    .record-page .closing .links{grid-column:3;display:flex;flex-direction:column;align-items:flex-start;gap:.8rem;padding-top:1rem}
+    .record-page .closing .links a{color:inherit;font-size:.8rem}
+    .record-page .footer{padding:1.5rem 0;border-top:1px solid var(--ink);font-size:.7rem;letter-spacing:.08em}
+    .record-page .footer .wrap{display:flex;justify-content:space-between;gap:1rem}
+    .record-page .skip{position:absolute;left:1rem;top:-5rem;background:#fff;padding:.75rem;z-index:20}.record-page .skip:focus{top:1rem}
+    @media(max-width:760px){
+      .record-page .record-nav{grid-template-columns:1fr;gap:.75rem}.record-page .record-nav nav{overflow:auto;padding-bottom:.25rem;white-space:nowrap}
+      .record-page .record-hero{min-height:0;grid-template-columns:1fr;padding:1.5rem 0 3rem}.record-page .hero-copy{padding-top:1rem}.record-page h1{font-size:clamp(3.8rem,19vw,6.2rem)}
+      .record-page .chapter{grid-template-columns:1fr;padding:3.5rem 0}.record-page .chapter-number{font-size:2rem}.record-page .chapter-copy{display:grid;grid-template-columns:1fr}
+      .record-page .table-spread .spread-head{grid-template-columns:1fr;gap:1.5rem}.record-page .table-spread .spread-head p{justify-self:start}.record-page .wide-figure img{aspect-ratio:4/5}
+      .record-page .space-spread{grid-template-columns:1fr;padding:4rem 0}.record-page .space-spread figure{order:2}.record-page .closing{grid-template-columns:1fr}.record-page .closing h2,.record-page .closing .links{grid-column:1}
+      .record-page .footer .wrap,.record-page .folio{flex-wrap:wrap}.record-page figcaption{font-size:.61rem}
+    }
+    @media(prefers-reduced-motion:no-preference){.record-page img{transition:transform .7s ease}.record-page figure:hover img{transform:scale(1.015)}}
+  </style>
+</head>
+<body class="record-page">
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header class="wrap">
+    <div class="record-nav">
+      <a class="wordmark" href="index.html" aria-label="星期慢首頁">星期慢</a>
+      <nav aria-label="空間紀錄目錄"><a href="#table">餐桌</a><a href="#space">空間</a><a href="#street">街區</a><a href="services.html">本期菜單</a></nav>
+    </div>
+    <div class="folio"><span>FIELD RECORD / VOL.08</span><span>餐桌・空間・街區</span><span>TAIPEI / 2026</span></div>
+  </header>
+
+  <main id="main">
+    <section class="record-hero wrap" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">01 / 空間紀錄</p>
+        <h1 id="page-title">一張桌，<br>和桌外的<em>整條街。</em></h1>
+        <p class="dek">咖啡館不是只有室內。日光落在桌面、杯盤經過吧台、門外的人踩進街影——這些時刻一起構成星期慢。</p>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=1500&amp;q=86" width="1200" height="1440" alt="早晨日光下的咖啡館吧台、桌椅與準備工作" fetchpriority="high">
+        <span class="vertical-note" aria-hidden="true">OPEN BEFORE 09:00</span>
+        <figcaption><span>現場筆記 01 / 吧台到餐桌之間</span><span>PHOTO / SUNDAY TABLE</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="table-spread wrap" id="table" aria-labelledby="table-title">
+      <div class="folio"><span>02 / TABLE STUDIES</span><span>桌面不是陳列，是正在發生的日常</span></div>
+      <div class="spread-head"><h2 id="table-title">早餐先上桌，<br>對話再開始。</h2><p>一張餐桌要留下食物、手肘、報紙與話語的餘地。我們觀察的是「怎麼坐下來」，不是把家具擺得過度完整。</p></div>
+      <figure class="wide-figure">
+        <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&amp;fit=crop&amp;w=1800&amp;q=86" width="1600" height="800" alt="木桌上的吐司、慢煎蛋與早午餐配菜" loading="lazy">
+        <figcaption><span>09:42 / 第一次落盤，蒸氣還沒有離開咖啡</span><span>TABLE 01—04</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="chapter wrap" id="space" aria-labelledby="space-title">
+      <div class="chapter-number" aria-hidden="true">03</div>
+      <div class="chapter-copy">
+        <p class="eyebrow">The working room / 空間</p>
+        <h2 id="space-title">讓光移動，<br>讓人停住。</h2>
+        <p class="pull">最常被留下的，不一定是最好看的位子，而是能看見門口、也聽得見咖啡器具的那一角。</p>
+        <p>窗邊保留短時間的獨坐，長桌讓兩組陌生人各自共享。空間的尺度由上午的流動決定：點餐、端盤、落座、交談，再往門口送別。</p>
+        <dl class="fact-list"><div><dt>光線</dt><dd>上午由臨街窗面逐步移入</dd></div><div><dt>聲音</dt><dd>磨豆、杯盤與街口車聲交疊</dd></div><div><dt>動線</dt><dd>吧台至座席保持可見的短距離</dd></div></dl>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" width="900" height="1200" alt="寬敞明亮的咖啡館座席與自然採光" loading="lazy">
+        <figcaption><span>座席觀察 / 光從左側落下</span><span>ROOM NOTE 02</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="space-spread wrap" aria-labelledby="counter-title">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" width="1000" height="1250" alt="咖啡吧台上的手沖器具、咖啡與工作痕跡" loading="lazy">
+        <figcaption><span>07:28 / 吧台工作紀錄</span><span>BEFORE SERVICE</span></figcaption>
+      </figure>
+      <div>
+        <p class="eyebrow">04 / Behind the counter</p>
+        <h2 id="counter-title">開門以前，<br>空間先工作。</h2>
+        <p>杯子、布巾、餐點標籤與磨豆校正，沒有一樣是背景。第一位客人走進來之前，這裡已經完成一輪細小而重複的準備。</p>
+        <p class="margin-note">編輯旁註／本頁為版面示意紀錄，時間與工作流程不代表正式營業公告；請以咖啡館當日核實資訊為準。</p>
+      </div>
+    </section>
+
+    <section class="chapter wrap" id="street" aria-labelledby="street-title">
+      <div class="chapter-number" aria-hidden="true">05</div>
+      <div class="chapter-copy">
+        <p class="eyebrow">Outside / 街區</p>
+        <h2 id="street-title">吃完以後，<br>右轉出去。</h2>
+        <p class="pull">街區不是咖啡館的背景，而是每次用餐後仍會繼續的一段路。</p>
+        <p>書店、花攤、巷口大樹與午後人潮，讓一杯咖啡有了前後的故事。出門時保留十二分鐘，沿著樹影走，不必急著抵達下一個景點。</p>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" width="900" height="1200" alt="日光下適合步行的街區風景與來往人群" loading="lazy">
+        <figcaption><span>散步誌 / 從店門口開始</span><span>FIELD NOTE 06</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="closing wrap" aria-labelledby="closing-title">
+      <p class="eyebrow">06 / Next page</p>
+      <h2 id="closing-title">餐桌會散場，<br>但今天還可以慢慢走。</h2>
+      <div class="links"><a href="blog.html">繼續讀街區刊物 ↗</a><a href="process.html">看見咖啡館日誌 →</a><a href="index.html#visit">查看到訪資訊 →</a></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap"><span>© 2026 星期慢 BRUNCH &amp; COFFEE</span><span>餐桌、空間與街區紀錄・VOL.08</span><a href="index.html">回到本期封面 ↑</a></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>建築案例索引｜工程編號、面積與階段查詢｜構境 ARCHIVE 010</title>
+  <meta name="description" content="依工程編號、案件類型、基地、面積與工程階段查閱構境建築案例索引。收錄公共建築、住宅、既有改造與商業空間的結構、材質與交付狀態。">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://example.com/architecture-dark/portfolio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="建築案例索引｜構境 ARCHIVE 010">
+  <meta property="og:description" content="以工程編號、案件類型、面積與工程階段查閱建築專案。">
+  <meta property="og:url" content="https://example.com/architecture-dark/portfolio.html">
+  <meta name="theme-color" content="#0e1012">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="inner.css">
+  <link rel="stylesheet" href="responsive.css">
+  <style>
+    .portfolio-hero{display:grid;grid-template-columns:14% 1fr 18%;min-height:360px;border-bottom:1px solid var(--line)}
+    .portfolio-heading{padding:55px 4vw}.portfolio-heading h1{font-size:clamp(48px,5.5vw,82px);line-height:1.08;letter-spacing:-.05em;margin:0 0 25px;font-weight:500}.portfolio-heading h1 em{font-style:normal;color:var(--muted)}.portfolio-heading p:last-child{max-width:670px;color:var(--muted);font-size:13px;margin:0}.portfolio-count{border-left:1px solid var(--line);padding:45px 30px;display:flex;flex-direction:column;justify-content:flex-end}.portfolio-count strong{font:500 72px/1 var(--mono);letter-spacing:-.08em}.portfolio-count span{font:10px/1.7 var(--mono);color:var(--muted);letter-spacing:.12em;margin-top:15px}
+    .portfolio-toolbar{display:grid;grid-template-columns:14% 1fr 1fr 1fr auto;border-bottom:1px solid var(--line);background:var(--panel)}.toolbar-title{padding:23px 26px;border-right:1px solid var(--line);display:flex;justify-content:center;flex-direction:column;font:10px var(--mono);color:var(--muted);letter-spacing:.12em}.toolbar-title b{font:500 14px var(--sans);color:var(--text);letter-spacing:0;margin-top:5px}.portfolio-filter{padding:18px 24px;border-right:1px solid var(--line);display:flex;flex-direction:column;min-width:0;color:var(--muted);font-size:10px}.portfolio-filter select{margin-top:5px;padding:5px 28px 5px 0;border:0;background:var(--panel);color:var(--text);font-size:13px}.portfolio-reset{border:0;background:none;padding:0 24px;color:var(--muted);font-size:12px}.portfolio-reset:hover{background:var(--panel-2);color:var(--text)}
+    .portfolio-status{margin:0;padding:13px 26px;border-bottom:1px solid var(--soft-line);font:10px var(--mono);color:var(--muted);letter-spacing:.05em}.portfolio-register{border-bottom:1px solid var(--line)}.register-title-row,.project-row{display:grid;grid-template-columns:1.75fr 1fr .75fr 1.3fr 1fr 54px;gap:0}.register-title-row{padding:14px 26px;background:var(--panel);border-bottom:1px solid var(--line);font-size:10px;color:var(--muted)}.project-row{padding:0 26px;border-bottom:1px solid var(--soft-line);min-height:132px;align-items:center}.project-row:last-child{border-bottom:0}.project-row:hover,.project-row:focus-within{background:#15191b}.project-row>div{padding:24px 16px 24px 0}.project-code{font:10px var(--mono);color:var(--muted);letter-spacing:.08em}.project-row h2{font-size:17px;line-height:1.35;font-weight:500;margin:7px 0 0}.project-row .cell-label{display:none}.project-row span{font-size:12px}.project-row small{display:block;margin-top:5px;font:10px/1.5 var(--mono);color:var(--muted)}.project-row button{width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--text);font-size:18px}.project-row button:hover{background:var(--text);color:var(--bg)}.project-detail{grid-column:1/-1;margin:0;padding:17px 0 22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.project-detail b{color:var(--text);font-weight:500}.register-empty{padding:50px 25px;margin:0;text-align:center;color:var(--muted)}
+    .portfolio-note{display:grid;grid-template-columns:1fr 2fr;border-bottom:1px solid var(--line)}.portfolio-note h2{margin:0;padding:48px 38px;font-size:28px;font-weight:500;border-right:1px solid var(--line)}.portfolio-note p{padding:48px 38px;margin:0;color:var(--muted);font-size:12px;max-width:850px}.portfolio-note b{color:var(--text)}
+    @media(max-width:900px){.portfolio-hero{grid-template-columns:110px 1fr 150px}.portfolio-toolbar{grid-template-columns:110px repeat(3,1fr)}.portfolio-reset{grid-column:2/-1;min-height:48px;border-top:1px solid var(--line)}.register-title-row,.project-row{grid-template-columns:1.6fr 1fr .7fr 1.2fr 1fr 44px;padding-left:18px;padding-right:18px}}
+    @media(max-width:760px){.portfolio-hero{display:block;min-height:0}.portfolio-heading{padding:38px 20px 32px}.portfolio-heading h1{font-size:43px}.portfolio-count{border-left:0;border-top:1px solid var(--line);padding:16px 20px;flex-direction:row;align-items:center;justify-content:space-between}.portfolio-count strong{font-size:30px}.portfolio-count span{text-align:right;margin:0}.portfolio-toolbar{grid-template-columns:1fr 1fr}.toolbar-title{grid-column:1/-1;min-height:58px;border-right:0;border-bottom:1px solid var(--line);padding:15px 20px;flex-direction:row;justify-content:flex-start;gap:12px}.toolbar-title b{margin:0}.portfolio-filter{padding:15px 20px;border-bottom:1px solid var(--line)}.portfolio-filter:last-of-type{grid-column:1/-1}.portfolio-reset{grid-column:1/-1;padding:12px 20px}.portfolio-status{padding:12px 20px}.register-title-row{display:none}.project-row{position:relative;display:grid;grid-template-columns:1fr 1fr;padding:22px 20px 8px;min-height:0}.project-row>div{padding:14px 42px 14px 0}.project-row>div:first-child{grid-column:1/-1;padding-right:60px;border-bottom:1px solid var(--soft-line);margin-bottom:5px}.project-row h2{font-size:19px}.project-row .cell-label{display:block;font:9px var(--mono);color:var(--muted);margin-bottom:6px;letter-spacing:.08em}.project-row>div:nth-of-type(5){grid-column:2}.project-row button{position:absolute;top:25px;right:20px}.project-detail{padding:17px 0 20px}.portfolio-note{display:block}.portfolio-note h2{padding:35px 20px 20px;border-right:0}.portfolio-note p{padding:0 20px 38px}}
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"構境 ARCHIVE 010 建築案例索引","description":"依工程編號、類型、面積、結構、材質與工程階段查閱建築案例。","url":"https://example.com/architecture-dark/portfolio.html","inLanguage":"zh-TW"}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至案例索引</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="構境 ARCHIVE 010，返回案例首頁"><span>構境</span><small>ARCHIVE 010</small></a>
+    <nav class="primary-nav" id="primary-nav" aria-label="主要導覽">
+      <a href="portfolio.html" aria-current="page">案例索引</a><a href="services.html">專業服務</a><a href="about.html">工作方法</a><a href="process.html">工程階段</a><a href="blog.html">技術筆記</a><a href="contact.html">聯絡專案</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="開啟導覽選單"><span></span><span></span></button>
+  </header>
+
+  <main id="main">
+    <section class="portfolio-hero" aria-labelledby="page-title">
+      <div class="section-code">A—010 / PORTFOLIO<br><span>更新：2026.12</span></div>
+      <div class="portfolio-heading">
+        <p class="eyebrow">CASE REGISTER / 建築工程檔案</p>
+        <h1 id="page-title">案例不是畫面，<br>是<em>可追溯的工程紀錄。</em></h1>
+        <p>依類型、面積與交付階段查閱。每筆案件保留工程編號、基地條件、結構系統、材質介面與目前狀態，避免以單張完成圖取代必要資訊。</p>
+      </div>
+      <div class="portfolio-count" aria-label="目前收錄八個示意案件"><strong>08</strong><span>INDEXED<br>PROJECTS</span></div>
+    </section>
+
+    <form class="portfolio-toolbar" id="portfolio-filters" aria-label="篩選工程案例">
+      <div class="toolbar-title"><span>FILTER</span><b>索引條件</b></div>
+      <label class="portfolio-filter">案件類型<select id="filter-type"><option value="all">全部類型</option><option value="改造">既有改造</option><option value="公共">公共建築</option><option value="住宅">住宅</option><option value="商業">商業空間</option></select></label>
+      <label class="portfolio-filter">面積範圍<select id="filter-area"><option value="all">全部面積</option><option value="small">300 m² 以下</option><option value="medium">301—600 m²</option><option value="large">601 m² 以上</option></select></label>
+      <label class="portfolio-filter">工程階段<select id="filter-phase"><option value="all">全部階段</option><option value="設計階段">設計階段</option><option value="施工中">施工中</option><option value="已驗收">已驗收</option></select></label>
+      <button class="portfolio-reset" type="reset">清除條件 ×</button>
+    </form>
+    <p class="portfolio-status" id="portfolio-status" role="status" aria-live="polite">顯示 8 / 8 件示意案例</p>
+
+    <section class="portfolio-register" aria-labelledby="register-title">
+      <h2 id="register-title" class="visually-hidden">工程案例清單</h2>
+      <div class="register-title-row" aria-hidden="true"><span>工程編號 / 案名</span><span>類型 / 基地</span><span>面積</span><span>結構 / 主要材質</span><span>工程階段</span><span>摘要</span></div>
+      <div id="project-list">
+        <article class="project-row" data-type="改造" data-area="medium" data-phase="施工中"><div><span class="project-code">AD—026</span><h2>坡地工務所轉用計畫</h2></div><div><span class="cell-label">TYPE / SITE</span><span>既有改造</span><small>新北・山城</small></div><div><span class="cell-label">AREA</span><span>486 m²</span><small>總樓地板</small></div><div><span class="cell-label">SYSTEM / MATERIAL</span><span>RC＋鋼構補強</span><small>清水混凝土／氧化鋼</small></div><div><span class="cell-label">PHASE</span><span class="phase-status">施工中</span><small>2026</small></div><button type="button" data-toggle="detail-026" aria-expanded="false" aria-label="開啟 AD—026 工程摘要">↗</button><p class="project-detail" id="detail-026" hidden><b>介入條件：</b>既有圖資不足，以現況量測與局部探勘重建基準；新舊鋼筋混凝土與鋼件介面待結構專業確認後施作。</p></article>
+        <article class="project-row" data-type="公共" data-area="medium" data-phase="已驗收"><div><span class="project-code">AD—025</span><h2>河岸檢測站</h2></div><div><span class="cell-label">TYPE / SITE</span><span>公共建築</span><small>台北・河岸</small></div><div><span class="cell-label">AREA</span><span>312 m²</span><small>單層改造</small></div><div><span class="cell-label">SYSTEM / MATERIAL</span><span>RC＋鋼屋架</span><small>清水混凝土／金屬板</small></div><div><span class="cell-label">PHASE</span><span class="phase-status phase-done">已驗收</span><small>2025</small></div><button type="button" data-toggle="detail-025" aria-expanded="false" aria-label="開啟 AD—025 工程摘要">↗</button><p class="project-detail" id="detail-025" hidden><b>交付重點：</b>檢測動線與設備區分流，外牆新舊交接依現地止水條件完成收頭與文件移交。</p></article>
+        <article class="project-row" data-type="住宅" data-area="small" data-phase="設計階段"><div><span class="project-code">AD—024</span><h2>雙庭住宅</h2></div><div><span class="cell-label">TYPE / SITE</span><span>住宅</span><small>宜蘭・郊區</small></div><div><span class="cell-label">AREA</span><span>268 m²</span><small>新建</small></div><div><span class="cell-label">SYSTEM / MATERIAL</span><span>RC框架</span><small>實木飾面／石材</small></div><div><span class="cell-label">PHASE</span><span class="phase-status phase-design">設計階段</span><small>2026</small></div><button type="button" data-toggle="detail-024" aria-expanded="false" aria-label="開啟 AD—024 工程摘要">↗</button><p class="project-detail" id="detail-024" hidden><b>設計條件：</b>木質介面集中於遮蔽區域；外露位置須另行確認防水、日照耐候與可維護性。</p></article>
+        <article class="project-row" data-type="改造" data-area="large" data-phase="施工中"><div><span class="project-code">AD—023</span><h2>舊廠庫轉型</h2></div><div><span class="cell-label">TYPE / SITE</span><span>既有改造</span><small>桃園・工業區</small></div><div><span class="cell-label">AREA</span><span>1,120 m²</span><small>兩棟串聯</small></div><div><span class="cell-label">SYSTEM / MATERIAL</span><span>鋼架補強</span><small>鋼材／波紋板</small></div><div><span class="cell-label">PHASE</span><span class="phase-status">施工中</span><small>2026</small></div><button type="button" data-toggle="detail-023" aria-expanded="false" aria-label="開啟 AD—023 工程摘要">↗</button><p class="project-detail" id="detail-023" hidden><b>施工界面：</b>分段保留既有屋架，新舊跨距以獨立節點對接；材料拆裝順序配合空間分區。</p></article>
+        <article class="project-row" data-type="商業" data-area="small" data-phase="已驗收"><div><span class="project-code">AD—022</span><h2>磚砌展演室</h2></div><div><span class="cell-label">TYPE / SITE</span><span>商業空間</span><small>台南・舊城</small></div><div><span class="cell-label">AREA</span><span>196 m²</span><small>街屋改造</small></div><div><span class="cell-label">SYSTEM / MATERIAL</span><span>RC補強</span><small>紅磚／木作</small></div><div><span class="cell-label">PHASE</span><span class="phase-status phase-done">已驗收</span><small>2024</small></div><button type="button" data-toggle="detail-022" aria-expanded="false" aria-label="開啟 AD—022 工程摘要">↗</button><p class="project-detail" id="detail-022" hidden><b>保留策略：</b>維持街廓與可見磚牆肌理，新增設備集中配置於可逆性隔間並保留維修界面。</p></article>
+        <article class="project-row" data-type="公共" data-area="medium" data-phase="設計階段"><div><span class="project-code">AD—021</span><h2>環岸服務核</h2></div><div><span class="cell-label">TYPE / SITE</span><span>公共建築</span><small>屏東・海岸</small></div><div><span class="cell-label">AREA</span><span>520 m²</span><small>新建</small></div><div><span class="cell-label">SYSTEM / MATERIAL</span><span>鋼框架</span><small>耐候鋼／混凝土</small></div><div><span class="cell-label">PHASE</span><span class="phase-status phase-design">設計階段</span><small>2026</small></div><button type="button" data-toggle="detail-021" aria-expanded="false" aria-label="開啟 AD—021 工程摘要">↗</button><p class="project-detail" id="detail-021" hidden><b>選材準則：</b>臨海材料選擇以維護通道、排水、鹽害條件及構件可替換性為優先。</p></article>
+        <article class="project-row" data-type="住宅" data-area="large" data-phase="已驗收"><div><span class="project-code">AD—020</span><h2>巷內集合宅</h2></div><div><span class="cell-label">TYPE / SITE</span><span>住宅</span><small>台中・巷弄</small></div><div><span class="cell-label">AREA</span><span>684 m²</span><small>四戶</small></div><div><span class="cell-label">SYSTEM / MATERIAL</span><span>RC框架</span><small>清水混凝土</small></div><div><span class="cell-label">PHASE</span><span class="phase-status phase-done">已驗收</span><small>2025</small></div><button type="button" data-toggle="detail-020" aria-expanded="false" aria-label="開啟 AD—020 工程摘要">↗</button><p class="project-detail" id="detail-020" hidden><b>基地回應：</b>狹長基地以共用中庭平衡採光，立面模板層次服務構造位置與施工順序。</p></article>
+        <article class="project-row" data-type="商業" data-area="medium" data-phase="施工中"><div><span class="project-code">AD—019</span><h2>街角工作廠</h2></div><div><span class="cell-label">TYPE / SITE</span><span>商業空間</span><small>基隆・港區</small></div><div><span class="cell-label">AREA</span><span>405 m²</span><small>樓層整合</small></div><div><span class="cell-label">SYSTEM / MATERIAL</span><span>RC＋鋼平台</span><small>穿孔鋼板／木地板</small></div><div><span class="cell-label">PHASE</span><span class="phase-status">施工中</span><small>2026</small></div><button type="button" data-toggle="detail-019" aria-expanded="false" aria-label="開啟 AD—019 工程摘要">↗</button><p class="project-detail" id="detail-019" hidden><b>整合範圍：</b>新設工作平台與原建築結構脫開設計，避讓既有設備與未來管線維修路徑。</p></article>
+      </div>
+      <p class="register-empty" id="portfolio-empty" hidden>沒有符合條件的工程案例。請調整索引條件，或清除全部篩選。</p>
+    </section>
+
+    <section class="portfolio-note" aria-labelledby="data-note-title"><h2 id="data-note-title">如何閱讀索引</h2><p><b>工程編號</b>辨識每筆案件；<b>面積</b>指示意總樓地板或指定服務範圍；<b>工程階段</b>只表示當前紀錄狀態，不等同法定完工或效能保證。本頁資料為樣板示意，實際公開前仍須逐案核對面積、期限、圖資權利與專業內容。</p></section>
+    <section class="contact-strip" aria-labelledby="contact-title"><p>PROJECT INTAKE / A—010</p><h2 id="contact-title">先提供基地與限制，<br>再建立適合的專案範圍。</h2><a href="booking.html">準備專案初談 <span aria-hidden="true">↗</span></a><small>不因索引展示而推定工程效能、工期或資格保證。</small></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="index.html"><span>構境</span><small>ARCHIVE 010</small></a><p>建築案例・工程編號・結構材質・交付階段</p><div><span>© 2026 ARCHIVE 010</span><a href="#main">回到索引 ↑</a></div></footer>
+  <script>
+    (() => {
+      const menu = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.primary-nav');
+      menu.addEventListener('click', () => {
+        const open = menu.getAttribute('aria-expanded') !== 'true';
+        menu.setAttribute('aria-expanded', String(open));
+        menu.setAttribute('aria-label', open ? '關閉導覽選單' : '開啟導覽選單');
+        nav.classList.toggle('is-open', open);
+      });
+      nav.addEventListener('click', (event) => { if (event.target.closest('a')) { nav.classList.remove('is-open'); menu.setAttribute('aria-expanded', 'false'); } });
+      document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && nav.classList.contains('is-open')) { nav.classList.remove('is-open'); menu.setAttribute('aria-expanded', 'false'); menu.focus(); } });
+
+      const form = document.getElementById('portfolio-filters');
+      const rows = [...document.querySelectorAll('.project-row')];
+      const fields = { type: document.getElementById('filter-type'), area: document.getElementById('filter-area'), phase: document.getElementById('filter-phase') };
+      const status = document.getElementById('portfolio-status');
+      const empty = document.getElementById('portfolio-empty');
+      const apply = () => {
+        const selected = Object.fromEntries(Object.entries(fields).map(([key, field]) => [key, field.value]));
+        let count = 0;
+        rows.forEach((row) => { const visible = Object.entries(selected).every(([key, value]) => value === 'all' || row.dataset[key] === value); row.hidden = !visible; if (visible) count++; });
+        const active = Object.values(selected).filter(value => value !== 'all').length;
+        status.textContent = `顯示 ${count} / ${rows.length} 件示意案例${active ? `・已套用 ${active} 項條件` : ''}`;
+        empty.hidden = count !== 0;
+      };
+      Object.values(fields).forEach(field => field.addEventListener('change', apply));
+      form.addEventListener('reset', () => requestAnimationFrame(apply));
+      document.querySelectorAll('[data-toggle]').forEach(button => button.addEventListener('click', () => {
+        const panel = document.getElementById(button.dataset.toggle);
+        const open = button.getAttribute('aria-expanded') === 'true';
+        button.setAttribute('aria-expanded', String(!open));
+        panel.hidden = open;
+      }));
+    })();
+  </script>
+</body>
+</html>

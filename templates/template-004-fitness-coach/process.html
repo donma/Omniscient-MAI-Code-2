@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>六階段訓練流程｜評估、週期、恢復與覆核｜動勢 FORCEFORM</title>
+  <meta name="description" content="了解動勢 FORCEFORM 的六階段肌力訓練流程：評估、目標、週期、訓練、恢復與覆核。每階段列出追蹤數據、交付內容與安全停止條件。">
+  <link rel="canonical" href="https://forceform.example/process.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="六階段訓練流程｜動勢 FORCEFORM">
+  <meta property="og:description" content="從可用數據決定下一步：每個階段都有目標、追蹤值與停止條件。">
+  <meta property="og:image" content="https://forceform.example/assets/img/preview.jpg">
+  <meta name="theme-color" content="#0a0b0d">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .process-intro{padding:clamp(70px,8vw,120px) 0 65px;border-bottom:1px solid var(--line);background:linear-gradient(115deg,#0a0b0d 60%,#151820)}
+    .process-intro .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:7vw;align-items:end}
+    .process-intro h1{font-size:clamp(68px,8.5vw,126px);max-width:980px}
+    .process-intro aside{border-top:3px solid var(--orange);padding-top:22px;color:var(--muted)}
+    .process-intro aside strong{display:block;font:700 52px var(--display);color:var(--lime);margin-bottom:8px}
+    .process-signal{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.process-signal span{border:1px solid var(--line);padding:6px 10px;color:var(--muted);font-size:10px}
+    .process-layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(35px,6vw,90px);padding:90px 0}
+    .phase-nav{position:sticky;top:110px;align-self:start;border-top:2px solid var(--orange)}
+    .phase-nav p{font-size:10px;color:var(--muted);letter-spacing:.14em;margin:18px 0}
+    .phase-nav a{display:grid;grid-template-columns:38px 1fr;gap:8px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);font-size:12px}
+    .phase-nav a b{font:700 16px var(--display);color:var(--orange)}
+    .phase-nav a:hover{color:var(--lime)}
+    .phase-stack{display:grid;gap:26px}
+    .phase{scroll-margin-top:105px;display:grid;grid-template-columns:112px minmax(0,1fr);border:1px solid var(--line);background:var(--panel)}
+    .phase-number{display:flex;flex-direction:column;justify-content:space-between;padding:28px 22px;background:#0f1114;border-right:1px solid var(--line)}
+    .phase-number b{font:700 52px/.9 var(--display);color:var(--orange)}
+    .phase-number span{font-size:9px;color:var(--muted);writing-mode:vertical-rl;letter-spacing:.16em;text-transform:uppercase}
+    .phase-body{padding:30px clamp(22px,3vw,45px) 32px}
+    .phase-title{display:flex;justify-content:space-between;gap:20px;align-items:start;margin-bottom:25px}
+    .phase h2{font:700 clamp(34px,4vw,58px)/1 var(--display);margin:0}.phase-title .tag{white-space:nowrap;color:var(--lime)}
+    .phase-lead{max-width:760px;color:#c5c9cd;margin:0 0 25px}
+    .phase-data{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);margin-bottom:25px}
+    .datum{padding:16px 18px;border-right:1px solid var(--line)}.datum:last-child{border:0}
+    .datum span{display:block;color:var(--muted);font-size:10px}.datum strong{display:block;font:700 25px var(--display);color:var(--paper);margin-top:4px}
+    .phase-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+    .phase-grid h3{font-size:10px;letter-spacing:.14em;color:var(--muted);margin:0 0 8px}
+    .phase-grid p{font-size:12px;margin:0}
+    .stop{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:14px;margin-top:3px;padding:16px 18px;border-left:3px solid var(--orange);background:#211618}
+    .stop b{font:700 12px var(--display);letter-spacing:.08em;color:var(--orange)}.stop p{font-size:11px;color:#d8ced0}
+    .safety{display:grid;grid-template-columns:.7fr 1.3fr;min-height:360px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .safety-title{padding:60px 5vw;background:var(--orange);color:#fff;display:flex;flex-direction:column;justify-content:space-between}
+    .safety-title h2{font:700 clamp(45px,5vw,76px)/.95 var(--display);margin:0;text-transform:uppercase}
+    .safety-copy{padding:60px 6vw;background:#111318;display:grid;grid-template-columns:1fr 1fr;gap:35px}
+    .safety-copy h3{font:700 25px var(--display);margin:0 0 12px;color:var(--lime)}.safety-copy p{color:var(--muted);font-size:12px;margin:0}
+    .process-cta{padding:80px 0;text-align:center}.process-cta h2{font:700 clamp(48px,6vw,86px)/1 var(--display);margin:0 0 28px}
+    @media(max-width:900px){.process-intro .wrap,.process-layout,.safety{grid-template-columns:1fr}.process-intro aside{max-width:560px}.phase-nav{position:static;display:grid;grid-template-columns:repeat(3,1fr);gap:0 18px}.phase-nav p{grid-column:1/-1}.phase-layout{padding:55px 0}.phase{grid-template-columns:84px minmax(0,1fr)}.phase-number{padding:22px 16px}.safety-copy{padding:45px 5vw}.safety-title{min-height:290px}}
+    @media(max-width:580px){.process-intro{padding:58px 0 45px}.process-intro h1{font-size:60px}.process-intro aside strong{font-size:40px}.process-layout{padding:42px 0;gap:34px}.phase-nav{grid-template-columns:1fr 1fr;gap:0 12px}.phase-nav a{padding:12px 0;font-size:11px}.phase{grid-template-columns:1fr}.phase-number{padding:14px 20px;flex-direction:row;align-items:center;border-right:0;border-bottom:1px solid var(--line)}.phase-number b{font-size:32px}.phase-number span{writing-mode:initial}.phase-body{padding:24px 20px}.phase-title{display:block}.phase-title .tag{margin-top:12px}.phase h2{font-size:38px}.phase-data{grid-template-columns:1fr}.datum{border-right:0;border-bottom:1px solid var(--line);padding:13px 0;display:flex;justify-content:space-between;align-items:center}.datum:last-child{border-bottom:0}.datum strong{font-size:21px}.phase-grid{grid-template-columns:1fr;gap:20px}.stop{grid-template-columns:1fr;gap:6px}.safety-title{padding:45px 22px}.safety-copy{grid-template-columns:1fr;padding:42px 22px}.process-cta{padding:65px 22px}.process-signal span{font-size:9px}}
+  </style>
+<link rel="stylesheet" href="assets/css/solid-nav.css"></head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<div class="topbar"><span>FORCEFORM / TRAINING PROCESS 01—06</span><span>評估・目標・週期・訓練・恢復・覆核</span><b>方法頁</b></div>
+<header class="site">
+  <a class="logo" href="index.html">FORCE<span>FORM</span><small>動勢 / PERSONAL TRAINING</small></a>
+  <nav class="nav" data-nav aria-label="主選單"><a href="index.html">首頁</a><a href="about.html">關於教練</a><a href="services.html">訓練服務</a><a href="process.html" aria-current="page">訓練流程</a><a href="portfolio.html">學員成果</a><a href="faq.html">常見問題</a><a href="contact.html">聯絡我們</a></nav>
+  <a class="cta" href="booking.html">預約基準評估 ↗</a>
+  <button class="menu" data-menu aria-label="開啟選單" aria-expanded="false">選單</button>
+</header>
+<main id="main">
+  <section class="process-intro" aria-labelledby="process-title">
+    <div class="wrap">
+      <div><p class="eyebrow">Evidence, one decision at a time / 01—06</p><h1 id="process-title" class="display">六個階段，<br>每一步都有<em>證據。</em></h1><div class="process-signal"><span>基準可比較</span><span>負荷可追蹤</span><span>停止有條件</span></div></div>
+      <aside><strong>6 / GATES</strong><p>不是把六件事做完，而是在每一道關卡確認：目前的數據是否支持你繼續、調整，或暫停。</p><p>以下數值為流程示例；個別門檻會依健康狀況、訓練經驗與醫療建議調整。</p></aside>
+    </div>
+  </section>
+  <div class="wrap process-layout">
+    <nav class="phase-nav" aria-label="六階段流程索引"><p>PROCESS INDEX</p><a href="#phase-1"><b>01</b>評估</a><a href="#phase-2"><b>02</b>目標</a><a href="#phase-3"><b>03</b>週期</a><a href="#phase-4"><b>04</b>訓練</a><a href="#phase-5"><b>05</b>恢復</a><a href="#phase-6"><b>06</b>覆核</a></nav>
+    <div class="phase-stack">
+      <article class="phase" id="phase-1"><div class="phase-number"><b>01</b><span>Assess the baseline</span></div><div class="phase-body"><div class="phase-title"><h2>評估：先知道起點</h2><span class="tag">60 分鐘</span></div><p class="phase-lead">由問診、動作觀察與低風險測試建立基準，不用疼痛換取「更完整」的檢測。</p><div class="phase-data"><div class="datum"><span>追蹤數據</span><strong>睡眠 / 7 日</strong></div><div class="datum"><span>動作項目</span><strong>3—5 項</strong></div><div class="datum"><span>主觀恢復</span><strong>1—10 分</strong></div></div><div class="phase-grid"><div><h3>本階段交付</h3><p>風險摘要、可動作項目、疼痛位置與基準紀錄。</p></div><div><h3>前進條件</h3><p>基準測試可重現，且無需高強度即可取得足夠資訊。</p></div><div class="stop"><b>STOP / 安全停止</b><p>胸悶、暈厥前兆、急性或持續加劇的疼痛、神經症狀，立即終止並轉介醫事專業。</p></div></div></div></article>
+      <article class="phase" id="phase-2"><div class="phase-number"><b>02</b><span>Define the outcome</span></div><div class="phase-body"><div class="phase-title"><h2>目標：定義可判斷的改變</h2><span class="tag">1—2 個主目標</span></div><p class="phase-lead">把「變強」換成可觀察、可量測且符合生活容量的結果；所有目標都保留調整空間。</p><div class="phase-data"><div class="datum"><span>每週容量</span><strong>可訓練日數</strong></div><div class="datum"><span>成果指標</span><strong>1—2 項</strong></div><div class="datum"><span>完成期限</span><strong>8—16 週</strong></div></div><div class="phase-grid"><div><h3>本階段交付</h3><p>優先目標、次要目標、衡量方式與不交易的安全底線。</p></div><div><h3>前進條件</h3><p>目標與每週時間相符，且不以體重或疼痛作唯一判準。</p></div><div class="stop"><b>STOP / 安全停止</b><p>近期傷病、服藥調整、進食或睡眠狀況不穩，先延後目標設定並確認專業建議。</p></div></div></div></article>
+      <article class="phase" id="phase-3"><div class="phase-number"><b>03</b><span>Build the cycle</span></div><div class="phase-body"><div class="phase-title"><h2>週期：安排強度與餘裕</h2><span class="tag">通常 4 週一回合</span></div><p class="phase-lead">依反應設置上升、維持與減量；課表不是固定真理，而是等待驗證的安排。</p><div class="phase-data"><div class="datum"><span>每週頻率</span><strong>2—4 次</strong></div><div class="datum"><span>主觀強度</span><strong>RPE 5—8</strong></div><div class="datum"><span>總訓練量</span><strong>組 × 次 × 重</strong></div></div><div class="phase-grid"><div><h3>本階段交付</h3><p>週次結構、主動作、漸進規則、減量週與替代動作。</p></div><div><h3>前進條件</h3><p>可執行、可記錄，並保留至少一個備用容量。</p></div><div class="stop"><b>STOP / 安全停止</b><p>連續 2 堂動作品質明顯下降、RPE 異常上升或恢復不足，停止加量並回到基準。</p></div></div></div></article>
+      <article class="phase" id="phase-4"><div class="phase-number"><b>04</b><span>Coach the session</span></div><div class="phase-body"><div class="phase-title"><h2>訓練：每堂即時校準</h2><span class="tag">單堂 45—60 分</span></div><p class="phase-lead">紀錄的不只是重量，更包括技術、速度、保留次數與當下感受；不為了完成處方犧牲品質。</p><div class="phase-data"><div class="datum"><span>當日準備</span><strong>1—5 分</strong></div><div class="datum"><span>每組保留</span><strong>2—4 次</strong></div><div class="datum"><span>技術評分</span><strong>穩定 / 調整</strong></div></div><div class="phase-grid"><div><h3>本階段交付</h3><p>單堂紀錄、動作提示、實際負荷與下一堂建議。</p></div><div><h3>前進條件</h3><p>動作穩定、呼吸可控制，並能準確描述當組負荷。</p></div><div class="stop"><b>STOP / 安全停止</b><p>技術失控、暈眩、冷汗、心悸、刺痛或明顯單側無力，立即停止該動作並評估是否送醫。</p></div></div></div></article>
+      <article class="phase" id="phase-5"><div class="phase-number"><b>05</b><span>Manage recovery</span></div><div class="phase-body"><div class="phase-title"><h2>恢復：把適應留給身體</h2><span class="tag">每週回報</span></div><p class="phase-lead">恢復不是休息一天就夠；睡眠、肌肉痠痛、壓力與日常活動都會影響下一次訓練的能力。</p><div class="phase-data"><div class="datum"><span>睡眠目標</span><strong>7—9 小時*</strong></div><div class="datum"><span>酸痛持續</span><strong>&lt; 72 小時</strong></div><div class="datum"><span>每週準備度</span><strong>1—5 分</strong></div></div><div class="phase-grid"><div><h3>本階段交付</h3><p>恢復趨勢、可訓練日、減量或休息建議與生活限制。</p></div><div><h3>前進條件</h3><p>準備度可接受，痠痛不影響動作品質與日常活動。</p></div><div class="stop"><b>STOP / 安全停止</b><p>超過 72 小時未緩解的疼痛、重度疲勞或睡眠連續異常，暫停高強度並由專業評估。</p></div></div></div></article>
+      <article class="phase" id="phase-6"><div class="phase-number"><b>06</b><span>Review and repeat</span></div><div class="phase-body"><div class="phase-title"><h2>覆核：比較，而不是猜測</h2><span class="tag">每 4—12 週</span></div><p class="phase-lead">以相近條件重測，區分「真的進步」、暫時波動與數據不足，再決定延續、調整或結案。</p><div class="phase-data"><div class="datum"><span>基準差異</span><strong>前 / 後對比</strong></div><div class="datum"><span>完成率</span><strong>計畫 / 實際</strong></div><div class="datum"><span>決策</span><strong>維持 / 改 / 停</strong></div></div><div class="phase-grid"><div><h3>本階段交付</h3><p>結果摘要、限制說明、下一週期與是否需要其他專業。</p></div><div><h3>前進條件</h3><p>同一動作、相近狀態；沒有完成率與情境，就不解讀成果。</p></div><div class="stop"><b>STOP / 安全停止</b><p>身體狀況改變、目標已不合適或重測風險高於價值時，不為取得數字而重測。</p></div></div></div></article>
+    </div>
+  </div>
+  <section class="safety" aria-labelledby="safety-title"><div class="safety-title"><p class="eyebrow" style="color:#fff">A safe stop is a good decision</p><h2 id="safety-title">停下來，<br>不是失敗。</h2></div><div class="safety-copy"><div><h3>當日停止</h3><p>胸痛、呼吸困難、暈眩、失去方向、冷汗、異常心搏、劇烈或放射性疼痛，先停止並尋求必要的緊急協助。</p></div><div><h3>短期暫停</h3><p>連續恢復不佳、動作品質下降、疼痛持續或生活壓力超載，先調低負荷，不以意志覆蓋訊號。</p></div><div><h3>跨專業轉介</h3><p>超出運動訓練範圍的疼痛、疾病、藥物與飲食問題，轉由合格醫事或相關專業人員評估。</p></div><div><h3>重要限制</h3><p>本頁不是診斷或醫療建議。睡眠時數等數值僅供一般參考，不適用於所有人。</p></div></div></section>
+  <section class="process-cta wrap"><p class="eyebrow">Ready when the baseline is ready</p><h2>先評估，<br>再決定要練多遠。</h2><a class="cta" href="booking.html">預約第一次基準評估 ↗</a></section>
+</main>
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div><a class="logo" href="index.html">FORCE<span>FORM</span><small>動勢 / TAIPEI</small></a><p class="lead">先評估，再訓練；讓進步可追蹤。</p></div><div><h2>訓練</h2><a href="services.html">訓練服務</a><a href="service-detail.html">12 週肌力</a><a href="process.html" aria-current="page">訓練流程</a></div><div><h2>了解</h2><a href="about.html">關於教練</a><a href="portfolio.html">學員成果</a><a href="reviews.html">合作回饋</a></div><div><h2>開始</h2><a href="booking.html">預約體驗課</a><a href="faq.html">常見問題</a><a href="contact.html">聯絡我們</a></div></div><div class="copyright"><span>© 2026 動勢 FORCEFORM・示意品牌</span><span>運動資訊不取代醫事專業診斷</span><a href="#main">返回頂部 ↑</a></div></div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

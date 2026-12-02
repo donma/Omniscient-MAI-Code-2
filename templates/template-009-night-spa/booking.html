@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>預約夜間療程｜選擇療程與時段｜息所 STILL SPA</title>
+  <meta name="description" content="預約息所 STILL SPA 的台北夜間療程。選擇入夜水療、植萃舒緩或深度休息與偏好時段，體驗不傳送個資的示意預約流程。">
+  <meta name="keywords" content="台北夜間SPA,SPA預約,水療療程,植萃舒緩,夜間放鬆">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://example.com/night-spa/booking.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="預約一段安靜｜息所 STILL SPA">
+  <meta property="og:description" content="選擇療程、日期與夜間時段。一次低壓力、不收集醫療資訊的預約示意。">
+  <meta property="og:url" content="https://example.com/night-spa/booking.html">
+  <meta name="theme-color" content="#07110f">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <style>
+    :root{--night:#07110f;--forest:#0d1d16;--moss:#1c3328;--line:#304239;--cream:#e7e1d4;--gold:#bbaa72;--mist:#aeb9b0}
+    *{box-sizing:border-box}.booking-nav{position:absolute;top:38px;right:5vw;z-index:20;display:flex;gap:30px;font-size:10px;letter-spacing:.1em;color:#b6c1b7}.booking-nav a:hover,.booking-nav a[aria-current=page]{color:var(--gold)}
+    .booking-hero{position:relative;min-height:565px;padding:170px 0 90px;overflow:hidden;background:radial-gradient(ellipse at 78% 26%,#263f31 0,transparent 41%),linear-gradient(135deg,#07110f 38%,#10251a)}.booking-hero:after{content:"";position:absolute;right:13%;bottom:-100px;width:300px;height:460px;border:1px solid #718073;border-radius:180px 180px 0 0;opacity:.3;transform:rotate(-8deg)}.hero-layout{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;align-items:end;gap:8vw}.booking-hero h1{font:400 clamp(58px,7vw,104px)/1.04 var(--serif);margin:18px 0 0;letter-spacing:-.035em}.booking-hero h1 em{color:#b8c6b9;font-weight:400}.hero-side{max-width:340px;padding:0 0 12px 25px;border-left:1px solid var(--gold)}.hero-side p{margin:0;color:var(--mist);font-size:12px;line-height:2}.hero-meta{display:flex;gap:28px;margin-top:28px;font-size:9px;letter-spacing:.1em;color:#8fa095}
+    .booking-flow{padding:100px 0 120px;background:var(--night)}.flow-layout{display:grid;grid-template-columns:.48fr 1.52fr;gap:8vw;align-items:start}.flow-aside{position:sticky;top:35px}.flow-aside h2{font:400 clamp(36px,4vw,56px)/1.14 var(--serif);margin:16px 0 20px}.flow-aside>p:not(.eyebrow){color:var(--mist);font-size:11px;line-height:1.9}.privacy-note{margin-top:35px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:#c7d0c7;font-size:10px;line-height:1.8}.privacy-note strong{display:block;margin-bottom:5px;color:var(--gold);font-weight:400;letter-spacing:.12em}.step-list{list-style:none;padding:0;margin:35px 0 0;display:grid;gap:17px;color:#7f9185;font-size:10px}.step-list a{display:flex;gap:16px;align-items:center}.step-list span{font:400 18px var(--serif);color:var(--gold)}
+    .booking-form{margin:0}.form-step{margin:0 0 58px;padding:0;border:0}.form-step legend{width:100%;margin-bottom:22px;padding:0 0 15px;border-bottom:1px solid #526158;font:400 27px var(--serif)}.form-step legend span{display:inline-block;width:42px;color:var(--gold);font:400 11px var(--sans);letter-spacing:.1em}.treatments{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.treatment-card{position:relative;display:block;min-height:205px;padding:22px 17px;border:1px solid var(--line);cursor:pointer;background:#0a1712;transition:.25s}.treatment-card:hover,.treatment-card:has(input:checked){border-color:var(--gold);background:#14261d}.treatment-card:has(input:focus-visible){outline:2px solid var(--cream);outline-offset:3px}.treatment-card input{position:absolute;opacity:0}.treatment-card .radio{position:absolute;top:18px;right:17px;width:13px;height:13px;border:1px solid #718078;border-radius:50%}.treatment-card input:checked~.radio{border-color:var(--gold);box-shadow:inset 0 0 0 3px #14261d;background:var(--gold)}.treatment-card small{display:block;color:#8da093;font-size:8px;letter-spacing:.11em}.treatment-card strong{display:block;margin:58px 0 9px;font:400 21px var(--serif)}.treatment-card p{margin:0;color:var(--mist);font-size:10px;line-height:1.7}.treatment-card b{display:block;margin-top:14px;color:var(--gold);font:400 9px var(--sans)}
+    .schedule-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:24px}.field label,.slot-label{display:block;margin-bottom:10px;color:#bbc5bc;font-size:10px;letter-spacing:.08em}.field input,.field textarea,.slot-grid label{width:100%;border:1px solid var(--line);background:#0a1712;color:var(--cream);font:400 12px var(--sans)}.field input{height:48px;padding:0 14px;color-scheme:dark}.slots{border:0;padding:0;margin:0}.slot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.slot-grid label{position:relative;height:48px;padding:16px 5px;text-align:center;cursor:pointer}.slot-grid input{position:absolute;opacity:0}.slot-grid label:has(input:checked){border-color:var(--gold);background:var(--moss);color:var(--gold)}.slot-grid label:has(input:focus-visible){outline:2px solid var(--cream);outline-offset:2px}.time-note{margin:11px 0 0;color:#84968a;font-size:9px;line-height:1.6}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.contact-grid .full{grid-column:1/-1}.field textarea{min-height:105px;padding:14px;resize:vertical}.field textarea::placeholder,.field input::placeholder{color:#66776d}.field-hint{margin:8px 0 0;color:#7f9185;font-size:9px;line-height:1.6}.submit-row{display:flex;align-items:center;justify-content:space-between;gap:30px;padding-top:22px;border-top:1px solid var(--line)}.submit-row .form-note{max-width:390px;margin:0;color:#8fa095;font-size:10px;line-height:1.8}.submit-row .quiet-cta{flex-shrink:0;border:0;background:var(--cream);color:var(--night)}
+    .confirmation{display:none;margin-top:35px;padding:35px;border:1px solid var(--gold);background:#11231a}.confirmation.show{display:block}.confirmation h2{margin:0 0 10px;font:400 32px var(--serif)}.confirmation p{margin:0;color:var(--mist);font-size:11px;line-height:1.8}.confirmation strong{color:var(--cream);font-weight:400}.confirmation button{margin-top:24px;border:0;border-bottom:1px solid var(--gold);padding:7px 0;background:none;color:var(--gold);font:10px var(--sans);cursor:pointer}
+    .booking-footer{border-top:1px solid var(--line);padding:35px 0;background:#050c0a}.booking-footer .wrap{display:flex;justify-content:space-between;gap:30px;align-items:center}.footer-links{display:flex;gap:24px;color:#94a399;font-size:9px;letter-spacing:.08em}.booking-footer p{margin:5px 0 0;color:#7f9185;font-size:9px}
+    :focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+    @media(max-width:900px){.booking-nav{display:none}.booking-hero{min-height:530px;padding-top:150px}.hero-layout,.flow-layout{grid-template-columns:1fr}.hero-layout{gap:55px}.hero-side{max-width:560px}.flow-aside{position:static}.flow-aside h2 br{display:none}.privacy-note{max-width:650px}.step-list{display:none}.treatments{grid-template-columns:repeat(3,1fr)}.menu{display:block}}
+    @media(max-width:600px){.booking-hero{min-height:600px;padding:125px 0 65px}.booking-hero h1{font-size:59px}.hero-layout{gap:40px}.hero-meta{flex-wrap:wrap;gap:13px 22px}.booking-flow{padding:70px 0 80px}.flow-layout{gap:50px}.treatments{grid-template-columns:1fr}.treatment-card{min-height:150px}.treatment-card strong{margin-top:42px}.schedule-grid,.contact-grid{grid-template-columns:1fr}.contact-grid .full{grid-column:auto}.slot-grid{grid-template-columns:repeat(3,1fr)}.form-step{margin-bottom:48px}.submit-row{align-items:stretch;flex-direction:column}.submit-row .quiet-cta{width:100%;justify-content:center}.booking-footer .wrap{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap;gap:17px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebPage","name":"預約夜間療程｜息所 STILL SPA","description":"選擇台北夜間 SPA 療程與偏好時段的前端示意預約頁。","isPartOf":{"@type":"WebSite","name":"息所 STILL SPA","url":"https://example.com/night-spa/"}}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="息所 STILL SPA 首頁"><i aria-hidden="true"></i><span>息所<small>STILL SPA</small></span></a>
+    <button class="menu" type="button" data-menu aria-controls="mobile-nav" aria-expanded="false" aria-label="開啟選單"><span></span><span></span></button>
+    <nav class="booking-nav" aria-label="主要導覽"><a href="index.html">首頁</a><a href="about.html">理念</a><a href="services.html">療程</a><a href="portfolio.html">場域</a><a href="booking.html" aria-current="page">預約</a></nav>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile aria-label="手機選單"><a href="index.html">01　首頁</a><a href="about.html">02　品牌理念</a><a href="services.html">03　療程索引</a><a href="portfolio.html">04　空間場景</a><a href="booking.html" aria-current="page">05　預約療程</a></nav>
+
+  <main id="main">
+    <section class="booking-hero" aria-labelledby="page-title">
+      <div class="wrap hero-layout">
+        <div><p class="eyebrow">BOOK A QUIET NIGHT · 06</p><h1 id="page-title">為今晚，<br>留一段<em>空白。</em></h1></div>
+        <aside class="hero-side"><p>先選喜歡的節奏，再選想抵達的時間。不必一次填完所有答案；本頁只示意預約流程，不查詢真實空位、不收款。</p><div class="hero-meta"><span>14:00—00:00</span><span>台北・夜間 SPA</span></div></aside>
+      </div>
+    </section>
+
+    <section class="booking-flow" aria-labelledby="form-title">
+      <div class="wrap flow-layout">
+        <aside class="flow-aside">
+          <p class="eyebrow">A LOW-PRESSURE REQUEST</p>
+          <h2 id="form-title">慢慢選，<br>不用交代太多。</h2>
+          <p>只需要療程、時段與一般聯絡資訊。請不要填寫症狀、疾病、藥物、療效需求或其他醫療與健康資料。</p>
+          <div class="privacy-note"><strong>PRIVATE BY DESIGN</strong>此表單不會送出、保存或追蹤你輸入的資料。重整或離開頁面後，內容即清除。</div>
+          <ol class="step-list"><li><a href="#choose"><span>01</span>選擇今晚的儀式</a></li><li><a href="#schedule"><span>02</span>選擇日期與時段</a></li><li><a href="#contact"><span>03</span>留下示意聯絡</a></li></ol>
+        </aside>
+
+        <form class="booking-form" id="booking-form" action="#confirmation" method="get" autocomplete="off">
+          <fieldset class="form-step" id="choose">
+            <legend><span>01</span>選一種今晚想停留的節奏</legend>
+            <div class="treatments">
+              <label class="treatment-card"><input type="radio" name="treatment" value="入夜水療・60分鐘" required><span class="radio" aria-hidden="true"></span><small>WATER · 01</small><strong>入夜水療</strong><p>溫水與輕柔節奏，作為抵達夜晚的第一步。</p><b>60 分鐘</b></label>
+              <label class="treatment-card"><input type="radio" name="treatment" value="植萃舒緩・90分鐘"><span class="radio" aria-hidden="true"></span><small>BOTANICAL · 02</small><strong>植萃舒緩</strong><p>溫潤植萃與反覆停頓，慢慢放下日間速度。</p><b>90 分鐘</b></label>
+              <label class="treatment-card"><input type="radio" name="treatment" value="深度休息・120分鐘"><span class="radio" aria-hidden="true"></span><small>DEEP REST · 03</small><strong>深度休息</strong><p>較完整的水、觸感與安靜停留時間。</p><b>120 分鐘</b></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-step" id="schedule">
+            <legend><span>02</span>挑一個可以慢下來的時間</legend>
+            <div class="schedule-grid">
+              <div class="field"><label for="date">偏好日期 *</label><input id="date" name="date" type="date" required aria-describedby="time-note"><p class="field-hint">示意選擇，不代表真實空位。</p></div>
+              <div><span class="slot-label" id="slot-label">偏好時段 *</span><div class="slot-grid" role="radiogroup" aria-labelledby="slot-label" aria-required="true"><label><input type="radio" name="time" value="18:00" required>18:00</label><label><input type="radio" name="time" value="19:30">19:30</label><label><input type="radio" name="time" value="21:00">21:00</label></div><p class="time-note" id="time-note">每日夜間示意時段；實際預約以正式確認為準。</p></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-step" id="contact">
+            <legend><span>03</span>留下讓人稱呼你的方式</legend>
+            <div class="contact-grid">
+              <div class="field"><label for="name">稱呼 *</label><input id="name" name="name" type="text" maxlength="30" placeholder="例如：林小姐" required autocomplete="off"></div>
+              <div class="field"><label for="email">聯絡 Email（示意）*</label><input id="email" name="email" type="email" maxlength="80" placeholder="hello@example.com" required autocomplete="off"></div>
+              <div class="field full"><label for="note">非敏感備註（選填）</label><textarea id="note" name="note" maxlength="180" placeholder="例如：第一次到訪、偏好安靜座位。請勿填寫醫療或健康資訊。" aria-describedby="note-help"></textarea><p class="field-hint" id="note-help">180 字以內。本欄僅供日常到訪偏好；請勿填個資以外的敏感內容。</p></div>
+            </div>
+          </fieldset>
+
+          <div class="submit-row"><p class="form-note">按下按鈕只會在這個頁面顯示示意結果，不會送出 Email、不建立真實預約，也不會儲存任何內容。</p><button class="quiet-cta" type="submit">示意送出預約 <span aria-hidden="true">↘</span></button></div>
+          <section class="confirmation" id="confirmation" role="status" aria-live="polite" tabindex="-1">
+            <p class="eyebrow">REQUEST PREVIEW COMPLETE</p><h2>這段安靜，已完成示意。</h2><p>已選擇 <strong id="result-treatment"></strong>，日期與時段為 <strong id="result-schedule"></strong>。<br>這不是正式預約：資料沒有送出或儲存，現已由此頁清除。</p><button type="button" id="reset-demo">重新選擇</button>
+          </section>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="booking-footer"><div class="wrap"><div><a class="brand" href="index.html"><i aria-hidden="true"></i><span>息所<small>STILL SPA</small></span></a><p>© 2026 息所 STILL SPA</p></div><nav class="footer-links" aria-label="頁尾導覽"><a href="services.html">療程</a><a href="faq.html">常見問題</a><a href="process.html">到訪流程</a><a href="contact.html">聯絡與交通</a></nav></div></footer>
+  <script>
+    (() => {
+      const menu = document.querySelector('[data-menu]');
+      const mobileNav = document.querySelector('[data-mobile]');
+      menu.addEventListener('click', () => {
+        const open = menu.getAttribute('aria-expanded') === 'true';
+        menu.setAttribute('aria-expanded', String(!open));
+        mobileNav.hidden = open;
+      });
+      const form = document.getElementById('booking-form');
+      const confirmation = document.getElementById('confirmation');
+      const dateInput = document.getElementById('date');
+      const today = new Date();
+      today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+      dateInput.min = today.toISOString().slice(0, 10);
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+        const data = new FormData(form);
+        document.getElementById('result-treatment').textContent = data.get('treatment');
+        const date = new Date(data.get('date') + 'T12:00:00').toLocaleDateString('zh-TW', {year:'numeric', month:'long', day:'numeric'});
+        document.getElementById('result-schedule').textContent = date + '・' + data.get('time');
+        confirmation.classList.add('show');
+        form.reset();
+        confirmation.focus();
+        confirmation.scrollIntoView({behavior:'smooth', block:'center'});
+      });
+      document.getElementById('reset-demo').addEventListener('click', () => {
+        confirmation.classList.remove('show');
+        document.getElementById('choose').scrollIntoView({behavior:'smooth'});
+        document.querySelector('input[name="treatment"]').focus({preventScroll:true});
+      });
+    })();
+  </script>
+</body>
+</html>

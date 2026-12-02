@@ -1,0 +1,37 @@
+{
+  "id": "template-017",
+  "name": "田野序 ORGANIC FIELD",
+  "industryCategory": "零售商品",
+  "industry": [
+    "有機生鮮",
+    "農產品",
+    "健康選物"
+  ],
+  "colors": [
+    "淺色底",
+    "自然綠",
+    "奶油白"
+  ],
+  "backgroundMode": "light",
+  "features": [
+    "產地履歷",
+    "季節品項",
+    "保存資訊",
+    "商品目錄",
+    "農場故事",
+    "FAQ",
+    "假送出",
+    "LocalBusiness Schema",
+    "圖片豐富"
+  ],
+  "layout": [
+    "Product Catalog 商品目錄型",
+    "產地選物"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "complete"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "template-019",
+  "name": "棲所 JOURNAL",
+  "industryCategory": "家居生活",
+  "industry": [
+    "家居軟裝",
+    "室內生活提案",
+    "設計選物",
+    "居家風格編輯"
+  ],
+  "colors": [
+    "淺色底",
+    "暖白",
+    "燕麥",
+    "陶土",
+    "橄欖灰"
+  ],
+  "backgroundMode": "light",
+  "features": [
+    "Magazine 雜誌式首頁",
+    "期號封面",
+    "封面故事",
+    "居住提案",
+    "物件特寫",
+    "編輯式跨欄排版",
+    "繁中選單",
+    "12 頁固定",
+    "每頁獨立節奏",
+    "自然材質攝影",
+    "Article Schema",
+    "前端假送出"
+  ],
+  "layout": [
+    "Magazine 雜誌式編輯版",
+    "期刊跨頁",
+    "自然家居特寫"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

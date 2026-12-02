@@ -1,0 +1,48 @@
+{
+  "id": "template-024",
+  "name": "鄰里日記・街區樂遊節",
+  "industryCategory": "活動組織",
+  "industry": [
+    "社區節慶",
+    "街區活動",
+    "地方文化"
+  ],
+  "colors": [
+    "明亮淺底",
+    "暖黃",
+    "珊瑚紅",
+    "湖水青",
+    "草葉綠",
+    "米白"
+  ],
+  "backgroundMode": "light",
+  "features": [
+    "Event Campaign",
+    "街區節目表",
+    "散步路線",
+    "親子活動",
+    "在地市集",
+    "攤位導覽",
+    "志工招募",
+    "里民參與",
+    "在地故事",
+    "無障礙動線",
+    "FAQ",
+    "假送出",
+    "圖片豐富",
+    "固定 12 頁",
+    "全繁體中文"
+  ],
+  "layout": [
+    "Event / Campaign 活動型",
+    "街區拼貼",
+    "路線導向"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPreview": true,
+  "hasPrompt": true,
+  "hasDesignBrief": true,
+  "imageRich": true,
+  "status": "complete"
+}

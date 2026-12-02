@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>樣板詳情｜全職設計視角</title>
+  <meta name="description" content="查看全職設計視角單一網站作品的版型、產業、12 頁內容與設計 Prompt。">
+  <link rel="canonical" href="https://example.com/template-detail.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="樣板詳情｜全職設計視角">
+  <meta property="og:description" content="從風格定位到 12 頁網站內容，完整檢視每套設計作品。">
+  <meta property="og:image" content="assets/img/previews/gallery-cover.jpg">
+  <meta name="theme-color" content="#eeece4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/gallery.css">
+</head>
+<body data-page="detail">
+  <a class="skip-link" href="#detail-main">跳到樣板內容</a>
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="全職設計視角首頁">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+      <span class="brand-text">全職設計視角<small>Fullsite Design Archive</small></span>
+    </a>
+    <nav class="primary-nav" id="primary-navigation" aria-label="主選單">
+      <a href="index.html">首頁</a>
+      <a class="is-active" href="index.html#gallery">瀏覽樣板</a>
+      <a href="index.html#gallery">產業分類</a>
+      <a href="index.html#gallery">功能分類</a>
+      <a href="index.html#gallery">配色分類</a>
+      <a href="index.html#usage">使用說明</a>
+      <a href="index.html#about">關於我們</a>
+    </nav>
+    <a class="header-index" href="index.html#gallery"><span>回到索引</span><strong>24 件</strong></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="開啟主選單"><span></span><span></span></button>
+  </header>
+
+  <main id="detail-main" class="detail-page" data-detail-root>
+    <div class="detail-breadcrumb"><a href="index.html#gallery">← 全部作品</a><span data-detail-breadcrumb></span></div>
+    <section class="detail-hero" aria-labelledby="detail-title">
+      <div class="detail-copy">
+        <p class="detail-kicker"><span data-detail-id></span><span data-detail-mode></span></p>
+        <h1 id="detail-title" data-detail-title>載入作品資料…</h1>
+        <p class="detail-english" data-detail-english></p>
+        <p class="detail-description" data-detail-description></p>
+        <dl class="detail-tags" data-detail-tags></dl>
+        <div class="detail-actions">
+          <a class="button button-dark" data-detail-demo href="#" aria-disabled="true">網站施工中</a>
+          <button class="button button-outline" type="button" data-detail-prompt>查看設計 Prompt ↗</button>
+          <button class="button zip-button" type="button" disabled>ZIP 待打包</button>
+        </div>
+      </div>
+      <a class="detail-visual" data-detail-visual href="#" aria-label="樣板預覽">
+        <div class="detail-browser-bar"><span></span><span></span><span></span><b data-detail-url>fullsite.design</b></div>
+        <div class="detail-preview-image"><img data-detail-image src="" alt="" width="1400" height="1000"><div class="detail-preview-overlay"></div><div class="detail-preview-type"><small>Selected Template</small><strong data-detail-preview-title></strong><span data-detail-preview-industry></span></div></div>
+        <div class="detail-image-caption"><span>Desktop / 1440 × 2200</span><span>12 pages complete website</span></div>
+      </a>
+    </section>
+
+    <section class="detail-facts" aria-label="樣板基本資料">
+      <article><span>產業分類</span><strong data-detail-industry></strong></article>
+      <article><span>背景模式</span><strong data-detail-background></strong></article>
+      <article><span>指定版型</span><strong data-detail-layout></strong></article>
+      <article><span>完整頁面</span><strong>12 Pages</strong></article>
+      <article><span>色彩主題</span><strong data-detail-color></strong></article>
+    </section>
+
+    <section class="detail-body">
+      <div class="detail-intro-block">
+        <p class="section-kicker"><span>01</span> Design system</p>
+        <h2>不是只做一張好看的首頁。</h2>
+        <p data-detail-design-note></p>
+        <div class="detail-design-system">
+          <div><span>Hero Pattern</span><strong data-detail-hero></strong></div>
+          <div><span>Navigation Pattern</span><strong data-detail-nav-pattern></strong></div>
+          <div><span>Content Rhythm</span><strong data-detail-rhythm></strong></div>
+        </div>
+      </div>
+
+      <div class="page-index-block">
+        <div class="page-index-heading"><p class="section-kicker"><span>02</span> Page index</p><h2>一套網站，12 個完整場景。</h2></div>
+        <ol class="page-list" data-detail-pages></ol>
+      </div>
+    </section>
+
+    <section class="detail-sections">
+      <article><span class="detail-section-number">03</span><h2>適用產業</h2><p data-detail-suitable></p><div class="detail-mini-tags" data-detail-industries></div></article>
+      <article><span class="detail-section-number">04</span><h2>SEO 結構</h2><p>每頁設定唯一標題、描述、Canonical、Open Graph；頁面標題層級與替代文字皆可直接修改。依產業補上 LocalBusiness、Organization 或 Article Schema。</p></article>
+      <article><span class="detail-section-number">05</span><h2>圖片來源政策</h2><p>示意圖片取自公開圖庫。正式交付客戶前，請替換為客戶自有或已授權素材，並逐張檢查授權條款與檔案來源。</p><a href="#" data-detail-source>查看圖片來源紀錄 ↗</a></article>
+    </section>
+
+    <section class="detail-cta" aria-labelledby="detail-cta-title">
+      <span>Ready to inspect / <b data-detail-id-end></b></span>
+      <h2 id="detail-cta-title">先看見版型，<br>再決定如何改造。</h2>
+      <div><a class="button button-acid" data-detail-demo-bottom href="#" aria-disabled="true">預覽完整網站 ↗</a><button class="button button-ghost-light" type="button" data-detail-prompt>開啟 Prompt</button></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html"><span>全職</span><strong>設計視角</strong></a>
+    <p>24 套獨立版型・288 個靜態頁面<br>For designers who refuse generic.</p>
+    <div class="footer-links"><a href="index.html#gallery">作品索引</a><a href="index.html#usage">使用說明</a><a href="README.md">專案文件</a></div>
+    <div class="footer-meta"><span>© 2026 Fullsite Design Archive</span><a href="#top">回到頂部 ↑</a></div>
+  </footer>
+
+  <dialog class="prompt-dialog" data-prompt-dialog aria-labelledby="prompt-dialog-title">
+    <button type="button" class="dialog-close" data-close-prompt aria-label="關閉 Prompt">×</button>
+    <p class="dialog-kicker">Design prompt / <span data-prompt-id></span></p>
+    <h2 id="prompt-dialog-title" data-prompt-title></h2>
+    <p class="dialog-description" data-prompt-description></p>
+    <dl class="prompt-spec"><div><dt>產業定位</dt><dd data-prompt-industry></dd></div><div><dt>版型策略</dt><dd data-prompt-layout></dd></div><div><dt>視覺方向</dt><dd data-prompt-color></dd></div></dl>
+    <div class="prompt-notice"><span>施工狀態</span><p data-prompt-status></p></div>
+    <div class="dialog-actions"><a class="button button-dark" data-prompt-file href="#">開啟完整 Prompt <span>↗</span></a><button class="button button-outline" type="button" data-copy-prompt>複製 Prompt</button><button class="button button-outline" type="button" data-close-prompt>返回詳情</button></div>
+  </dialog>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>

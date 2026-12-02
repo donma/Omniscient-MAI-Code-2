@@ -1,0 +1,46 @@
+{
+  "id": "template-011",
+  "name": "光譜 PULSEWAVE FEST",
+  "industryCategory": "活動組織",
+  "industry": [
+    "音樂祭",
+    "戶外演出",
+    "多日文化展演"
+  ],
+  "colors": [
+    "深色底",
+    "黑",
+    "電光紫",
+    "訊號青",
+    "檸檬黃"
+  ],
+  "backgroundMode": "dark",
+  "features": [
+    "Event Campaign",
+    "黑紫活動海報",
+    "多日演出",
+    "雙舞台節目表",
+    "藝人陣容",
+    "日期篩選",
+    "票種比較",
+    "活動地圖",
+    "入場流程",
+    "FAQ",
+    "假送出",
+    "圖片豐富",
+    "固定 12 頁",
+    "全繁體中文"
+  ],
+  "layout": [
+    "Event / Campaign 活動型",
+    "多日活動",
+    "海報式資訊牆"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPreview": false,
+  "hasPrompt": true,
+  "hasDesignBrief": true,
+  "imageRich": true,
+  "status": "complete"
+}

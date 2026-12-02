@@ -1,0 +1,43 @@
+{
+  "id": "template-006",
+  "name": "脈光 Synapse",
+  "industryCategory": "科技商務",
+  "industry": [
+    "AI SaaS",
+    "智慧工作流",
+    "企業效率軟體",
+    "知識管理"
+  ],
+  "colors": [
+    "深色底",
+    "墨黑",
+    "靛紫",
+    "電光青"
+  ],
+  "backgroundMode": "dark",
+  "features": [
+    "Bento Grid",
+    "互動式產品畫布",
+    "工作流模組",
+    "整合服務索引",
+    "方案比較",
+    "客戶案例",
+    "示意產品介面",
+    "試用申請表單",
+    "FAQ Accordion",
+    "技術內容文章",
+    "SoftwareApplication Schema",
+    "12 頁固定"
+  ],
+  "layout": [
+    "Bento Grid 現代資訊版",
+    "互動式產品畫布",
+    "深色 SaaS 產品站"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

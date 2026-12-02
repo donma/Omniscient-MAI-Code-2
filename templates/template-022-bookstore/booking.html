@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>預約主題選書與閱讀活動｜沿岸書店 MARGIN</title>
+  <meta name="description" content="預約沿岸書店的主題選書或閱讀活動，選擇城市、自然、工藝等主題，以及參加人數與時段。此頁為不傳送資料的前端示意表單。">
+  <link rel="canonical" href="https://example.com/margin/booking.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="預約主題選書與閱讀活動｜沿岸書店">
+  <meta property="og:description" content="帶著一個想閱讀的主題，選擇人數與時段。">
+  <meta property="og:image" content="assets/img/preview.jpg">
+  <meta name="theme-color" content="#f3eddf">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="index.html" aria-label="沿岸書店首頁"><i class="brand-mark" aria-hidden="true"></i><span>沿岸書店<small>MARGIN BOOKS</small></span></a>
+      <button class="menu-btn" data-menu aria-expanded="false" aria-controls="nav">目錄</button>
+      <nav class="nav" id="nav" aria-label="主要導覽">
+        <a href="index.html">首頁</a><a href="services.html">主題書架</a><a href="portfolio.html">選書人</a><a href="process.html">訪店流程</a><a href="booking.html" class="nav-primary" aria-current="page">預約選書</a><a href="contact.html">聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head wrap" aria-labelledby="booking-title">
+      <p class="page-num">08 / BOOK A SHELF</p>
+      <p class="eyebrow">一小時選書・閱讀活動</p>
+      <h1 id="booking-title">先留下閱讀主題，<br>再替這次相遇選一段時間。</h1>
+      <p class="lede">不用知道書名。選擇想靠近的主題、人數與時段，示意建立一次從問題出發的選書預約。</p>
+      <div class="meta" aria-label="表單狀態"><span>◎ 僅前端示意</span><span>◎ 不保留正式名額</span><span>◎ 資料不會送出或儲存</span></div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="request-title">
+      <div class="grid">
+        <aside style="grid-column:1/5">
+          <p class="eyebrow">開始前想一想</p>
+          <h2 id="request-title">帶一個問題，<br>比帶一份書單更好。</h2>
+          <p>主題可以先用一個方向定位：城市、自然、身體、工藝或日常生活。選書人會從不同閱讀深度與篇幅，替問題找到入口。</p>
+          <div class="paper-card" style="margin-top:30px">
+            <p class="kicker">REQUEST / 03 STEPS</p>
+            <ol style="padding-left:1.25rem;margin-bottom:0">
+              <li>選擇主題與需求</li>
+              <li>確認人數與希望時段</li>
+              <li>留下閱讀目的或備註</li>
+            </ol>
+          </div>
+        </aside>
+
+        <div style="grid-column:6/13">
+          <form class="paper-card form-grid" data-demo-form aria-describedby="demo-note">
+            <div class="field full">
+              <p class="kicker" style="margin-bottom:0">DEMO RESERVATION / NO NETWORK</p>
+            </div>
+
+            <div class="field">
+              <label for="kind">預約類型 <span aria-hidden="true">*</span></label>
+              <select id="kind" name="kind" required>
+                <option value="">請選擇</option>
+                <option>一小時主題選書</option>
+                <option>小型閱讀活動</option>
+                <option>共讀與對談</option>
+                <option>閱讀工作坊</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="theme">閱讀主題 <span aria-hidden="true">*</span></label>
+              <select id="theme" name="theme" required>
+                <option value="">請選擇主題</option>
+                <option>城市與地方記憶</option>
+                <option>自然與季節食物</option>
+                <option>身體與日常生活</option>
+                <option>工藝與材料</option>
+                <option>還想多聊一點，請協助釐清</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="date">希望日期 <span aria-hidden="true">*</span></label>
+              <input id="date" name="date" type="date" required>
+            </div>
+
+            <div class="field">
+              <label for="time">希望時段 <span aria-hidden="true">*</span></label>
+              <select id="time" name="time" required>
+                <option value="">請選擇時段</option>
+                <option value="morning">上午 10:00–12:00</option>
+                <option value="afternoon">下午 14:00–17:00</option>
+                <option value="evening">傍晚 18:00–20:00</option>
+                <option value="flexible">以上皆可，由書店確認</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="guests">參加人數 <span aria-hidden="true">*</span></label>
+              <select id="guests" name="guests" required>
+                <option value="">請選擇人數</option>
+                <option>1 人</option>
+                <option>2 人</option>
+                <option>3–4 人</option>
+                <option>5–6 人</option>
+                <option>7 人以上，需另外溝通</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="name">聯絡姓名 <span aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="請輸入姓名" required>
+            </div>
+
+            <div class="field full">
+              <label for="email">電子郵件 <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@example.com" required>
+            </div>
+
+            <div class="field full">
+              <label for="need">想閱讀什麼？</label>
+              <textarea id="need" name="need" placeholder="例如：想為街區散步找短篇、圖像書與地方誌；最近沒有太多閱讀時間。"></textarea>
+            </div>
+
+            <div class="field full">
+              <label for="access">其他需求或備註</label>
+              <textarea id="access" name="access" placeholder="可留下語言、篇幅、無障礙需求或想避開的內容。"></textarea>
+            </div>
+
+            <p class="form-note field full" id="demo-note">此頁只做閱讀與互動示意。按下後不會傳送、儲存資料，也不代表已保留時段或活動名額。</p>
+            <div class="field full">
+              <button class="btn" type="submit">送出示意預約 ↗</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band" aria-labelledby="booking-next">
+      <div class="wrap">
+        <p class="eyebrow" style="color:#e6dcc8">BOOKING IS A BEGINNING</p>
+        <h2 id="booking-next">示意完成不是預約成功，<br>真正名額仍以書店回覆為準。</h2>
+        <p style="max-width:64ch;margin-bottom:0">正式上線前，應串接後端或預約服務，提供即時人數限制、取消辦法與清楚的個資告知；本模板不處理任何付款。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div><h2>沿岸書店 MARGIN</h2><p>書架、選書人與街區閱讀活動。</p></div>
+      <div><h3>閱讀</h3><a href="services.html">主題書架</a><br><a href="process.html">訪店流程</a></div>
+      <div><h3>預約須知</h3><a href="faq.html">常見問答</a><br><a href="contact.html">聯絡書店</a></div>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 MARGIN BOOKS. 示意書店。</span><a href="#main">返回頂部 ↑</a></div>
+  </footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>

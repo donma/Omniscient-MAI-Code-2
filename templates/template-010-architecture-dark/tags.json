@@ -1,0 +1,45 @@
+{
+  "id": "template-010",
+  "name": "構境 ARCHIVE 010｜Architecture Dark",
+  "industryCategory": "空間生活",
+  "industry": [
+    "建築設計",
+    "空間設計",
+    "建築工程",
+    "案例研究"
+  ],
+  "colors": [
+    "深色底",
+    "碳黑",
+    "混凝土灰",
+    "鋼灰",
+    "冷白"
+  ],
+  "backgroundMode": "dark",
+  "features": [
+    "Case Study Index 案例索引",
+    "結構系統辨識",
+    "材質與接合細節",
+    "工程階段追蹤",
+    "案例條件篩選",
+    "剖面與圖說",
+    "前後資訊對照",
+    "單案技術解讀",
+    "工程協作流程",
+    "建築問答",
+    "12 頁固定",
+    "繁體中文導覽"
+  ],
+  "layout": [
+    "Case Study Index 案例索引型",
+    "黑灰建築",
+    "案例導向",
+    "技術圖說優先"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

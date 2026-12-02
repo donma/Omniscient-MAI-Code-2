@@ -1,0 +1,45 @@
+{
+  "id": "template-020",
+  "name": "晴綠動物醫院",
+  "industryCategory": "寵物醫療",
+  "industry": [
+    "寵物診所",
+    "犬貓門診",
+    "初診評估",
+    "疫苗與預防醫學",
+    "飼主衛教"
+  ],
+  "colors": [
+    "柔白",
+    "晴綠",
+    "淡薄荷",
+    "深松綠"
+  ],
+  "backgroundMode": "light",
+  "features": [
+    "白綠 Split Trust 信任版型",
+    "非診斷式症狀分流",
+    "犬貓初診準備",
+    "獸醫師資格與服務範圍",
+    "急症離開預約流程",
+    "疫苗與預防醫學索引",
+    "飼主照護文章",
+    "分類問答 Accordion",
+    "繁體中文寵物醫療導覽",
+    "表單前端示意送出",
+    "固定 12 頁",
+    "只規劃不施工"
+  ],
+  "layout": [
+    "Split Trust 寵物照護信任型",
+    "症狀分流",
+    "獸醫資料雙軌",
+    "初診流程導向"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

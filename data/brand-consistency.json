@@ -1,0 +1,345 @@
+[
+  {
+    "folder": "template-001-luxury-bar",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "夜幕 NIGHTFALL｜讓夜晚多留一刻的台北餐酒館",
+      "品牌故事｜夜幕 NIGHTFALL 餐酒館",
+      "今晚菜單｜經典調酒、季節特調與深夜小食｜夜幕"
+    ]
+  },
+  {
+    "folder": "template-002-cyber-security",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "暗域 OBSCURA｜企業資安顧問、SOC 與威脅監控服務",
+      "關於暗域｜顧問方法論、資安治理團隊與服務責任｜OBSCURA",
+      "企業資安解決方案索引｜SOC／MDR、雲端評估、事件應變｜OBSCURA"
+    ]
+  },
+  {
+    "folder": "template-003-fashion-boutique",
+    "distinct_style_sets": 2,
+    "mismatched": [
+      "process.html"
+    ],
+    "titles": [
+      "無象 ATELIER NOIR｜秋冬造型型錄與設計師服飾",
+      "品牌理念｜無象 ATELIER NOIR",
+      "服裝系列、裁片與材質索引｜無象 ATELIER NOIR"
+    ]
+  },
+  {
+    "folder": "template-004-fitness-coach",
+    "distinct_style_sets": 2,
+    "mismatched": [
+      "about.html",
+      "services.html",
+      "service-detail.html",
+      "portfolio.html",
+      "reviews.html",
+      "faq.html",
+      "booking.html",
+      "process.html",
+      "blog.html",
+      "blog-detail.html",
+      "contact.html"
+    ],
+    "titles": [
+      "動勢 FORCEFORM｜一對一肌力訓練與體能評估",
+      "關於教練與訓練方法｜動勢 FORCEFORM",
+      "一對一訓練方案｜力量、耐力與動作重建｜動勢 FORCEFORM"
+    ]
+  },
+  {
+    "folder": "template-005-film-studio",
+    "distinct_style_sets": 2,
+    "mismatched": [
+      "service-detail.html",
+      "portfolio.html",
+      "reviews.html",
+      "faq.html",
+      "booking.html",
+      "process.html",
+      "blog.html",
+      "blog-detail.html",
+      "contact.html"
+    ],
+    "titles": [
+      "黑幕 FRAME NOIR｜品牌形象、廣告與電影影像製作",
+      "電影工作室、創作方法與製作團隊｜黑幕 FRAME NOIR",
+      "影片製作服務與交付規格索引｜黑幕 FRAME NOIR"
+    ]
+  },
+  {
+    "folder": "template-006-ai-saas",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "脈光 Synapse｜把散落知識，接成可交付的工作流",
+      "關於脈光｜讓 AI 回到可確認的工作流程",
+      "產品能力｜脈光 Synapse AI 工作流"
+    ]
+  },
+  {
+    "folder": "template-007-jazz-club",
+    "distinct_style_sets": 2,
+    "mismatched": [
+      "portfolio.html",
+      "reviews.html",
+      "faq.html",
+      "booking.html",
+      "process.html",
+      "blog.html",
+      "blog-detail.html",
+      "contact.html"
+    ],
+    "titles": [
+      "夜弦 BLUE NOTE NO.7｜今晚爵士現場演出",
+      "爵士聲音哲學與空間規則｜夜弦 BLUE NOTE NO.7",
+      "本週爵士演出表｜今晚組合・駐點樂手・訂位時段｜夜弦"
+    ]
+  },
+  {
+    "folder": "template-008-premium-car",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "軌跡 APEX MOTOR｜精品車款與試駕目錄",
+      "品牌與選車顧問｜軌跡 APEX MOTOR",
+      "精品車款目錄｜軌跡 APEX MOTOR"
+    ]
+  },
+  {
+    "folder": "template-009-night-spa",
+    "distinct_style_sets": 2,
+    "mismatched": [
+      "about.html",
+      "services.html",
+      "service-detail.html",
+      "portfolio.html",
+      "faq.html",
+      "booking.html",
+      "process.html",
+      "blog-detail.html"
+    ],
+    "titles": [
+      "息所 STILL SPA｜台北夜間 SPA 與放鬆療癒儀式",
+      "品牌理念與夜間療癒觀點｜息所 STILL SPA",
+      "夜間療程索引｜入夜水療、植萃舒緩、深度休息｜息所 STILL SPA"
+    ]
+  },
+  {
+    "folder": "template-010-architecture-dark",
+    "distinct_style_sets": 2,
+    "mismatched": [
+      "about.html",
+      "services.html",
+      "service-detail.html",
+      "portfolio.html",
+      "reviews.html",
+      "faq.html",
+      "booking.html",
+      "process.html",
+      "blog.html",
+      "blog-detail.html",
+      "contact.html"
+    ],
+    "titles": [
+      "構境 ARCHIVE 010｜建築案例索引・結構・材質・工程階段",
+      "工作室與建築方法｜構境 ARCHIVE 010",
+      "建築與空間專業服務｜構境 ARCHIVE 010"
+    ]
+  },
+  {
+    "folder": "template-011-music-festival",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "光譜 PULSEWAVE FEST｜三天兩舞台音樂祭",
+      "活動理念與參與原則｜光譜 PULSEWAVE FEST",
+      "三日雙舞台節目表｜光譜 PULSEWAVE FEST"
+    ]
+  },
+  {
+    "folder": "template-012-art-gallery",
+    "distinct_style_sets": 2,
+    "mismatched": [
+      "about.html",
+      "services.html",
+      "service-detail.html",
+      "portfolio.html",
+      "reviews.html",
+      "faq.html",
+      "booking.html",
+      "process.html",
+      "blog.html",
+      "blog-detail.html",
+      "contact.html"
+    ],
+    "titles": [
+      "側廳 GALLERY SIDE｜當代展覽與藝術家",
+      "藝廊簡介與策展方法｜灰牆 GALLERY METER",
+      "展覽索引｜灰牆 GALLERY METER"
+    ]
+  },
+  {
+    "folder": "template-013-beauty-studio",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "柔域 RE:SKIN｜先了解膚況，再選擇照顧方式",
+      "品牌理念｜柔域 RE:SKIN",
+      "肌膚照顧方式｜柔域 RE:SKIN"
+    ]
+  },
+  {
+    "folder": "template-014-family-clinic",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "晴序家庭診所｜家庭醫療、醫師資訊與就診時間",
+      "診所理念、醫師與資格｜晴序家庭診所",
+      "家庭醫學與照護服務｜晴序家庭診所"
+    ]
+  },
+  {
+    "folder": "template-015-brunch-cafe",
+    "distinct_style_sets": 1,
+    "mismatched": [
+      "portfolio.html"
+    ],
+    "titles": [
+      "星期慢早午餐咖啡館｜台北週末餐桌、季節菜單與街區散步",
+      "品牌故事｜從街角第一鍋咖啡開始的星期慢早午餐咖啡館",
+      "本期早午餐菜單與供應時間｜星期慢 BRUNCH WEEKLY"
+    ]
+  },
+  {
+    "folder": "template-016-flower-wedding",
+    "distinct_style_sets": 3,
+    "mismatched": [
+      "about.html",
+      "services.html",
+      "service-detail.html",
+      "portfolio.html",
+      "reviews.html",
+      "faq.html",
+      "booking.html",
+      "process.html",
+      "blog.html"
+    ],
+    "titles": [
+      "花曜日 Fleur Day｜用花材記住婚禮的情緒",
+      "花藝工作室與創作方法｜棲花 FLEUR ÉLAN",
+      "婚禮花藝服務索引｜證婚儀式、捧花與晚宴花藝｜棲花 FLEUR ÉLAN"
+    ]
+  },
+  {
+    "folder": "template-017-organic-grocery",
+    "distinct_style_sets": 3,
+    "mismatched": [
+      "about.html",
+      "services.html",
+      "service-detail.html",
+      "portfolio.html",
+      "reviews.html",
+      "faq.html",
+      "booking.html",
+      "process.html",
+      "blog.html",
+      "blog-detail.html",
+      "contact.html"
+    ],
+    "titles": [
+      "初穗市場 HARVEST｜每日到貨與產地選物",
+      "農場理念與產地履歷｜田野序 ORGANIC FIELD",
+      "當季品項目錄｜田野序 ORGANIC FIELD"
+    ]
+  },
+  {
+    "folder": "template-018-language-school",
+    "distinct_style_sets": 2,
+    "mismatched": [
+      "services.html"
+    ],
+    "titles": [
+      "日常語言所 EVERYDAY｜從級別與方案開始學習",
+      "教室理念、師資與教學方法｜日常語言所 EVERYDAY",
+      "成人英文課程方案比較｜級別、價格與上課頻率｜日常語言所"
+    ]
+  },
+  {
+    "folder": "template-019-home-decor",
+    "distinct_style_sets": 2,
+    "mismatched": [
+      "services.html",
+      "service-detail.html",
+      "portfolio.html",
+      "reviews.html",
+      "faq.html",
+      "booking.html",
+      "process.html",
+      "blog.html",
+      "blog-detail.html",
+      "contact.html"
+    ],
+    "titles": [
+      "棲所 JOURNAL｜Issue 04：讓一個角落每天都有用",
+      "關於棲所｜編輯觀點與選題方法｜棲所 JOURNAL",
+      "居住提案索引｜棲所 JOURNAL"
+    ]
+  },
+  {
+    "folder": "template-020-pet-clinic",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "晴綠動物醫院｜犬貓門診與飼主照護",
+      "院所理念與獸醫照護｜晴綠動物醫院",
+      "犬貓照護服務｜晴綠動物醫院"
+    ]
+  },
+  {
+    "folder": "template-021-local-farm",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "土丘農事 TERRA｜一片土地的季節旅程",
+      "土地緣起｜青畝記事在一塊田上的選擇",
+      "當季田事｜青畝記事的農事節奏與體驗"
+    ]
+  },
+  {
+    "folder": "template-022-bookstore",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "沿岸書店 MARGIN｜書架、選書筆記與街區活動",
+      "關於沿岸書店｜沿岸 MARGIN",
+      "主題書架｜沿岸書店 MARGIN"
+    ]
+  },
+  {
+    "folder": "template-023-coworking-space",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "共享辦公與共同工作空間｜共白工坊 COMMON WHITE",
+      "關於我們｜光線尺度與營運準則｜共白工坊 COMMON WHITE",
+      "空間與方案總覽｜共白工坊 COMMON WHITE"
+    ]
+  },
+  {
+    "folder": "template-024-community-festival",
+    "distinct_style_sets": 1,
+    "mismatched": [],
+    "titles": [
+      "鄰里日記・街區樂遊節｜找到你的街區周末",
+      "活動理念｜把日常變成街區共同體｜鄰里日記",
+      "街區節目表｜依需求找活動｜鄰里日記"
+    ]
+  }
+]

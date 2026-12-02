@@ -1,0 +1,47 @@
+{
+  "id": "template-002",
+  "name": "暗域 Obscura",
+  "industryCategory": "科技商務",
+  "industry": [
+    "資安顧問",
+    "威脅監控",
+    "SOC 即時營運服務",
+    "紅隊與弱點評估",
+    "企業資安服務"
+  ],
+  "colors": [
+    "深色底",
+    "深藍黑",
+    "電光青",
+    "風險琥珀"
+  ],
+  "backgroundMode": "dark",
+  "features": [
+    "威脅情資儀表",
+    "風險訊號時間軸",
+    "解決方案目錄",
+    "服務詳情與涵蓋範圍",
+    "匿名化事件案例",
+    "信任證據與評價",
+    "FAQ Accordion",
+    "預約資安健檢",
+    "事件應變流程",
+    "資安研究文章",
+    "表單假送出",
+    "Organization Schema",
+    "強 SEO",
+    "高對比繁中選單"
+  ],
+  "layout": [
+    "Dashboard / Data 信任型",
+    "威脅情資控制台",
+    "風險證據導向",
+    "B2B 信任型網站"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}

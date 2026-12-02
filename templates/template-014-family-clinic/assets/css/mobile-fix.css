@@ -1,0 +1,14 @@
+@media(max-width:780px){
+ html,body{max-width:100%;overflow-x:hidden!important}
+ .shell,.section-shell,.container,.wrap,main,section,article,aside,div,form{min-width:0;max-width:100%}
+ img,svg,video,iframe{max-width:100%!important;height:auto}
+ .nav-wrap{max-width:100%;overflow:visible}
+ .site-nav{width:100%!important;max-width:100%!important;box-sizing:border-box;background:#fff!important;opacity:1!important}
+ .site-nav.open{position:fixed!important;inset:76px 0 0!important;display:flex!important;flex-direction:column!important;overflow-y:auto;background:#fff!important;z-index:90!important;box-shadow:none!important}
+ .site-nav.open a{color:#173d51!important;background:#fff!important;border-bottom:1px solid #d5e2e8!important}
+ .hero,.split,.split-heading,.doctor-layout,.hours-layout,.visit-heading,.about-layout,.team-layout,.service-layout,.detail-layout,.process-layout,.article-layout,.contact-layout{grid-template-columns:1fr!important;min-width:0!important}
+ .table-wrap,.hours-table,.table,.compare-table{display:block;width:100%!important;max-width:100%!important;overflow-x:auto!important;white-space:normal!important}
+ .page-grid,.grid,.cards,.service-grid,.review-grid,.story-grid,.people{grid-template-columns:1fr!important}
+ .menu-toggle{position:relative;z-index:95;background:#fff!important;color:#173d51!important}
+ body.menu-open{overflow:hidden!important}
+}

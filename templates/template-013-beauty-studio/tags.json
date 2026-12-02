@@ -1,0 +1,44 @@
+{
+  "id": "template-013",
+  "name": "柔域 RE:SKIN",
+  "industryCategory": "美妝美業",
+  "industry": [
+    "美容工作室",
+    "肌膚管理",
+    "護膚療程",
+    "預約制保養"
+  ],
+  "colors": [
+    "淺色底",
+    "奶茶色",
+    "暖霧白",
+    "燕麥棕",
+    "薄荷灰"
+  ],
+  "backgroundMode": "light",
+  "features": [
+    "Split Layout",
+    "膚況評估",
+    "療程選擇指南",
+    "預約前準備",
+    "繁中選單",
+    "個別頁面節奏",
+    "顧客照護流程",
+    "前端膚況問卷",
+    "療程說明與限制",
+    "護膚文章",
+    "LocalBusiness Schema",
+    "12 頁固定"
+  ],
+  "layout": [
+    "Split Layout 左右分割版",
+    "膚況諮詢分欄",
+    "淺色美業空間"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "complete"
+}

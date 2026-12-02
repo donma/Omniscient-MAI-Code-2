@@ -1,0 +1,20 @@
+# Windows / OS
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Python and local audit tooling
+*.py
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Construction source specification
+全職設計視角_24_套輕量化ai施工文件.md
+
+# Local / generated diagnostics
+*.log

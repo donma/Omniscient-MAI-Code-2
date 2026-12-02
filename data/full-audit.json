@@ -1,0 +1,122 @@
+[
+  {
+    "folder": "template-001-luxury-bar",
+    "exit": 0,
+    "output": "TEMPLATE=template-001-luxury-bar pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-002-cyber-security",
+    "exit": 0,
+    "output": "TEMPLATE=template-002-cyber-security pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-003-fashion-boutique",
+    "exit": 0,
+    "output": "TEMPLATE=template-003-fashion-boutique pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-004-fitness-coach",
+    "exit": 0,
+    "output": "TEMPLATE=template-004-fitness-coach pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-005-film-studio",
+    "exit": 0,
+    "output": "TEMPLATE=template-005-film-studio pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-006-ai-saas",
+    "exit": 0,
+    "output": "TEMPLATE=template-006-ai-saas pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-007-jazz-club",
+    "exit": 0,
+    "output": "TEMPLATE=template-007-jazz-club pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-008-premium-car",
+    "exit": 0,
+    "output": "TEMPLATE=template-008-premium-car pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-009-night-spa",
+    "exit": 0,
+    "output": "TEMPLATE=template-009-night-spa pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-010-architecture-dark",
+    "exit": 0,
+    "output": "TEMPLATE=template-010-architecture-dark pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-011-music-festival",
+    "exit": 0,
+    "output": "TEMPLATE=template-011-music-festival pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-012-art-gallery",
+    "exit": 0,
+    "output": "TEMPLATE=template-012-art-gallery pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-013-beauty-studio",
+    "exit": 0,
+    "output": "TEMPLATE=template-013-beauty-studio pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-014-family-clinic",
+    "exit": 1,
+    "output": "TEMPLATE=template-014-family-clinic pages=12/12 failures=8\nFAIL about.html@390: overflow=810\nFAIL services.html@390: overflow=810\nFAIL service-detail.html@390: overflow=810\nFAIL portfolio.html@390: overflow=510\nFAIL reviews.html@390: overflow=810\nFAIL process.html@390: overflow=810\nFAIL blog.html@390: overflow=810\nFAIL blog-detail.html@390: overflow=810"
+  },
+  {
+    "folder": "template-015-brunch-cafe",
+    "exit": 0,
+    "output": "TEMPLATE=template-015-brunch-cafe pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-016-flower-wedding",
+    "exit": 0,
+    "output": "TEMPLATE=template-016-flower-wedding pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-017-organic-grocery",
+    "exit": 1,
+    "output": "TEMPLATE=template-017-organic-grocery pages=12/12 failures=2\nFAIL faq.html@1440: JS=[\"Cannot set properties of null (setting 'id')\"]\nFAIL faq.html@390: JS=[\"Cannot set properties of null (setting 'id')\"]"
+  },
+  {
+    "folder": "template-018-language-school",
+    "exit": 0,
+    "output": "TEMPLATE=template-018-language-school pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-019-home-decor",
+    "exit": 0,
+    "output": "TEMPLATE=template-019-home-decor pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-020-pet-clinic",
+    "exit": 0,
+    "output": "TEMPLATE=template-020-pet-clinic pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-021-local-farm",
+    "exit": 0,
+    "output": "TEMPLATE=template-021-local-farm pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-022-bookstore",
+    "exit": 0,
+    "output": "TEMPLATE=template-022-bookstore pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-023-coworking-space",
+    "exit": 0,
+    "output": "TEMPLATE=template-023-coworking-space pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-024-community-festival",
+    "exit": 0,
+    "output": "TEMPLATE=template-024-community-festival pages=12/12 failures=0"
+  }
+]

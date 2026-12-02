@@ -1,0 +1,45 @@
+{
+  "id": "template-003",
+  "name": "無象 ATELIER NOIR",
+  "industryCategory": "零售時尚",
+  "industry": [
+    "設計師服飾",
+    "服飾精品店",
+    "獨立選物店",
+    "季節系列",
+    "形象造型"
+  ],
+  "colors": [
+    "淺色底",
+    "純白",
+    "炭黑",
+    "中性灰",
+    "銀灰"
+  ],
+  "backgroundMode": "light",
+  "features": [
+    "Lookbook Gallery 首頁",
+    "全幅時裝編輯照",
+    "季節系列索引",
+    "單品細節鏡頭",
+    "造型日誌",
+    "穿搭檔案",
+    "繁中選單",
+    "12 頁固定",
+    "每頁獨立敘事",
+    "黑白灰精品攝影",
+    "Article Schema",
+    "前端假送出"
+  ],
+  "layout": [
+    "Lookbook Gallery 型",
+    "季節系列畫廊",
+    "時裝編輯敘事"
+  ],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": false,
+  "imageRich": true,
+  "status": "complete"
+}
