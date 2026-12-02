@@ -125,6 +125,9 @@ T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T02
 - 全 24 套均以各 12 頁 `<main>` 內容 hash 驗證：`12/12 unique`，`UNIQUENESS_FAILED_TEMPLATES=0`
 - T003、T015、T017 等已知 lazy-load 問題已改為可預期載入並重驗
 - T024 完成首屏與內文攝影重構：CSS 假圖、文字 icon 與尾端通用貼圖已移除；12/12 Edge 驗證與 24 次 1440/390 圖片檢查均為 0 failure
+- 全案目視 review 已完成 24 張 12-page contact sheets；T010、T012、T013、T014、T016、T017、T018、T019、T022、T023、T024 的照片與頁型已依內容重新配置
+- appended photo audit：`APPENDED_PHOTO_BLOCKS 0`
+- 最終 6 批 Edge audit 聚合：`FINAL_AUDIT_TEMPLATES 24 PAGES 288 FAILED 0`
 - T013 portfolio、T021 services 的 390px lazy-load failure 已改為 eager 並重驗 `FAILED 0`
 
 ## 18. 資產路徑驗收

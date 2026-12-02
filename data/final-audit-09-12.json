@@ -1,0 +1,22 @@
+[
+  {
+    "folder": "template-009-night-spa",
+    "exit": 0,
+    "output": "TEMPLATE=template-009-night-spa pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-010-architecture-dark",
+    "exit": 0,
+    "output": "TEMPLATE=template-010-architecture-dark pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-011-music-festival",
+    "exit": 0,
+    "output": "TEMPLATE=template-011-music-festival pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-012-art-gallery",
+    "exit": 0,
+    "output": "TEMPLATE=template-012-art-gallery pages=12/12 failures=0"
+  }
+]

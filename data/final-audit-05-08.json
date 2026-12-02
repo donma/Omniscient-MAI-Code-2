@@ -1,0 +1,22 @@
+[
+  {
+    "folder": "template-005-film-studio",
+    "exit": 0,
+    "output": "TEMPLATE=template-005-film-studio pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-006-ai-saas",
+    "exit": 0,
+    "output": "TEMPLATE=template-006-ai-saas pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-007-jazz-club",
+    "exit": 0,
+    "output": "TEMPLATE=template-007-jazz-club pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-008-premium-car",
+    "exit": 0,
+    "output": "TEMPLATE=template-008-premium-car pages=12/12 failures=0"
+  }
+]

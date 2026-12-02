@@ -1167,10 +1167,10 @@
       },
       {
         "page": "booking.html",
-        "images": 1,
+        "images": 0,
         "external": [],
         "svg": [],
-        "main_chars": 587
+        "main_chars": 562
       },
       {
         "page": "contact.html",
@@ -1181,10 +1181,10 @@
       },
       {
         "page": "faq.html",
-        "images": 1,
+        "images": 0,
         "external": [],
         "svg": [],
-        "main_chars": 854
+        "main_chars": 829
       },
       {
         "page": "index.html",
@@ -1229,10 +1229,13 @@
         "main_chars": 578
       }
     ],
-    "total_images": 27,
+    "total_images": 25,
     "external_count": 0,
     "svg_count": 0,
-    "zero_image_pages": []
+    "zero_image_pages": [
+      "booking.html",
+      "faq.html"
+    ]
   },
   {
     "folder": "template-014-family-clinic",
@@ -1611,90 +1614,90 @@
     "pages": [
       {
         "page": "about.html",
-        "images": 3,
+        "images": 4,
         "external": [],
         "svg": [],
-        "main_chars": 1227
+        "main_chars": 1246
       },
       {
         "page": "blog-detail.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 1466
+        "main_chars": 1458
       },
       {
         "page": "blog.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 1354
+        "main_chars": 1344
       },
       {
         "page": "booking.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 161
+        "main_chars": 153
       },
       {
         "page": "contact.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 846
+        "main_chars": 836
       },
       {
         "page": "faq.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 199
+        "main_chars": 191
       },
       {
         "page": "index.html",
-        "images": 3,
+        "images": 4,
         "external": [],
         "svg": [],
-        "main_chars": 622
+        "main_chars": 643
       },
       {
         "page": "portfolio.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 1732
+        "main_chars": 1723
       },
       {
         "page": "process.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 211
+        "main_chars": 201
       },
       {
         "page": "reviews.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 1399
+        "main_chars": 1391
       },
       {
         "page": "service-detail.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 2304
+        "main_chars": 2296
       },
       {
         "page": "services.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 1392
+        "main_chars": 1383
       }
     ],
-    "total_images": 16,
+    "total_images": 18,
     "external_count": 0,
     "svg_count": 0,
     "zero_image_pages": []
@@ -1714,7 +1717,7 @@
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 506
+        "main_chars": 504
       },
       {
         "page": "blog.html",
@@ -1728,42 +1731,42 @@
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 380
+        "main_chars": 377
       },
       {
         "page": "contact.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 331
+        "main_chars": 328
       },
       {
         "page": "faq.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 408
+        "main_chars": 406
       },
       {
         "page": "index.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 994
+        "main_chars": 990
       },
       {
         "page": "portfolio.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 301
+        "main_chars": 297
       },
       {
         "page": "process.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 294
+        "main_chars": 290
       },
       {
         "page": "reviews.html",
@@ -1777,14 +1780,14 @@
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 405
+        "main_chars": 402
       },
       {
         "page": "services.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 267
+        "main_chars": 265
       }
     ],
     "total_images": 12,
@@ -1986,84 +1989,84 @@
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 329
+        "main_chars": 327
       },
       {
         "page": "blog-detail.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 1641
+        "main_chars": 1639
       },
       {
         "page": "blog.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 899
+        "main_chars": 897
       },
       {
         "page": "booking.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 686
+        "main_chars": 684
       },
       {
         "page": "contact.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 902
+        "main_chars": 900
       },
       {
         "page": "faq.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 1206
+        "main_chars": 1204
       },
       {
         "page": "index.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 526
+        "main_chars": 492
       },
       {
         "page": "portfolio.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 252
+        "main_chars": 248
       },
       {
         "page": "process.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 678
+        "main_chars": 674
       },
       {
         "page": "reviews.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 1034
+        "main_chars": 1032
       },
       {
         "page": "service-detail.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 359
+        "main_chars": 357
       },
       {
         "page": "services.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 344
+        "main_chars": 342
       }
     ],
     "total_images": 12,
@@ -2079,84 +2082,84 @@
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 477
+        "main_chars": 476
       },
       {
         "page": "blog-detail.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 537
+        "main_chars": 539
       },
       {
         "page": "blog.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 394
+        "main_chars": 393
       },
       {
         "page": "booking.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 380
+        "main_chars": 379
       },
       {
         "page": "contact.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 430
+        "main_chars": 429
       },
       {
         "page": "faq.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 514
+        "main_chars": 516
       },
       {
         "page": "index.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 679
+        "main_chars": 678
       },
       {
         "page": "portfolio.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 373
+        "main_chars": 372
       },
       {
         "page": "process.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 383
+        "main_chars": 382
       },
       {
         "page": "reviews.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 418
+        "main_chars": 417
       },
       {
         "page": "service-detail.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 400
+        "main_chars": 399
       },
       {
         "page": "services.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 486
+        "main_chars": 488
       }
     ],
     "total_images": 12,
@@ -2172,89 +2175,92 @@
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 538
+        "main_chars": 535
       },
       {
         "page": "blog-detail.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 629
+        "main_chars": 615
       },
       {
         "page": "blog.html",
-        "images": 1,
+        "images": 5,
         "external": [],
         "svg": [],
-        "main_chars": 383
+        "main_chars": 372
       },
       {
         "page": "booking.html",
-        "images": 1,
+        "images": 0,
         "external": [],
         "svg": [],
-        "main_chars": 419
+        "main_chars": 403
       },
       {
         "page": "contact.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 556
+        "main_chars": 548
       },
       {
         "page": "faq.html",
-        "images": 1,
+        "images": 0,
         "external": [],
         "svg": [],
-        "main_chars": 617
+        "main_chars": 600
       },
       {
         "page": "index.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 724
+        "main_chars": 678
       },
       {
         "page": "portfolio.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 475
+        "main_chars": 459
       },
       {
         "page": "process.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 425
+        "main_chars": 418
       },
       {
         "page": "reviews.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 393
+        "main_chars": 390
       },
       {
         "page": "service-detail.html",
-        "images": 1,
+        "images": 2,
         "external": [],
         "svg": [],
-        "main_chars": 429
+        "main_chars": 408
       },
       {
         "page": "services.html",
         "images": 1,
         "external": [],
         "svg": [],
-        "main_chars": 447
+        "main_chars": 442
       }
     ],
-    "total_images": 12,
+    "total_images": 15,
     "external_count": 0,
     "svg_count": 0,
-    "zero_image_pages": []
+    "zero_image_pages": [
+      "booking.html",
+      "faq.html"
+    ]
   }
 ]

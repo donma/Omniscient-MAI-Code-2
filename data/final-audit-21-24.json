@@ -1,0 +1,22 @@
+[
+  {
+    "folder": "template-021-local-farm",
+    "exit": 0,
+    "output": "TEMPLATE=template-021-local-farm pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-022-bookstore",
+    "exit": 0,
+    "output": "TEMPLATE=template-022-bookstore pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-023-coworking-space",
+    "exit": 0,
+    "output": "TEMPLATE=template-023-coworking-space pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-024-community-festival",
+    "exit": 0,
+    "output": "TEMPLATE=template-024-community-festival pages=12/12 failures=0"
+  }
+]

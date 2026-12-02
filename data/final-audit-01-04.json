@@ -1,0 +1,22 @@
+[
+  {
+    "folder": "template-001-luxury-bar",
+    "exit": 0,
+    "output": "TEMPLATE=template-001-luxury-bar pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-002-cyber-security",
+    "exit": 0,
+    "output": "TEMPLATE=template-002-cyber-security pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-003-fashion-boutique",
+    "exit": 0,
+    "output": "TEMPLATE=template-003-fashion-boutique pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-004-fitness-coach",
+    "exit": 0,
+    "output": "TEMPLATE=template-004-fitness-coach pages=12/12 failures=0"
+  }
+]

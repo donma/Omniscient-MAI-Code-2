@@ -1,0 +1,22 @@
+[
+  {
+    "folder": "template-017-organic-grocery",
+    "exit": 0,
+    "output": "TEMPLATE=template-017-organic-grocery pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-018-language-school",
+    "exit": 0,
+    "output": "TEMPLATE=template-018-language-school pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-019-home-decor",
+    "exit": 0,
+    "output": "TEMPLATE=template-019-home-decor pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-020-pet-clinic",
+    "exit": 0,
+    "output": "TEMPLATE=template-020-pet-clinic pages=12/12 failures=0"
+  }
+]
