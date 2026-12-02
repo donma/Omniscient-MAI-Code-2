@@ -1,4 +1,3 @@
-// 由 data/templates.json 同步，供 file:// 直接開啟使用。
 const TEMPLATES_DATA = [
   {
     "id": "template-001",
@@ -843,5 +842,4 @@ const TEMPLATES_DATA = [
       "地方參與"
     ]
   }
-]
-;
+];

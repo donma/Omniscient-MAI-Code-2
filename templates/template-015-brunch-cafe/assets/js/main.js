@@ -1,8 +1,8 @@
 (() => {
   'use strict';
 
-  const menuButton = document.querySelector('.menu-button');
-  const navigation = document.querySelector('.site-nav');
+  const menuButton = document.querySelector('.menu-button') || document.querySelector('[data-menu]');
+  const navigation = document.querySelector('.site-nav') || document.querySelector('[data-nav]');
   const setMenu = (open) => {
     if (!menuButton || !navigation) return;
     menuButton.setAttribute('aria-expanded', String(open));

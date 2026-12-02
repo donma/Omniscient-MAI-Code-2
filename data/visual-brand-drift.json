@@ -1,0 +1,691 @@
+[
+  {
+    "folder": "template-001-luxury-bar",
+    "home_title": "夜幕 NIGHTFALL",
+    "style_sets": 1,
+    "mismatches": [
+      [
+        "services.html",
+        "title brand drift",
+        "夜幕 NIGHTFALL",
+        "今晚菜單｜經典調酒、季節特調與深夜小食｜夜幕"
+      ],
+      [
+        "service-detail.html",
+        "title brand drift",
+        "夜幕 NIGHTFALL",
+        "第七個小時｜東方美人與煙燻威士忌特調｜夜幕"
+      ],
+      [
+        "portfolio.html",
+        "title brand drift",
+        "夜幕 NIGHTFALL",
+        "空間紀錄｜夜幕調酒、現場音樂與晚間活動｜夜幕"
+      ],
+      [
+        "blog.html",
+        "title brand drift",
+        "夜幕 NIGHTFALL",
+        "酒單記事｜調酒、產地與深夜選曲的閱讀｜夜幕"
+      ],
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "夜幕 NIGHTFALL",
+        "茶香與威士忌，為什麼是第七小時？｜夜幕酒單記事"
+      ],
+      [
+        "contact.html",
+        "title brand drift",
+        "夜幕 NIGHTFALL",
+        "聯絡與交通｜找到今晚的夜幕"
+      ]
+    ]
+  },
+  {
+    "folder": "template-002-cyber-security",
+    "home_title": "暗域 OBSCURA",
+    "style_sets": 1,
+    "mismatches": [
+      [
+        "about.html",
+        "title brand drift",
+        "暗域 OBSCURA",
+        "關於暗域｜顧問方法論、資安治理團隊與服務責任｜OBSCURA"
+      ],
+      [
+        "services.html",
+        "title brand drift",
+        "暗域 OBSCURA",
+        "企業資安解決方案索引｜SOC／MDR、雲端評估、事件應變｜OBSCURA"
+      ],
+      [
+        "faq.html",
+        "title brand drift",
+        "暗域 OBSCURA",
+        "企業資安服務常見問題｜範圍、權限、事件處理與 SLA｜OBSCURA"
+      ],
+      [
+        "process.html",
+        "title brand drift",
+        "暗域 OBSCURA",
+        "企業資安服務導入流程｜六階段責任、證據與停止條件｜OBSCURA"
+      ],
+      [
+        "blog.html",
+        "title brand drift",
+        "暗域 OBSCURA",
+        "資安研究資料庫｜威脅判讀、雲端控制與治理筆記｜OBSCURA"
+      ],
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "暗域 OBSCURA",
+        "異常登入不是結論：重建身分使用路徑｜OBSCURA 研究"
+      ],
+      [
+        "contact.html",
+        "title brand drift",
+        "暗域 OBSCURA",
+        "聯絡資安顧問｜資料最小化初步諮詢｜OBSCURA"
+      ]
+    ]
+  },
+  {
+    "folder": "template-003-fashion-boutique",
+    "home_title": "無象 ATELIER NOIR",
+    "style_sets": 2,
+    "mismatches": [
+      [
+        "faq.html",
+        "title brand drift",
+        "無象 ATELIER NOIR",
+        "穿著與訂製常見問題｜ATELIER NOIR"
+      ],
+      [
+        "booking.html",
+        "title brand drift",
+        "無象 ATELIER NOIR",
+        "預約試穿與造型諮詢｜ATELIER NOIR"
+      ],
+      [
+        "blog.html",
+        "title brand drift",
+        "無象 ATELIER NOIR",
+        "Lookbook 型錄日誌｜材質、剪裁與季節穿搭筆記｜無象"
+      ],
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "無象 ATELIER NOIR",
+        "同一件外套，如何因步伐、肩線與材質改變｜ATELIER NOIR"
+      ]
+    ]
+  },
+  {
+    "folder": "template-004-fitness-coach",
+    "home_title": "動勢 FORCEFORM",
+    "style_sets": 2,
+    "mismatches": []
+  },
+  {
+    "folder": "template-005-film-studio",
+    "home_title": "黑幕 FRAME NOIR",
+    "style_sets": 2,
+    "mismatches": [
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "黑幕 FRAME NOIR",
+        "如何讓 60 秒影像保留完整節奏｜FRAME NOIR"
+      ]
+    ]
+  },
+  {
+    "folder": "template-006-ai-saas",
+    "home_title": "脈光 Synapse",
+    "style_sets": 1,
+    "mismatches": [
+      [
+        "about.html",
+        "title brand drift",
+        "脈光 Synapse",
+        "關於脈光｜讓 AI 回到可確認的工作流程"
+      ],
+      [
+        "process.html",
+        "title brand drift",
+        "脈光 Synapse",
+        "導入流程｜從一條 AI 工作流到團隊使用"
+      ],
+      [
+        "blog.html",
+        "title brand drift",
+        "脈光 Synapse",
+        "資源中心｜AI 工作流與可確認產品設計"
+      ]
+    ]
+  },
+  {
+    "folder": "template-007-jazz-club",
+    "home_title": "夜弦 BLUE NOTE NO.7",
+    "style_sets": 2,
+    "mismatches": [
+      [
+        "services.html",
+        "title brand drift",
+        "夜弦 BLUE NOTE NO.7",
+        "本週爵士演出表｜今晚組合・駐點樂手・訂位時段｜夜弦"
+      ],
+      [
+        "service-detail.html",
+        "title brand drift",
+        "夜弦 BLUE NOTE NO.7",
+        "林暮聲三重奏・單一駐點之夜｜演出時間、Set List 與訂位｜夜弦"
+      ],
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "夜弦 BLUE NOTE NO.7",
+        "鋼琴手林暉宇：先聽見別人｜夜弦專訪"
+      ]
+    ]
+  },
+  {
+    "folder": "template-008-premium-car",
+    "home_title": "軌跡 APEX MOTOR",
+    "style_sets": 1,
+    "mismatches": []
+  },
+  {
+    "folder": "template-009-night-spa",
+    "home_title": "息所 STILL SPA",
+    "style_sets": 2,
+    "mismatches": []
+  },
+  {
+    "folder": "template-010-architecture-dark",
+    "home_title": "構境 ARCHIVE 010",
+    "style_sets": 2,
+    "mismatches": []
+  },
+  {
+    "folder": "template-011-music-festival",
+    "home_title": "光譜 PULSEWAVE FEST",
+    "style_sets": 1,
+    "mismatches": [
+      [
+        "service-detail.html",
+        "title brand drift",
+        "光譜 PULSEWAVE FEST",
+        "NEON CURRENT 演出詳情｜PULSEWAVE FEST"
+      ],
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "光譜 PULSEWAVE FEST",
+        "三天音樂祭不要排滿每分鐘｜PULSEWAVE 指南"
+      ]
+    ]
+  },
+  {
+    "folder": "template-012-art-gallery",
+    "home_title": "側廳 GALLERY SIDE",
+    "style_sets": 2,
+    "mismatches": [
+      [
+        "about.html",
+        "title brand drift",
+        "側廳 GALLERY SIDE",
+        "藝廊簡介與策展方法｜灰牆 GALLERY METER"
+      ],
+      [
+        "services.html",
+        "title brand drift",
+        "側廳 GALLERY SIDE",
+        "展覽索引｜灰牆 GALLERY METER"
+      ],
+      [
+        "service-detail.html",
+        "title brand drift",
+        "側廳 GALLERY SIDE",
+        "沿著牆面呼吸｜灰牆 GALLERY METER 當期展"
+      ],
+      [
+        "portfolio.html",
+        "title brand drift",
+        "側廳 GALLERY SIDE",
+        "藝術家索引｜灰牆 GALLERY METER"
+      ],
+      [
+        "reviews.html",
+        "title brand drift",
+        "側廳 GALLERY SIDE",
+        "藝術家檔案：林雨舟｜灰牆 GALLERY METER"
+      ],
+      [
+        "faq.html",
+        "title brand drift",
+        "側廳 GALLERY SIDE",
+        "參觀資訊與常見問題｜灰牆 GALLERY METER"
+      ],
+      [
+        "booking.html",
+        "title brand drift",
+        "側廳 GALLERY SIDE",
+        "活動與導覽報名需求｜灰牆 GALLERY METER"
+      ],
+      [
+        "process.html",
+        "title brand drift",
+        "側廳 GALLERY SIDE",
+        "展間與空間動線｜灰牆 GALLERY METER"
+      ],
+      [
+        "blog.html",
+        "title brand drift",
+        "側廳 GALLERY SIDE",
+        "藝廊筆記與策展文章｜灰牆 GALLERY METER"
+      ],
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "側廳 GALLERY SIDE",
+        "當牆面成為作品的一部分｜灰牆 GALLERY METER"
+      ],
+      [
+        "contact.html",
+        "title brand drift",
+        "側廳 GALLERY SIDE",
+        "聯絡與合作分流｜灰牆 GALLERY METER"
+      ]
+    ]
+  },
+  {
+    "folder": "template-013-beauty-studio",
+    "home_title": "柔域 RE:SKIN",
+    "style_sets": 1,
+    "mismatches": [
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "柔域 RE:SKIN",
+        "膚況不穩時，第一步不是再加一瓶｜柔域肌膚筆記"
+      ]
+    ]
+  },
+  {
+    "folder": "template-014-family-clinic",
+    "home_title": "晴序家庭診所",
+    "style_sets": 1,
+    "mismatches": []
+  },
+  {
+    "folder": "template-015-brunch-cafe",
+    "home_title": "星期慢早午餐咖啡館",
+    "style_sets": 1,
+    "mismatches": []
+  },
+  {
+    "folder": "template-016-flower-wedding",
+    "home_title": "花曜日 Fleur Day",
+    "style_sets": 3,
+    "mismatches": [
+      [
+        "about.html",
+        "title brand drift",
+        "花曜日 Fleur Day",
+        "花藝工作室與創作方法｜棲花 FLEUR ÉLAN"
+      ],
+      [
+        "services.html",
+        "title brand drift",
+        "花曜日 Fleur Day",
+        "婚禮花藝服務索引｜證婚儀式、捧花與晚宴花藝｜棲花 FLEUR ÉLAN"
+      ],
+      [
+        "service-detail.html",
+        "title brand drift",
+        "花曜日 Fleur Day",
+        "證婚與晚宴花藝方案｜棲花 FLEUR ÉLAN"
+      ],
+      [
+        "portfolio.html",
+        "title brand drift",
+        "花曜日 Fleur Day",
+        "全部婚禮花藝作品誌｜棲花 FLEUR ÉLAN"
+      ],
+      [
+        "reviews.html",
+        "title brand drift",
+        "花曜日 Fleur Day",
+        "合作紀錄與新人偏好｜棲花 FLEUR ÉLAN"
+      ],
+      [
+        "faq.html",
+        "title brand drift",
+        "花曜日 Fleur Day",
+        "婚禮花藝常見問題｜季節、預算、場地、天候與更換｜花曜日"
+      ],
+      [
+        "booking.html",
+        "title brand drift",
+        "花曜日 Fleur Day",
+        "預約婚禮花藝諮詢｜棲花 FLEUR ÉLAN"
+      ],
+      [
+        "process.html",
+        "title brand drift",
+        "花曜日 Fleur Day",
+        "共同工作流程｜棲花 FLEUR ÉLAN"
+      ],
+      [
+        "blog.html",
+        "title brand drift",
+        "花曜日 Fleur Day",
+        "花藝筆記與季節素材｜棲花 FLEUR ÉLAN"
+      ],
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "花曜日 Fleur Day",
+        "不是每朵喜歡的花，都適合那一天｜花曜日筆記"
+      ],
+      [
+        "contact.html",
+        "title brand drift",
+        "花曜日 Fleur Day",
+        "聯絡與婚禮花藝諮詢｜花曜日"
+      ]
+    ]
+  },
+  {
+    "folder": "template-017-organic-grocery",
+    "home_title": "初穗市場 HARVEST",
+    "style_sets": 3,
+    "mismatches": [
+      [
+        "about.html",
+        "title brand drift",
+        "初穗市場 HARVEST",
+        "農場理念與產地履歷｜田野序 ORGANIC FIELD"
+      ],
+      [
+        "services.html",
+        "title brand drift",
+        "初穗市場 HARVEST",
+        "當季品項目錄｜田野序 ORGANIC FIELD"
+      ],
+      [
+        "service-detail.html",
+        "title brand drift",
+        "初穗市場 HARVEST",
+        "羽衣甘藍產地與保存｜田野序 ORGANIC FIELD"
+      ],
+      [
+        "portfolio.html",
+        "title brand drift",
+        "初穗市場 HARVEST",
+        "一週選物組合｜田野序 ORGANIC FIELD"
+      ],
+      [
+        "reviews.html",
+        "title brand drift",
+        "初穗市場 HARVEST",
+        "生產者分享｜田野序 ORGANIC FIELD"
+      ],
+      [
+        "booking.html",
+        "title brand drift",
+        "初穗市場 HARVEST",
+        "預留今日採買｜初穗市場"
+      ],
+      [
+        "process.html",
+        "title brand drift",
+        "初穗市場 HARVEST",
+        "每日採買流程｜初穗市場"
+      ],
+      [
+        "blog.html",
+        "title brand drift",
+        "初穗市場 HARVEST",
+        "食材筆記｜初穗市場"
+      ],
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "初穗市場 HARVEST",
+        "葉菜保存的三件事｜初穗食材筆記"
+      ],
+      [
+        "contact.html",
+        "title brand drift",
+        "初穗市場 HARVEST",
+        "聯絡初穗市場｜門市、合作與採買"
+      ]
+    ]
+  },
+  {
+    "folder": "template-018-language-school",
+    "home_title": "日常語言所 EVERYDAY",
+    "style_sets": 2,
+    "mismatches": [
+      [
+        "services.html",
+        "title brand drift",
+        "日常語言所 EVERYDAY",
+        "成人英文課程方案比較｜級別、價格與上課頻率｜日常語言所"
+      ],
+      [
+        "service-detail.html",
+        "title brand drift",
+        "日常語言所 EVERYDAY",
+        "8週英文會話方案｜每週作業、口說回饋與目標｜日常語言所"
+      ],
+      [
+        "portfolio.html",
+        "title brand drift",
+        "日常語言所 EVERYDAY",
+        "匿名學習案例與前後任務對照｜日常語言所"
+      ],
+      [
+        "faq.html",
+        "title brand drift",
+        "日常語言所 EVERYDAY",
+        "課程與試聽常見問題｜日常語言所"
+      ],
+      [
+        "booking.html",
+        "title brand drift",
+        "日常語言所 EVERYDAY",
+        "申請試聽｜日常語言所"
+      ],
+      [
+        "process.html",
+        "title brand drift",
+        "日常語言所 EVERYDAY",
+        "學習流程｜日常語言所"
+      ],
+      [
+        "blog.html",
+        "title brand drift",
+        "日常語言所 EVERYDAY",
+        "英文、日文學習文章索引｜依級別、會話與工作查找｜日常語言所"
+      ],
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "日常語言所 EVERYDAY",
+        "如何選擇適合自己的課程級別？｜日常語言所"
+      ]
+    ]
+  },
+  {
+    "folder": "template-019-home-decor",
+    "home_title": "棲所 JOURNAL",
+    "style_sets": 2,
+    "mismatches": []
+  },
+  {
+    "folder": "template-020-pet-clinic",
+    "home_title": "晴綠動物醫院",
+    "style_sets": 1,
+    "mismatches": [
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "晴綠動物醫院",
+        "第一次帶貓看診先準備籠子｜晴綠飼主筆記"
+      ]
+    ]
+  },
+  {
+    "folder": "template-021-local-farm",
+    "home_title": "土丘農事 TERRA",
+    "style_sets": 1,
+    "mismatches": [
+      [
+        "about.html",
+        "title brand drift",
+        "土丘農事 TERRA",
+        "土地緣起｜青畝記事在一塊田上的選擇"
+      ],
+      [
+        "services.html",
+        "title brand drift",
+        "土丘農事 TERRA",
+        "當季田事｜青畝記事的農事節奏與體驗"
+      ],
+      [
+        "service-detail.html",
+        "title brand drift",
+        "土丘農事 TERRA",
+        "春日田野｜一株幼苗開始的一次參觀｜青畝記事"
+      ],
+      [
+        "portfolio.html",
+        "title brand drift",
+        "土丘農事 TERRA",
+        "田野紀錄｜一季人手、雨水與收成｜青畝記事"
+      ],
+      [
+        "reviews.html",
+        "title brand drift",
+        "土丘農事 TERRA",
+        "來訪回聲｜參觀後帶回去的問題｜青畝記事"
+      ],
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "土丘農事 TERRA",
+        "水走過哪裡，作物會跟著回答｜土丘農事"
+      ]
+    ]
+  },
+  {
+    "folder": "template-022-bookstore",
+    "home_title": "沿岸書店 MARGIN",
+    "style_sets": 1,
+    "mismatches": [
+      [
+        "about.html",
+        "title brand drift",
+        "沿岸書店 MARGIN",
+        "關於沿岸書店｜沿岸 MARGIN"
+      ],
+      [
+        "service-detail.html",
+        "title brand drift",
+        "沿岸書店 MARGIN",
+        "城市可以慢慢讀｜沿岸閱讀提案"
+      ]
+    ]
+  },
+  {
+    "folder": "template-023-coworking-space",
+    "home_title": "共享辦公與共同工作空間",
+    "style_sets": 1,
+    "mismatches": [
+      [
+        "about.html",
+        "title brand drift",
+        "共享辦公與共同工作空間",
+        "關於我們｜光線尺度與營運準則｜共白工坊 COMMON WHITE"
+      ],
+      [
+        "services.html",
+        "title brand drift",
+        "共享辦公與共同工作空間",
+        "空間與方案總覽｜共白工坊 COMMON WHITE"
+      ],
+      [
+        "service-detail.html",
+        "title brand drift",
+        "共享辦公與共同工作空間",
+        "固定座位區空間條件｜共白工坊 COMMON WHITE"
+      ],
+      [
+        "portfolio.html",
+        "title brand drift",
+        "共享辦公與共同工作空間",
+        "空間紀錄｜專注協作與會議｜共白工坊 COMMON WHITE"
+      ],
+      [
+        "reviews.html",
+        "title brand drift",
+        "共享辦公與共同工作空間",
+        "入駐者回聲｜工作日與訪談｜共白工坊 COMMON WHITE"
+      ],
+      [
+        "faq.html",
+        "title brand drift",
+        "共享辦公與共同工作空間",
+        "共享辦公常見問題｜共白工坊 COMMON WHITE"
+      ],
+      [
+        "booking.html",
+        "title brand drift",
+        "共享辦公與共同工作空間",
+        "預約看屋示意表單｜共白工坊 COMMON WHITE"
+      ],
+      [
+        "process.html",
+        "title brand drift",
+        "共享辦公與共同工作空間",
+        "入駐流程與準備清單｜共白工坊 COMMON WHITE"
+      ],
+      [
+        "blog.html",
+        "title brand drift",
+        "共享辦公與共同工作空間",
+        "社群誌｜活動與工作空間指南｜共白工坊 COMMON WHITE"
+      ],
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "共享辦公與共同工作空間",
+        "六人工作坊場地使用指南｜共白工坊 COMMON WHITE"
+      ],
+      [
+        "contact.html",
+        "title brand drift",
+        "共享辦公與共同工作空間",
+        "聯絡我們與據點交通｜共白工坊 COMMON WHITE"
+      ]
+    ]
+  },
+  {
+    "folder": "template-024-community-festival",
+    "home_title": "鄰里日記・街區樂遊節",
+    "style_sets": 1,
+    "mismatches": [
+      [
+        "blog-detail.html",
+        "title brand drift",
+        "鄰里日記",
+        "修傘師傅說：先讓人有地方站｜鄰里故事示意"
+      ]
+    ]
+  }
+]

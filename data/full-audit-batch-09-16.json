@@ -1,0 +1,42 @@
+[
+  {
+    "folder": "template-009-night-spa",
+    "exit": 0,
+    "output": "TEMPLATE=template-009-night-spa pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-010-architecture-dark",
+    "exit": 0,
+    "output": "TEMPLATE=template-010-architecture-dark pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-011-music-festival",
+    "exit": 0,
+    "output": "TEMPLATE=template-011-music-festival pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-012-art-gallery",
+    "exit": 0,
+    "output": "TEMPLATE=template-012-art-gallery pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-013-beauty-studio",
+    "exit": 0,
+    "output": "TEMPLATE=template-013-beauty-studio pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-014-family-clinic",
+    "exit": 0,
+    "output": "TEMPLATE=template-014-family-clinic pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-015-brunch-cafe",
+    "exit": 0,
+    "output": "TEMPLATE=template-015-brunch-cafe pages=12/12 failures=0"
+  },
+  {
+    "folder": "template-016-flower-wedding",
+    "exit": 0,
+    "output": "TEMPLATE=template-016-flower-wedding pages=12/12 failures=0"
+  }
+]

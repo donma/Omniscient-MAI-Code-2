@@ -100,15 +100,17 @@ T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T02
 - 部分深色／活動作品使用自製 CSS/SVG 視覺，若交付真實客戶需以自有媒體替換
 - 以上 288×2 Edge 驗證完成；唯一發現的 T014 手機圖片固定寬度已修復並重跑為 12/12、0 failures
 - T014 最新重驗：1440px 與 390px 均無水平溢出、無 JS page error，12/12 通過
-- Fresh 24 套 audit 中 Edge driver 在 T011 與 T017 長批次出現兩次 `TargetClosedError`（工具資源中止，非頁面驗證 failure）；T011 與 T017 隨後各自單獨重驗皆為 12/12、0 failures
+- Fresh isolated Edge audit 最終結果：`AUDIT_TEMPLATES=24 PAGES=288 FAILED=0`
+- 受後續手機選單與品牌一致性修正影響的 T003、T004、T007、T009、T010、T015、T016、T022，均再次逐套驗證為 12/12、0 failures
+- T007 原先 7 頁僅有按鈕、缺少 drawer DOM，已完整補齊；12/12 手機 drawer 最終位置均在 390px 視窗內
+- T004、T009、T010 的單頁 aria-controls/script 問題已修復，控制選單均可見且在視窗內
 - 24 套首頁 visual spot check 已產生 contact sheet；1440px／390px 均無水平溢出、單一 H1 與 header 顯示問題
 
-## 16. 下一步建議
+## 16. 交付後建議
 
-1. 等待最終 288×2 Edge 驗證完成，修正任何 overflow 或 page error。
-2. 對主展示站逐張縮圖做人工目視抽查。
-3. 每套由產業專員覆核文案、價格、法規、聯絡與圖片授權。
-4. 完成授權後再逐套打包 ZIP，不改動已驗證頁面。
+1. 正式上線前由產業專員覆核文案、價格、法規、聯絡與圖片授權。
+2. 完成授權後再逐套打包 ZIP，不改動已驗證頁面。
+3. 後續如替換圖片，需重新執行 1440px／390px overflow 與 mobile menu regression check。
 
 ## 完成註記
 

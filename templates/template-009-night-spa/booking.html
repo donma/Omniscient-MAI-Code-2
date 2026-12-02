@@ -106,7 +106,8 @@
       menu.addEventListener('click', () => {
         const open = menu.getAttribute('aria-expanded') === 'true';
         menu.setAttribute('aria-expanded', String(!open));
-        mobileNav.hidden = open;
+        mobileNav.classList.toggle('open', !open);
+        mobileNav.hidden = false;
       });
       const form = document.getElementById('booking-form');
       const confirmation = document.getElementById('confirmation');

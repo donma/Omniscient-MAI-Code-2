@@ -58,7 +58,7 @@
     .record-page .footer{padding:1.5rem 0;border-top:1px solid var(--ink);font-size:.7rem;letter-spacing:.08em}
     .record-page .footer .wrap{display:flex;justify-content:space-between;gap:1rem}
     .record-page .skip{position:absolute;left:1rem;top:-5rem;background:#fff;padding:.75rem;z-index:20}.record-page .skip:focus{top:1rem}
-    @media(max-width:760px){
+    @media(max-width:760px){.menu-button{display:block;margin-left:auto;border:1px solid var(--ink);background:transparent;min-width:44px;min-height:44px}.record-nav nav:not(.open){display:none}.record-nav nav.open{position:fixed;z-index:90;inset:0;display:flex;flex-direction:column;padding:100px 24px;background:#fff8e8}.record-nav nav.open a{padding:16px 0;border-bottom:1px solid #d8c9ae;font-size:20px}
       .record-page .record-nav{grid-template-columns:1fr;gap:.75rem}.record-page .record-nav nav{overflow:auto;padding-bottom:.25rem;white-space:nowrap}
       .record-page .record-hero{min-height:0;grid-template-columns:1fr;padding:1.5rem 0 3rem}.record-page .hero-copy{padding-top:1rem}.record-page h1{font-size:clamp(3.8rem,19vw,6.2rem)}
       .record-page .chapter{grid-template-columns:1fr;padding:3.5rem 0}.record-page .chapter-number{font-size:2rem}.record-page .chapter-copy{display:grid;grid-template-columns:1fr}
@@ -68,13 +68,15 @@
     }
     @media(prefers-reduced-motion:no-preference){.record-page img{transition:transform .7s ease}.record-page figure:hover img{transform:scale(1.015)}}
   </style>
+  <script src="assets/js/main.js" defer></script>
 </head>
 <body class="record-page">
   <a class="skip" href="#main">跳至主要內容</a>
   <header class="wrap">
     <div class="record-nav">
       <a class="wordmark" href="index.html" aria-label="星期慢首頁">星期慢</a>
-      <nav aria-label="空間紀錄目錄"><a href="#table">餐桌</a><a href="#space">空間</a><a href="#street">街區</a><a href="services.html">本期菜單</a></nav>
+      <button class="menu-button" data-menu aria-expanded="false" aria-controls="record-nav" aria-label="開啟目錄">目錄</button>
+      <nav id="record-nav" data-nav aria-label="空間紀錄目錄"><a href="#table">餐桌</a><a href="#space">空間</a><a href="#street">街區</a><a href="services.html">本期菜單</a></nav>
     </div>
     <div class="folio"><span>FIELD RECORD / VOL.08</span><span>餐桌・空間・街區</span><span>TAIPEI / 2026</span></div>
   </header>
