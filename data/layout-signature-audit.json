@@ -1,0 +1,2934 @@
+[
+  {
+    "folder": "template-001-luxury-bar",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('section', ('about-opening-image',), 1), ('section', ('chronicle', 'container-narrow'), 0), ('section', ('about-principles',), 3), ('section', ('about-team',), 0))",
+        "images": 3,
+        "sections": 6,
+        "forms": 0,
+        "figures": 2
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('header', ('article-header',), 0), ('figure', ('article-cover',), 1), ('div', ('article-layout', 'container-narrow'), 1), ('section', ('article-related', 'container-narrow'), 0))",
+        "images": 6,
+        "sections": 1,
+        "forms": 0,
+        "figures": 3
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('article', ('journal-feature',), 0), ('section', ('journal-index', 'container-narrow'), 0), ('section', ('journal-letter',), 1))",
+        "images": 7,
+        "sections": 3,
+        "forms": 1,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('booking-hero',), 1), ('section', ('booking-layout', 'container-narrow'), 0), ('section', ('booking-after',), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('contact-hero',), 0), ('section', ('contact-facts', 'container-narrow'), 3), ('section', ('contact-form-section',), 0), ('section', ('page-cta',), 0))",
+        "images": 1,
+        "sections": 4,
+        "forms": 1,
+        "figures": 0
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('div', ('faq-composition', 'container-narrow'), 0))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('home-hero',), 0), ('div', ('marquee',), 0), ('section', ('home-intro',), 0), ('section', ('signature-menu',), 0), ('section', ('home-feature',), 0))",
+        "images": 9,
+        "sections": 6,
+        "forms": 0,
+        "figures": 4
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('section', ('container-wide',), 0), ('section', ('archive-closing',), 0))",
+        "images": 10,
+        "sections": 3,
+        "forms": 0,
+        "figures": 9
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('div', ('process-timebar',), 0), ('section', ('process-path', 'container-narrow'), 6), ('section', ('process-close', 'container-narrow'), 0), ('section', ('page-cta',), 0))",
+        "images": 6,
+        "sections": 4,
+        "forms": 0,
+        "figures": 6
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('section', ('review-score', 'container-narrow'), 0), ('section', ('review-feature-quotes', 'container-narrow'), 3), ('section', ('review-notes-wall',), 4), ('section', ('reviews-image-strip',), 1))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('section', ('signature-detail',), 0), ('section', ('drink-story', 'container-narrow'), 0), ('section', ('pairing-scenes', 'container-narrow'), 3), ('section', ('page-cta',), 0))",
+        "images": 4,
+        "sections": 5,
+        "forms": 0,
+        "figures": 3
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('div', ('menu-catalog', 'container-narrow'), 0), ('section', ('container-narrow', 'seasonal-note'), 0), ('section', ('page-cta',), 0))",
+        "images": 4,
+        "sections": 7,
+        "forms": 0,
+        "figures": 3
+      }
+    ]
+  },
+  {
+    "folder": "template-002-cyber-security",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('about-hero', 'section-shell'), 0), ('div', ('principle-rail',), 0), ('section', ('method-section', 'section-shell'), 0), ('section', ('team-section',), 0), ('section', ('governance-section', 'section-shell'), 0))",
+        "images": 0,
+        "sections": 6,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('article', (), 0), ('section', ('assessment-section',), 0))",
+        "images": 0,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('research-hero', 'section-shell'), 0), ('section', ('research-desk', 'section-shell'), 0), ('section', ('assessment-section',), 0))",
+        "images": 0,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('booking-intake', 'section-shell'), 0), ('section', ('intake-form-section',), 0), ('section', ('routing-result', 'section-shell'), 0), ('section', ('booking-explainer', 'section-shell'), 0))",
+        "images": 0,
+        "sections": 4,
+        "forms": 1,
+        "figures": 0
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('contact-intake', 'section-shell'), 0), ('section', ('contact-form-zone',), 0))",
+        "images": 0,
+        "sections": 2,
+        "forms": 1,
+        "figures": 0
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('faq-hero', 'section-shell'), 0), ('section', ('faq-index', 'section-shell'), 0), ('section', ('assessment-section',), 0))",
+        "images": 0,
+        "sections": 7,
+        "forms": 1,
+        "figures": 0
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('console-hero',), 0), ('section', ('signal-ticker',), 0), ('section', ('risk-section', 'section-shell'), 0), ('section', ('coverage-section', 'section-shell'), 0), ('section', ('evidence-section',), 0))",
+        "images": 0,
+        "sections": 7,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('about-hero', 'section-shell'), 0), ('section', ('case-index', 'section-shell'), 3), ('section', ('assessment-section',), 0))",
+        "images": 0,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('process-hero', 'section-shell'), 0), ('nav', ('process-jump',), 0), ('section', ('process-stages', 'section-shell'), 0), ('section', ('process-governance',), 0), ('section', ('assessment-section',), 0))",
+        "images": 0,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('reviews-hero', 'section-shell'), 0), ('section', ('role-feedback', 'section-shell'), 0), ('section', ('evidence-standard',), 0), ('section', ('reviews-boundary', 'section-shell'), 0), ('section', ('assessment-section',), 0))",
+        "images": 0,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('about-hero', 'section-shell'), 0), ('section', ('section-shell', 'signal-case'), 0), ('section', ('section-shell', 'detail-proof'), 0), ('section', ('assessment-section',), 0))",
+        "images": 0,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('services-hero', 'section-shell'), 0), ('div', ('service-key',), 0), ('section', ('solution-index', 'section-shell'), 4), ('section', ('selection-section',), 0), ('section', ('assessment-section',), 0))",
+        "images": 0,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      }
+    ]
+  },
+  {
+    "folder": "template-003-fashion-boutique",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('about-intro',), 1), ('section', ('about-beliefs',), 0), ('section', ('atelier-study',), 0), ('section', ('method-section',), 0), ('section', ('season-note',), 0))",
+        "images": 2,
+        "sections": 6,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('article', (), 0), ('section', ('article-next',), 0))",
+        "images": 4,
+        "sections": 6,
+        "forms": 0,
+        "figures": 3
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('journal-intro',), 0), ('section', ('journal-index-page',), 0), ('section', ('journal-season',), 0), ('section', ('journal-closing',), 0))",
+        "images": 6,
+        "sections": 4,
+        "forms": 0,
+        "figures": 5
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('faq-intro',), 0), ('figure', ('real-photo-context',), 1), ('section', ('fit-book-layout',), 1))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('contact-intro',), 0), ('section', ('route-section',), 0), ('section', ('contact-workspace',), 1), ('section', ('contact-atelier',), 1))",
+        "images": 1,
+        "sections": 4,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('faq-intro',), 0), ('figure', ('real-photo-context',), 1), ('section', ('faq-layout',), 0))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 0), ('section', ('collection-intro',), 0), ('section', ('lookbook',), 0), ('section', ('manifesto',), 0), ('section', ('material-study',), 0))",
+        "images": 5,
+        "sections": 7,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('portfolio-intro',), 0), ('section', ('lookbook-archive',), 0), ('section', ('archive-method',), 0), ('section', ('portfolio-closing',), 0))",
+        "images": 9,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('process-hero',), 1), ('nav', ('process-map',), 0), ('section', ('chapter', 'fitting'), 1), ('section', ('chapter', 'consult'), 0), ('section', ('chapter', 'adjust'), 0))",
+        "images": 6,
+        "sections": 6,
+        "forms": 0,
+        "figures": 3
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('reviews-intro',), 0), ('section', ('voice-feature',), 2), ('section', ('wearer-notes',), 0), ('section', ('styling-dialogue',), 1), ('section', ('review-method',), 0))",
+        "images": 2,
+        "sections": 6,
+        "forms": 0,
+        "figures": 2
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('detail-intro',), 1), ('nav', ('detail-index',), 0), ('section', ('styling-logic',), 0), ('section', ('material-cut',), 0), ('section', ('detail-study',), 0))",
+        "images": 10,
+        "sections": 5,
+        "forms": 0,
+        "figures": 10
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('services-intro',), 0), ('section', ('collection-index',), 0), ('section', ('service-process',), 0), ('section', ('services-contact',), 0))",
+        "images": 4,
+        "sections": 4,
+        "forms": 0,
+        "figures": 4
+      }
+    ]
+  },
+  {
+    "folder": "template-004-fitness-coach",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('force-story-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('div', ('wrap',), 0), ('div', ('force-feature-composition', 'editorial-body'), 0))",
+        "images": 1,
+        "sections": 9,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('editorial-hero',), 0), ('div', ('force-journal-composition', 'editorial-body'), 3))",
+        "images": 2,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('force-reserve-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('contact-hero', 'wrap'), 0), ('div', ('force-arrival-composition', 'editorial-body'), 5))",
+        "images": 1,
+        "sections": 5,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('force-questions-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 0), ('div', ('force-front-composition', 'editorial-body'), 4))",
+        "images": 3,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('force-gallery-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('process-intro',), 0), ('div', ('force-process-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('force-voices-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('force-dossier-composition', 'editorial-body'), 6))",
+        "images": 2,
+        "sections": 7,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('service-hero', 'wrap'), 0), ('div', ('force-index-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      }
+    ]
+  },
+  {
+    "folder": "template-005-film-studio",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [
+          "about-page"
+        ],
+        "signature": "(('section', ('about-hero',), 0), ('div', ('frame-story-composition', 'editorial-body'), 6))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('article', ('article',), 1),)",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('frame-journal-composition', 'editorial-body'), 1))",
+        "images": 4,
+        "sections": 2,
+        "forms": 0,
+        "figures": 4
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('frame-reserve-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('frame-arrival-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('frame-questions-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('reel',), 0), ('div', ('frame-front-composition', 'editorial-body'), 5))",
+        "images": 8,
+        "sections": 6,
+        "forms": 0,
+        "figures": 6
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('frame-gallery-composition', 'editorial-body'), 1))",
+        "images": 6,
+        "sections": 2,
+        "forms": 0,
+        "figures": 6
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('frame-process-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('frame-voices-composition', 'editorial-body'), 4))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('frame-dossier-composition', 'editorial-body'), 3))",
+        "images": 2,
+        "sections": 4,
+        "forms": 0,
+        "figures": 2
+      },
+      {
+        "page": "services.html",
+        "main_classes": [
+          "svc-main"
+        ],
+        "signature": "(('section', ('svc-wrap', 'svc-hero'), 0), ('div', ('frame-index-composition', 'editorial-body'), 5))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 1
+      }
+    ]
+  },
+  {
+    "folder": "template-006-ai-saas",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('subpage-hero',), 0), ('section', ('manifesto', 'container'), 0), ('section', ('about-path',), 0), ('section', ('people-section', 'container'), 0), ('section', ('about-principle-footer', 'container'), 0))",
+        "images": 0,
+        "sections": 6,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('header', ('article-hero', 'container'), 0), ('div', ('article-layout', 'container'), 1), ('section', ('article-related', 'container'), 0))",
+        "images": 0,
+        "sections": 1,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('subpage-hero',), 0), ('section', ('container',), 1), ('section', ('resource-index', 'container'), 0), ('section', ('resource-note',), 0))",
+        "images": 0,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('subpage-hero',), 0), ('section', ('trial-layout', 'container'), 0), ('section', ('trial-next',), 3))",
+        "images": 0,
+        "sections": 3,
+        "forms": 1,
+        "figures": 0
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('subpage-hero',), 0), ('section', ('contact-layout', 'container'), 0), ('section', ('response-strip', 'container'), 3), ('section', ('home-cta',), 0))",
+        "images": 0,
+        "sections": 4,
+        "forms": 1,
+        "figures": 0
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('subpage-hero',), 0), ('div', ('faq-shell', 'container'), 0), ('section', ('home-cta',), 0))",
+        "images": 0,
+        "sections": 6,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('home-hero',), 0), ('section', ('trust-strip',), 0), ('section', ('capabilities',), 0), ('section', ('workflow-section',), 0), ('section', ('evidence',), 0))",
+        "images": 0,
+        "sections": 10,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('portfolio-hero',), 0), ('section', ('case-index',), 0), ('section', ('portfolio-method',), 0), ('section', ('home-cta',), 0))",
+        "images": 0,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('subpage-hero',), 0), ('section', ('adoption-track', 'container'), 0), ('section', ('home-cta',), 0))",
+        "images": 0,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('subpage-hero',), 0), ('section', ('evidence-manifest', 'container'), 0), ('section', ('voice-section', 'container'), 0), ('section', ('evidence-method', 'container'), 0), ('section', ('home-cta',), 0))",
+        "images": 0,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('subpage-hero',), 0), ('section', ('solution-overview',), 0), ('section', ('solution-flow', 'container'), 0), ('section', ('solution-conditions',), 0), ('section', ('home-cta',), 0))",
+        "images": 0,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('subpage-hero',), 0), ('section', ('capability-index', 'container'), 0), ('section', ('integration-map',), 0), ('section', ('capability-plan', 'container'), 0), ('section', ('home-cta',), 0))",
+        "images": 0,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      }
+    ]
+  },
+  {
+    "folder": "template-007-jazz-club",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('about-intro',), 0), ('div', ('blue-note-story-composition', 'editorial-body'), 6))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('div', ('article-layout',), 1),)",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('div', ('blue-note-journal-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('div', ('blue-note-reserve-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('div', ('blue-note-arrival-composition', 'editorial-body'), 4))",
+        "images": 1,
+        "sections": 4,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('div', ('blue-note-questions-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 0), ('div', ('blue-note-front-composition', 'editorial-body'), 7))",
+        "images": 1,
+        "sections": 7,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('archive-hero',), 0), ('div', ('blue-note-gallery-composition', 'editorial-body'), 2))",
+        "images": 5,
+        "sections": 3,
+        "forms": 0,
+        "figures": 5
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('div', ('blue-note-process-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('div', ('blue-note-voices-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('single-hero',), 0), ('div', ('blue-note-dossier-composition', 'editorial-body'), 5))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('schedule-hero',), 0), ('div', ('blue-note-index-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      }
+    ]
+  },
+  {
+    "folder": "template-008-premium-car",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('dealer-story', 'page-specific-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('article', ('article',), 0), ('div', ('drive-essay', 'page-specific-body'), 1))",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('motor-journal', 'page-specific-body'), 2))",
+        "images": 4,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('drive-request', 'page-specific-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('showroom-arrival', 'page-specific-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('buyer-questions', 'page-specific-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 0), ('div', ('motor-showcase', 'page-specific-body'), 4))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('drive-comparison', 'page-specific-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('delivery-path', 'page-specific-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('owner-files', 'page-specific-body'), 2))",
+        "images": 4,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('model-dossier', 'page-specific-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('vehicle-ledger', 'page-specific-body'), 2))",
+        "images": 5,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      }
+    ]
+  },
+  {
+    "folder": "template-009-night-spa",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('still-spa-story-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('article', (), 0), ('div', ('still-spa-feature-composition', 'editorial-body'), 1))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('notes-hero',), 1), ('div', ('still-spa-journal-composition', 'editorial-body'), 4))",
+        "images": 2,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('booking-hero',), 0), ('div', ('still-spa-reserve-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('contact-hero',), 0), ('div', ('still-spa-arrival-composition', 'editorial-body'), 5))",
+        "images": 1,
+        "sections": 5,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('faq-hero',), 0), ('div', ('still-spa-questions-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 0), ('div', ('still-spa-front-composition', 'editorial-body'), 6))",
+        "images": 1,
+        "sections": 6,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('space-hero',), 1), ('div', ('still-spa-gallery-composition', 'editorial-body'), 3))",
+        "images": 7,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('still-spa-process-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap', 'reviews-hero'), 0), ('div', ('still-spa-voices-composition', 'editorial-body'), 4))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('still-spa-dossier-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('index-hero',), 0), ('div', ('still-spa-index-composition', 'editorial-body'), 4))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      }
+    ]
+  },
+  {
+    "folder": "template-010-architecture-dark",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('figure', ('real-photo-feature',), 1), ('section', ('inner-section',), 0), ('section', ('drawing',), 0))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('figure', ('real-photo-feature',), 1), ('article', ('article',), 0))",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('figure', ('real-photo-feature',), 1), ('section', ('inner-section',), 0))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('figure', ('real-photo-feature',), 1), ('section', ('inner-section', 'intake'), 1))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('figure', ('real-photo-feature',), 1), ('section', ('wrap', 'contact-layout'), 1))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('figure', ('real-photo-feature',), 1), ('section', ('inner-section', 'faq-layout'), 0), ('section', ('contact-strip',), 0))",
+        "images": 1,
+        "sections": 9,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('index-head',), 0), ('figure', ('real-photo-feature',), 1), ('form', ('filter-bar',), 0), ('p', ('result-status',), 0), ('section', ('featured-case',), 1))",
+        "images": 1,
+        "sections": 6,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('portfolio-hero',), 0), ('figure', ('real-photo-feature',), 1), ('form', ('portfolio-toolbar',), 0), ('p', ('portfolio-status',), 0), ('section', ('portfolio-register',), 0))",
+        "images": 1,
+        "sections": 4,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('figure', ('real-photo-feature',), 1), ('nav', ('process-jump',), 0), ('section', ('inner-section', 'process-intro'), 0), ('section', ('process-ledger',), 6))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('figure', ('real-photo-feature',), 1), ('p', ('review-disclosure',), 0), ('section', ('review-roles',), 3), ('section', ('inner-section',), 0))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('figure', ('real-photo-feature',), 1), ('section', ('drawing',), 0), ('section', ('inner-section',), 0), ('section', ('inner-section',), 0))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('figure', ('real-photo-feature',), 1), ('section', ('inner-section',), 0), ('section', ('contact-strip',), 0))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      }
+    ]
+  },
+  {
+    "folder": "template-011-music-festival",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('festival-story', 'unique-page-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('article', ('article',), 1),)",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('backstage-journal', 'unique-page-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('ticket-desk', 'unique-page-composition'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('venue-arrival', 'unique-page-composition'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('entry-guide', 'unique-page-composition'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 0), ('div', ('festival-poster', 'unique-page-composition'), 6))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('live-archive', 'unique-page-composition'), 1))",
+        "images": 6,
+        "sections": 2,
+        "forms": 0,
+        "figures": 6
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('day-schedule', 'unique-page-composition'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('crowd-ledger', 'unique-page-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('artist-set', 'unique-page-composition'), 2))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('lineup-board', 'unique-page-composition'), 2))",
+        "images": 1,
+        "sections": 8,
+        "forms": 0,
+        "figures": 1
+      }
+    ]
+  },
+  {
+    "folder": "template-012-art-gallery",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [
+          "content"
+        ],
+        "signature": "(('aside', ('rail',), 0), ('div', ('gallery-manifesto', 'unique-page-composition'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [
+          "content"
+        ],
+        "signature": "(('aside', ('rail',), 0), ('div', ('essay-spread', 'unique-page-composition'), 1))",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [
+          "content"
+        ],
+        "signature": "(('aside', ('rail',), 0), ('div', ('gallery-journal', 'unique-page-composition'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [
+          "content"
+        ],
+        "signature": "(('aside', ('rail',), 0), ('div', ('viewing-desk', 'unique-page-composition'), 4))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [
+          "content"
+        ],
+        "signature": "(('aside', ('rail',), 0), ('div', ('gallery-arrival', 'unique-page-composition'), 4))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [
+          "content"
+        ],
+        "signature": "(('aside', ('rail',), 0), ('div', ('visit-questions', 'unique-page-composition'), 3))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [
+          "main"
+        ],
+        "signature": "(('section', ('exhibit-hero',), 0), ('div', ('gallery-foyer', 'unique-page-composition'), 2))",
+        "images": 3,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [
+          "content"
+        ],
+        "signature": "(('aside', ('rail',), 0), ('div', ('collection-catalog', 'unique-page-composition'), 3))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "process.html",
+        "main_classes": [
+          "content"
+        ],
+        "signature": "(('aside', ('rail',), 0), ('div', ('curation-flow', 'unique-page-composition'), 4))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [
+          "content"
+        ],
+        "signature": "(('aside', ('rail',), 0), ('div', ('visitor-ledger', 'unique-page-composition'), 3))",
+        "images": 4,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [
+          "content"
+        ],
+        "signature": "(('aside', ('rail',), 0), ('div', ('work-dossier', 'unique-page-composition'), 3))",
+        "images": 4,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "services.html",
+        "main_classes": [
+          "content"
+        ],
+        "signature": "(('aside', ('rail',), 0), ('div', ('exhibition-index', 'unique-page-composition'), 3))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      }
+    ]
+  },
+  {
+    "folder": "template-013-beauty-studio",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('section', ('brand-statement',), 1), ('section', ('page-pad', 'container'), 0), ('section', ('team-line', 'container'), 0), ('section', ('home-booking',), 0))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('header', ('article-hero', 'container'), 0), ('img', ('article-cover',), 0), ('div', ('article-layout', 'container'), 1))",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('article', ('journal-feature',), 1), ('section', ('journal-index', 'container'), 0), ('section', ('journal-note',), 0))",
+        "images": 5,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [
+          "care-booking"
+        ],
+        "signature": "(('section', ('page-hero',), 0), ('section', ('booking-layout', 'container'), 0), ('section', ('booking-after',), 3))",
+        "images": 0,
+        "sections": 3,
+        "forms": 1,
+        "figures": 0
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [
+          "care-contact"
+        ],
+        "signature": "(('figure', ('real-photo-context',), 1), ('section', ('page-hero',), 0), ('section', ('contact-grid', 'container'), 0), ('section', ('visit-strip',), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [
+          "care-faq"
+        ],
+        "signature": "(('section', ('page-hero',), 0), ('div', ('faq-shell', 'container'), 0), ('section', ('home-booking',), 0))",
+        "images": 0,
+        "sections": 6,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('home-hero',), 0), ('div', ('intro-strip',), 0), ('section', ('home-assessment', 'container'), 0), ('section', ('services-preview',), 0), ('section', ('before-after',), 0))",
+        "images": 6,
+        "sections": 6,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('section', ('gallery-story', 'container'), 0), ('section', ('care-record',), 1), ('section', ('process-scenes', 'container'), 3))",
+        "images": 7,
+        "sections": 4,
+        "forms": 0,
+        "figures": 3
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('section', ('care-process', 'container'), 0), ('section', ('process-foot',), 1))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [
+          "care-reviews"
+        ],
+        "signature": "(('section', ('page-hero',), 0), ('figure', ('real-photo-context',), 1), ('section', ('review-intro', 'container'), 0), ('section', ('review-stories',), 3), ('section', ('review-voice', 'container'), 0))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('section', ('treatment-detail',), 0), ('section', ('treatment-steps', 'container'), 4), ('section', ('aftercare',), 2), ('section', ('home-booking',), 0))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero',), 0), ('section', ('care-index', 'container'), 0), ('section', ('care-note-grid',), 2), ('section', ('care-visual',), 1))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      }
+    ]
+  },
+  {
+    "folder": "template-014-family-clinic",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('practice-story', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('article', ('article',), 1),)",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('health-journal', 'editorial-composition'), 2))",
+        "images": 4,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('appointment-desk', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('clinic-wayfinding', 'editorial-composition'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('clinic-questions', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero', 'shell'), 0), ('div', ('clinic-welcome', 'editorial-composition'), 6))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('doctor-roster', 'editorial-composition'), 2))",
+        "images": 2,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('visit-flow', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('visit-records', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('consult-dossier', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('service-index', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      }
+    ]
+  },
+  {
+    "folder": "template-015-brunch-cafe",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('nav', ('wrap', 'breadcrumb'), 0), ('article', (), 5))",
+        "images": 4,
+        "sections": 5,
+        "forms": 0,
+        "figures": 3
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [
+          "article-page"
+        ],
+        "signature": "(('article', (), 2),)",
+        "images": 3,
+        "sections": 6,
+        "forms": 0,
+        "figures": 2
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('section', ('spread',), 1), ('section', ('section', 'wrap'), 0))",
+        "images": 4,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('figure', ('real-photo-context',), 1), ('section', ('section', 'wrap', 'booking'), 1))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('contact-hero', 'wrap'), 0), ('section', ('contact-section', 'wrap'), 0), ('section', ('contact-band',), 0), ('section', ('contact-form-section', 'wrap'), 0))",
+        "images": 1,
+        "sections": 4,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('figure', ('real-photo-context',), 1), ('section', ('section', 'wrap'), 0))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('cover', 'wrap'), 0), ('section', ('menu-section',), 0), ('section', ('morning', 'wrap'), 0), ('section', ('neighborhood',), 0), ('section', ('visit', 'wrap'), 0))",
+        "images": 6,
+        "sections": 5,
+        "forms": 0,
+        "figures": 3
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('record-hero', 'wrap'), 1), ('section', ('table-spread', 'wrap'), 1), ('section', ('chapter', 'wrap'), 1), ('section', ('space-spread', 'wrap'), 1), ('section', ('chapter', 'wrap'), 1))",
+        "images": 5,
+        "sections": 6,
+        "forms": 0,
+        "figures": 5
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('section', ('section', 'wrap'), 0), ('section', ('spread',), 1))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('figure', ('real-photo-context',), 1), ('section', ('section', 'wrap'), 0), ('section', ('quote-band',), 0))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [
+          "plate-page"
+        ],
+        "signature": "(('div', ('wrap',), 6),)",
+        "images": 3,
+        "sections": 6,
+        "forms": 0,
+        "figures": 3
+      },
+      {
+        "page": "services.html",
+        "main_classes": [
+          "menu-page"
+        ],
+        "signature": "(('div', ('wrap',), 0),)",
+        "images": 2,
+        "sections": 5,
+        "forms": 0,
+        "figures": 2
+      }
+    ]
+  },
+  {
+    "folder": "template-016-flower-wedding",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 0), ('div', ('fleur-story-composition', 'editorial-body'), 7))",
+        "images": 1,
+        "sections": 7,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('figure', ('real-photo-context',), 1), ('div', ('fleur-feature-composition', 'editorial-body'), 1))",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-header', 'section-shell'), 0), ('div', ('fleur-journal-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [
+          "floral-booking"
+        ],
+        "signature": "(('section', ('booking-intro', 'section-shell'), 0), ('div', ('fleur-reserve-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('wrap',), 0), ('div', ('fleur-arrival-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [
+          "floral-faq"
+        ],
+        "signature": "(('section', ('page-header', 'section-shell'), 0), ('div', ('fleur-questions-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 7,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 0), ('div', ('fleur-front-composition', 'editorial-body'), 3))",
+        "images": 8,
+        "sections": 4,
+        "forms": 0,
+        "figures": 4
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-header', 'section-shell'), 0), ('div', ('fleur-gallery-composition', 'editorial-body'), 1))",
+        "images": 6,
+        "sections": 2,
+        "forms": 0,
+        "figures": 6
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-header', 'section-shell'), 0), ('div', ('fleur-process-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-header', 'section-shell'), 0), ('div', ('fleur-voices-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-header', 'section-shell'), 0), ('div', ('fleur-dossier-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 0), ('div', ('fleur-index-composition', 'editorial-body'), 3))",
+        "images": 4,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      }
+    ]
+  },
+  {
+    "folder": "template-017-organic-grocery",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [
+          "t017-inner-main"
+        ],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('farm-trace', 'page-specific-body'), 2))",
+        "images": 4,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [
+          "wrap"
+        ],
+        "signature": "(('figure', ('real-photo-context',), 1), ('div', ('season-essay', 'page-specific-body'), 0))",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [
+          "wrap"
+        ],
+        "signature": "(('figure', ('real-photo-context',), 1), ('div', ('food-journal', 'page-specific-body'), 0))",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [
+          "wrap"
+        ],
+        "signature": "(('figure', ('real-photo-context',), 1), ('div', ('market-reserve', 'page-specific-body'), 1))",
+        "images": 1,
+        "sections": 0,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [
+          "wrap"
+        ],
+        "signature": "(('figure', ('real-photo-context',), 1), ('div', ('market-arrival', 'page-specific-body'), 1))",
+        "images": 1,
+        "sections": 0,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [
+          "t017-inner-main"
+        ],
+        "signature": "(('section', ('faq-hero', 'section-shell'), 0), ('div', ('storage-questions', 'page-specific-body'), 1))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('market-cover',), 1), ('div', ('harvest-front', 'page-specific-body'), 3))",
+        "images": 6,
+        "sections": 4,
+        "forms": 0,
+        "figures": 2
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [
+          "t017-inner-main"
+        ],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('grower-ledger', 'page-specific-body'), 2))",
+        "images": 4,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "process.html",
+        "main_classes": [
+          "wrap"
+        ],
+        "signature": "(('figure', ('real-photo-context',), 1), ('div', ('farm-to-table', 'page-specific-body'), 1))",
+        "images": 1,
+        "sections": 1,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [
+          "t017-inner-main"
+        ],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('buyer-notes', 'page-specific-body'), 1))",
+        "images": 3,
+        "sections": 2,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [
+          "t017-inner-main"
+        ],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('produce-file', 'page-specific-body'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [
+          "t017-inner-main"
+        ],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('daily-market', 'page-specific-body'), 1))",
+        "images": 6,
+        "sections": 2,
+        "forms": 0,
+        "figures": 0
+      }
+    ]
+  },
+  {
+    "folder": "template-018-language-school",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero', 'about-hero'), 1), ('section', ('levels', 'wrap'), 0), ('section', ('proof',), 0), ('section', ('levels', 'wrap', 'method-section'), 0), ('section', ('cta', 'about-cta'), 0))",
+        "images": 4,
+        "sections": 5,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('figure', ('language-photo',), 1), ('article', (), 0), ('section', ('article-cta',), 0))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero', 'blog-hero'), 1), ('section', ('levels', 'blog-levels', 'wrap'), 0), ('section', ('proof', 'article-section'), 0), ('section', ('cta', 'blog-cta'), 0))",
+        "images": 1,
+        "sections": 7,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [
+          "wrap"
+        ],
+        "signature": "(('figure', ('language-photo',), 1), ('div', (), 2))",
+        "images": 1,
+        "sections": 1,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('figure', ('language-photo',), 1), ('section', ('contact-intro',), 0), ('section', ('contact-zone', 'wrap'), 0), ('section', ('contact-faq', 'wrap'), 0), ('div', ('contact-demo-note',), 0))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [
+          "wrap"
+        ],
+        "signature": "(('figure', ('language-photo',), 1), ('p', ('eyebrow',), 0), ('h1', (), 0), ('details', (), 0), ('details', (), 0))",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 1), ('section', ('levels', 'wrap'), 0), ('section', ('proof',), 0), ('section', ('cta',), 0))",
+        "images": 4,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('figure', ('language-photo',), 1), ('section', ('portfolio-hero',), 0), ('div', ('evidence-key',), 0), ('section', ('case-section', 'wrap'), 3), ('section', ('method',), 0))",
+        "images": 1,
+        "sections": 10,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "process.html",
+        "main_classes": [
+          "wrap"
+        ],
+        "signature": "(('figure', ('language-photo',), 1), ('p', ('eyebrow',), 0), ('h1', (), 0), ('section', (), 5))",
+        "images": 1,
+        "sections": 1,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('figure', ('language-photo',), 1), ('section', ('review-hero',), 0), ('section', ('review-stories', 'wrap'), 3), ('section', ('method-note',), 0), ('aside', ('review-disclaimer',), 0))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('figure', ('language-photo',), 1), ('section', ('course-hero',), 0), ('section', ('detail-section',), 0), ('section', ('detail-section', 'alt'), 0), ('section', ('detail-section',), 0))",
+        "images": 1,
+        "sections": 7,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero', 'wrap'), 1), ('section', ('plans',), 0), ('section', ('section', 'wrap'), 0), ('section', ('section', 'wrap'), 0), ('section', ('section', 'wrap', 'frequency'), 0))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 1
+      }
+    ]
+  },
+  {
+    "folder": "template-019-home-decor",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [
+          "about-editorial"
+        ],
+        "signature": "(('section', ('wrap', 'about-lead'), 0), ('div', ('lived-in-story-composition', 'editorial-body'), 5))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('article', (), 0),)",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('section', 'wrap'), 0), ('div', ('lived-in-journal-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('section', 'wrap'), 0),)",
+        "images": 1,
+        "sections": 4,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('section', 'wrap'), 0), ('div', ('lived-in-arrival-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('section', 'wrap'), 0), ('div', ('lived-in-questions-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 7,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('cover',), 0), ('div', ('lived-in-front-composition', 'editorial-body'), 6))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 3
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('section', 'wrap'), 0), ('div', ('lived-in-gallery-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('section', 'wrap'), 0), ('div', ('lived-in-process-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('section', 'wrap'), 0), ('div', ('lived-in-voices-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('section', 'wrap'), 0), ('div', ('lived-in-dossier-composition', 'editorial-body'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('section', 'wrap'), 0), ('div', ('lived-in-index-composition', 'editorial-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      }
+    ]
+  },
+  {
+    "folder": "template-020-pet-clinic",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('care-philosophy', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('article', ('article',), 1),)",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('care-journal', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('visit-request', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('clinic-arrival', 'editorial-composition'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('visit-questions', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 0), ('div', ('clinic-greeting', 'editorial-composition'), 2))",
+        "images": 2,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('team-roster', 'editorial-composition'), 2))",
+        "images": 2,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('care-journey', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('care-records', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('case-dossier', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-hero', 'wrap'), 0), ('div', ('care-directory', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      }
+    ]
+  },
+  {
+    "folder": "template-021-local-farm",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('farm-story', 'page-specific-body'), 4))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [],
+        "signature": "(('article', ('article',), 1),)",
+        "images": 1,
+        "sections": 0,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('div', ('field-journal', 'page-specific-body'), 1))",
+        "images": 3,
+        "sections": 2,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('div', ('farm-request', 'page-specific-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('div', ('farm-arrival', 'page-specific-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('div', ('field-questions', 'page-specific-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 1), ('div', ('field-front', 'page-specific-body'), 5))",
+        "images": 4,
+        "sections": 6,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('field-catalog', 'page-specific-body'), 4))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "process.html",
+        "main_classes": [],
+        "signature": "(('section', ('inner-hero',), 0), ('div', ('field-journey', 'page-specific-body'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('visitor-notes', 'page-specific-body'), 5))",
+        "images": 2,
+        "sections": 6,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [],
+        "signature": "(('section', ('hero',), 0), ('div', ('season-file', 'page-specific-body'), 3))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('visit-ledger', 'page-specific-body'), 4))",
+        "images": 3,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      }
+    ]
+  },
+  {
+    "folder": "template-022-bookstore",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [
+          "books-about"
+        ],
+        "signature": "(('section', ('page-head', 'wrap'), 0), ('div', ('shop-origin', 'editorial-composition'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [
+          "books-article"
+        ],
+        "signature": "(('article', (), 0),)",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [
+          "books-journal"
+        ],
+        "signature": "(('div', ('wrap', 'crumb'), 0), ('div', ('margin-journal', 'editorial-composition'), 4))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [
+          "books-appointment"
+        ],
+        "signature": "(('section', ('page-head', 'wrap'), 0), ('div', ('reading-request', 'editorial-composition'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [
+          "books-contact"
+        ],
+        "signature": "(('nav', ('wrap', 'crumb'), 0), ('div', ('store-arrival', 'editorial-composition'), 5))",
+        "images": 1,
+        "sections": 4,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [
+          "books-qa"
+        ],
+        "signature": "(('section', ('page-head', 'wrap'), 0), ('div', ('shelf-questions', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 7,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [
+          "books-home"
+        ],
+        "signature": "(('section', ('hero-board', 'wrap'), 0), ('div', ('shelf-atlas', 'editorial-composition'), 3))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [
+          "books-curators"
+        ],
+        "signature": "(('section', ('page-head', 'wrap'), 0), ('div', ('curator-board', 'editorial-composition'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "process.html",
+        "main_classes": [
+          "books-events"
+        ],
+        "signature": "(('section', ('page-head', 'wrap'), 0), ('div', ('event-ledger', 'editorial-composition'), 4))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [
+          "books-quotes"
+        ],
+        "signature": "(('section', ('page-head', 'wrap'), 0), ('div', ('reader-notes', 'editorial-composition'), 4))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [
+          "books-feature"
+        ],
+        "signature": "(('section', ('page-head', 'wrap'), 0), ('div', ('reading-file', 'editorial-composition'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "services.html",
+        "main_classes": [
+          "books-shelves"
+        ],
+        "signature": "(('section', ('page-head', 'wrap'), 0), ('div', ('theme-index', 'editorial-composition'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      }
+    ]
+  },
+  {
+    "folder": "template-023-coworking-space",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [
+          "space-about"
+        ],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('workshop-manifesto', 'composition-canvas'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [
+          "space-article"
+        ],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('longform-desk', 'composition-canvas'), 2))",
+        "images": 1,
+        "sections": 1,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [
+          "space-journal"
+        ],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('studio-journal', 'composition-canvas'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [
+          "space-tour"
+        ],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('tour-form', 'composition-canvas'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 1,
+        "figures": 1
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [
+          "space-contact"
+        ],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('arrival-board', 'composition-canvas'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [
+          "space-faq"
+        ],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('house-rules', 'composition-canvas'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "index.html",
+        "main_classes": [
+          "space-home"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('lobby-composition', 'composition-canvas'), 4))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [
+          "space-gallery"
+        ],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('space-mosaic', 'composition-canvas'), 2))",
+        "images": 1,
+        "sections": 2,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "process.html",
+        "main_classes": [
+          "space-journey"
+        ],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('day-journey', 'composition-canvas'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [
+          "space-members"
+        ],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('member-ledger', 'composition-canvas'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [
+          "space-room"
+        ],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('room-dossier', 'composition-canvas'), 4))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "services.html",
+        "main_classes": [
+          "space-plans"
+        ],
+        "signature": "(('section', ('page-intro',), 0), ('div', ('plan-matrix', 'composition-canvas'), 3))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      }
+    ]
+  },
+  {
+    "folder": "template-024-community-festival",
+    "unique_layout_signatures": 12,
+    "repeated_signatures": 0,
+    "groups": {},
+    "pages": [
+      {
+        "page": "about.html",
+        "main_classes": [
+          "festival-manifesto"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-about', 'content-led'), 3))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog-detail.html",
+        "main_classes": [
+          "festival-longread"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-blog-detail', 'content-led'), 2))",
+        "images": 1,
+        "sections": 6,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "blog.html",
+        "main_classes": [
+          "festival-stories"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-blog', 'photo-led'), 2))",
+        "images": 5,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "booking.html",
+        "main_classes": [
+          "festival-join"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-booking', 'content-led'), 1))",
+        "images": 0,
+        "sections": 2,
+        "forms": 1,
+        "figures": 0
+      },
+      {
+        "page": "contact.html",
+        "main_classes": [
+          "festival-arrival"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-contact', 'content-led'), 3))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "faq.html",
+        "main_classes": [
+          "festival-before"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-faq', 'content-led'), 1))",
+        "images": 0,
+        "sections": 2,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "index.html",
+        "main_classes": [
+          "festival-home"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-index', 'photo-led'), 4))",
+        "images": 1,
+        "sections": 5,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "portfolio.html",
+        "main_classes": [
+          "festival-routes"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-portfolio', 'photo-led'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 1
+      },
+      {
+        "page": "process.html",
+        "main_classes": [
+          "festival-how"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-process', 'content-led'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "reviews.html",
+        "main_classes": [
+          "festival-archive"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-reviews', 'content-led'), 3))",
+        "images": 1,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "service-detail.html",
+        "main_classes": [
+          "festival-event"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-service-detail', 'content-led'), 3))",
+        "images": 2,
+        "sections": 4,
+        "forms": 0,
+        "figures": 0
+      },
+      {
+        "page": "services.html",
+        "main_classes": [
+          "festival-program"
+        ],
+        "signature": "(('section', ('hero',), 0), ('div', ('composition-services', 'content-led'), 2))",
+        "images": 1,
+        "sections": 3,
+        "forms": 0,
+        "figures": 0
+      }
+    ]
+  }
+]
