@@ -66,8 +66,8 @@
   },
   {
     "folder": "template-014-family-clinic",
-    "exit": 1,
-    "output": "TEMPLATE=template-014-family-clinic pages=12/12 failures=8\nFAIL about.html@390: overflow=810\nFAIL services.html@390: overflow=810\nFAIL service-detail.html@390: overflow=810\nFAIL portfolio.html@390: overflow=510\nFAIL reviews.html@390: overflow=810\nFAIL process.html@390: overflow=810\nFAIL blog.html@390: overflow=810\nFAIL blog-detail.html@390: overflow=810"
+    "exit": 0,
+    "output": "TEMPLATE=template-014-family-clinic pages=12/12 failures=0"
   },
   {
     "folder": "template-015-brunch-cafe",
@@ -81,8 +81,8 @@
   },
   {
     "folder": "template-017-organic-grocery",
-    "exit": 1,
-    "output": "TEMPLATE=template-017-organic-grocery pages=12/12 failures=2\nFAIL faq.html@1440: JS=[\"Cannot set properties of null (setting 'id')\"]\nFAIL faq.html@390: JS=[\"Cannot set properties of null (setting 'id')\"]"
+    "exit": 0,
+    "output": "TEMPLATE=template-017-organic-grocery pages=12/12 failures=0"
   },
   {
     "folder": "template-018-language-school",
